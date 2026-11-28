@@ -1,0 +1,7 @@
+warning: The last gc run reported the following. Please correct the root cause
+and remove /orcd/data/dandi/001/dandi-compute/dandi-compute-global-logs/.git/worktrees/monitor/gc.log
+Automatic cleanup will not be performed until the file is removed.
+
+fatal: shallow file has changed since we read it
+fatal: failed to run prune
+
