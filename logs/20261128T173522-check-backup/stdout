@@ -1,0 +1,5 @@
+DANDI-Backup-Blobs: none submitted in the last 24 hours, since the one submitted at 2026-11-26T22:00:09 is still pending or running (4 in sacct).
+DANDI-Backup-Nonblobs: 1 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+DANDI-Update-Backup-Dashboard: 1 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+DANDI-Verify-Checksums: 18 completed, 0 found checksum mismatches, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+DANDI-Verify-Blobs: 1 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
