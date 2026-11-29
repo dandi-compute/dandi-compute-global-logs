@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 02aedc6a3aeb42c5d4e0b9eecce97314389bbadf, GitHub main 02aedc6a3aeb42c5d4e0b9eecce97314389bbadf, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: none
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    none
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    none
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 34.63% used, files 42.60% used
+- dandi-cli log files: 1203
+- Directories holding the most files:
+    264756	~/.cache (at least; counting stopped after 300 seconds)
+    110804	~/.conda
+    38149	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1384 capsules on the cluster: 1327 with their blob, 14 pointing at the wrong partition, 43 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 3
+- SLURM: 302 of 857 jobs and tasks since 2026-11-22 did not complete
+- Most frequent failures:
+    70  DANDI-Backup-Blobs (TIMEOUT, exit 0:0)
+    53  nf-preprocessing_(preprocessing) (CANCELLED, exit 0:0)
+    40  dandicompute-dispatch-lfp (FAILED, exit 1:0)
+    14  DANDI-Compute-Submitter (TIMEOUT, exit 0:0)
+    14  dandicompute-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    13  nf-spikesort_lupin_(spikesort-lupin) (CANCELLED, exit 0:0)
+    13  nf-nwb_ecephys_(nwb-ecephys) (CANCELLED, exit 0:0)
+    11  DANDI-Verify-Checksums (TIMEOUT, exit 0:0)
+    6  nf-visualization_(visualization) (CANCELLED, exit 0:0)
+    6  nf-quality_control_(quality-control) (CANCELLED, exit 0:0)
+- Most frequent errors of failed jobs:
+         80 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO TIME LIMIT ***
+         40 FATAL: While making image from oci registry: error fetching image to cache: failed to get checksum for docker:<path>:v<n>.<n>.<n>: reading manifest v<n>.<n>.<n> in ghcr.io<path>: manifest unknown
+         11 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: Detected <n> oom_kill event in StepId=<n>.batch. Some of the step tasks have been OOM Killed.
+          7 + python -u run_capsule.py
+          6 slurm_load_jobs error: Unable to contact slurm controller (connect failure)
+          5 ZeroDivisionError: division by zero
+          5 AttributeError: 'NoneType' object has no attribute 'displacement'
+          4 ValueError: No threading layer could be loaded.
+          3 ValueError: Resampling produced nonfinite values. Check the input traces and resampling parameters.
+          3 RuntimeError: File <path> is not an existing file or folder!
