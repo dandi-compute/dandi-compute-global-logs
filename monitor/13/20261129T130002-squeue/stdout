@@ -1,0 +1,2 @@
+                         JOBID PARTITION       NAME                                     ST       TIME  NODES CP MIN_MEMORY   PRIORITY QOS        NODELIST(REASON)              
+                      30940821 mit_preemptable DANDI-Compute-Submitter                   R    6:54:34      1  1         4G      34310 normal     node1398                      
