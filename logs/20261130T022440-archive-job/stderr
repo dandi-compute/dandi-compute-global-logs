@@ -1,0 +1,81 @@
+INFO:dandi_compute_code.dandiset._move_job_capsule:Moving job capsule derivatives/dandisets-000/dandiset-000409/sub-KS051/sub-KS051_ses-7082d8ff-255a-47d7-a839-bf093483ec30_desc-raw_ecephys/pipeline-aind+ephys/job-2606235831f8 from 001697 to 001873 in /orcd/data/dandi/001/dandi-compute/processing/move-capsule-d21rkx1o
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi download returned code 0 for dandi://dandi/001697/derivatives/dandisets-000/dandiset-000409/sub-KS051/sub-KS051_ses-7082d8ff-255a-47d7-a839-bf093483ec30_desc-raw_ecephys/pipeline-aind+ephys/job-2606235831f8/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi download of dandiset.yaml returned code 0 for dandi://dandi/001873/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi upload returned code 0 for dandi://dandi/001873/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi delete returned code 0 for dandi://dandi/001697/derivatives/dandisets-000/dandiset-000409/sub-KS051/sub-KS051_ses-7082d8ff-255a-47d7-a839-bf093483ec30_desc-raw_ecephys/pipeline-aind+ephys/job-2606235831f8/
+INFO:dandi_compute_code.dandiset._move_job_capsule:Moving job capsule derivatives/dandisets-001/dandiset-001132/sub-10F-8/sub-10F-8_ses-20240928T165425_ecephys/pipeline-aind+ephys/job-260624041e54-2 from 001697 to 001873 in /orcd/data/dandi/001/dandi-compute/processing/move-capsule-2sx3bq2t
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi download returned code 0 for dandi://dandi/001697/derivatives/dandisets-001/dandiset-001132/sub-10F-8/sub-10F-8_ses-20240928T165425_ecephys/pipeline-aind+ephys/job-260624041e54-2/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi download of dandiset.yaml returned code 0 for dandi://dandi/001873/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi upload returned code 1 for dandi://dandi/001873/
+WARNING:dandi_compute_code.dandiset._move_job_capsule:dandi upload stdout: PATH                                                                         SIZE         ERRORS       PROGRESS STATUS                        MESSAGE                                                   
+dandiset.yaml                                                                1.8 kB                             skipped                       should be edited online                                   
+..._ecephys/pipeline-aind+ephys/job-260624041e54-2/code/capsule_versions.env 2.1 kB          0                  done                                                                                    
+...ecephys/pipeline-aind+ephys/job-260624041e54-2/code/main_multi_backend.nf 26.2 kB         0                  done                                                                                    
+...ne-aind+ephys/job-260624041e54-2/code/name-mit+engaging_revision-2.config 3.1 kB          0                  done                                                                                    
+...eline-aind+ephys/job-260624041e54-2/code/name-original_version-1+2+2.json 14.4 kB         0                  done                                                                                    
+...0928T165425_ecephys/pipeline-aind+ephys/job-260624041e54-2/code/submit.sh 3.7 kB          0                  done                                                                                    
+...ind+ephys/job-260624041e54-2/code/submitted_date-2026+06+24_time-04+15+52 1 Byte          0                  done                                                                                    
+...5_ecephys/pipeline-aind+ephys/job-260624041e54-2/dataset_description.json 1.2 kB          0                  done                                                                                    
+...-2/derivatives/fd36e552-b00b-424d-9cfd-bbbb36acefa4_block0_recording1.nwb 544.7 MB        1                  ERROR                         File failed validation. Check log or run 'dandi validat...
+...vatives/postprocessed/block0_acquisition-ElectricalSeries_recording1.zarr 282.7 MB        0             100% done                                                                                    
+...isualization/block0_acquisition-ElectricalSeries_recording1/drift_map.png 353.7 kB        0                  done                                                                                    
+...s/visualization/block0_acquisition-ElectricalSeries_recording1/motion.png 689.6 kB        0                  done                                                                                    
+...ation/block0_acquisition-ElectricalSeries_recording1/traces_full_seg0.png 1.6 MB          0                  done                                                                                    
+...ation/block0_acquisition-ElectricalSeries_recording1/traces_proc_seg0.png 2.9 MB          0                  done                                                                                    
+...ys/job-260624041e54-2/derivatives/visualization/visualization_output.json 313 Bytes       0                  done                                                                                    
+...40928T165425_ecephys/pipeline-aind+ephys/job-260624041e54-2/logs/dag.html 3.4 kB          0                  done                                                                                    
+...cephys/pipeline-aind+ephys/job-260624041e54-2/logs/job-16442194_slurm.log 296.7 kB        0                  done                                                                                    
+...8T165425_ecephys/pipeline-aind+ephys/job-260624041e54-2/logs/nextflow.log 53.4 kB         0                  done                                                                                    
+...28T165425_ecephys/pipeline-aind+ephys/job-260624041e54-2/logs/report.html 3.0 MB          0                  done                                                                                    
+...T165425_ecephys/pipeline-aind+ephys/job-260624041e54-2/logs/timeline.html 254.5 kB        0                  done                                                                                    
+...0928T165425_ecephys/pipeline-aind+ephys/job-260624041e54-2/logs/trace.txt 1.5 kB          0                  done                                                                                    
+Summary:                                                                     836.6 MB  1 with errors   2.9 MB/s 1 skipped                     1 should be edited online                                 
+                                                                                                                19 done                       1 File failed validation. Check log or run 'dandi valid...
+                                                                                                                1 ERROR                                                                                 
+
+stderr: 2026-11-30 02:33:30,922 [    INFO] Found 21 files to consider
+2026-11-30 02:35:07,510 [ WARNING] One or more assets failed validation. Use `dandi validate --load /home/cb239/.local/state/dandi-cli/log/2026.11.30-07.33.27Z-105160_validation.jsonl` to review the saved results.
+2026-11-30 02:35:07,753 [    INFO] Logs saved in /home/cb239/.local/state/dandi-cli/log/2026.11.30-07.33.27Z-105160.log
+Error: File failed validation. Check log or run 'dandi validate /orcd/data/dandi/001/dandi-compute/processing/move-capsule-2sx3bq2t/001873/derivatives/dandisets-001/dandiset-001132/sub-10F-8/sub-10F-8_ses-20240928T165425_ecephys/pipeline-aind+ephys/job-260624041e54-2/derivatives/fd36e552-b00b-424d-9cfd-bbbb36acefa4_block0_recording1.nwb' to see detailed validation errors.
+
+Traceback (most recent call last):
+  File "/orcd/data/dandi/001/environments/name-dandi+compute_env/bin/dandicompute", line 7, in <module>
+    sys.exit(_dandicompute_group())
+             ~~~~~~~~~~~~~~~~~~~^^
+  File "/orcd/data/dandi/001/environments/name-dandi+compute_env/lib/python3.13/site-packages/click/core.py", line 1569, in __call__
+    return self.main(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/orcd/data/dandi/001/environments/name-dandi+compute_env/lib/python3.13/site-packages/click/core.py", line 1490, in main
+    rv = self.invoke(ctx)
+  File "/orcd/data/dandi/001/environments/name-dandi+compute_env/lib/python3.13/site-packages/click/core.py", line 1970, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/orcd/data/dandi/001/environments/name-dandi+compute_env/lib/python3.13/site-packages/click/core.py", line 1970, in invoke
+    return _process_result(sub_ctx.command.invoke(sub_ctx))
+                           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/orcd/data/dandi/001/environments/name-dandi+compute_env/lib/python3.13/site-packages/click/core.py", line 1353, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/orcd/data/dandi/001/environments/name-dandi+compute_env/lib/python3.13/site-packages/click/core.py", line 907, in invoke
+    return callback(*args, **kwargs)
+  File "/orcd/data/dandi/001/dandi-compute/dandi-compute-core/src/dandi_compute_code/_cli/_dandicompute_group.py", line 850, in _archive_add_command
+    archived = state.archive_capsules(
+        status=status,
+    ...<5 lines>...
+        test=test,
+    )
+  File "<@beartype(dandi_compute_code.queue._pipeline_queue.PipelineQueue.archive_capsules) at 0x14d3a582cc20>", line 153, in archive_capsules
+  File "/orcd/data/dandi/001/dandi-compute/dandi-compute-core/src/dandi_compute_code/queue/_pipeline_queue.py", line 788, in archive_capsules
+    move_job_capsule(
+    ~~~~~~~~~~~~~~~~^
+        capsule_path=capsule_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        test=test,
+        ^^^^^^^^^^
+    )
+    ^
+  File "<@beartype(dandi_compute_code.dandiset._move_job_capsule.move_job_capsule) at 0x14d3aae9d440>", line 88, in move_job_capsule
+  File "/orcd/data/dandi/001/dandi-compute/dandi-compute-core/src/dandi_compute_code/dandiset/_move_job_capsule.py", line 128, in move_job_capsule
+    raise RuntimeError(message)
+RuntimeError: dandi upload failed for dandi://dandi/001873/derivatives/dandisets-001/dandiset-001132/sub-10F-8/sub-10F-8_ses-20240928T165425_ecephys/pipeline-aind+ephys/job-260624041e54-2
