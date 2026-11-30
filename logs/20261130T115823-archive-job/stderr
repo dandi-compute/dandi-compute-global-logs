@@ -1,0 +1,4 @@
+Usage: dandicompute archive add [OPTIONS]
+Try 'dandicompute archive add --help' for help.
+
+Error: Invalid value for '--job': no job capsule in Dandiset 001697 has the job ID(s) job-dandicompute archive add --job job-2606235831f8.
