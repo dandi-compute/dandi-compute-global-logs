@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 02aedc6a3aeb42c5d4e0b9eecce97314389bbadf, GitHub main 02aedc6a3aeb42c5d4e0b9eecce97314389bbadf, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: backup_blobs_batch_1.lock backup_blobs_batch_6.lock backup_blobs_batch_9.lock
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    none
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    none
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 34.83% used, files 43.72% used
+- dandi-cli log files: 1757
+- Directories holding the most files:
+    286346	~/.cache
+    110804	~/.conda
+    38703	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1424 capsules on the cluster: 1365 with their blob, 22 pointing at the wrong partition, 37 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 1
+- SLURM: 235 of 871 jobs and tasks since 2026-11-24 did not complete
+- Most frequent failures:
+    50  nf-preprocessing_(preprocessing) (CANCELLED, exit 0:0)
+    40  dandicompute-dispatch-lfp (FAILED, exit 1:0)
+    38  DANDI-Backup-Blobs (TIMEOUT, exit 0:0)
+    14  dandicompute-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    13  DANDI-Compute-Submitter (TIMEOUT, exit 0:0)
+    11  nf-spikesort_lupin_(spikesort-lupin) (CANCELLED, exit 0:0)
+    10  nf-nwb_ecephys_(nwb-ecephys) (CANCELLED, exit 0:0)
+    6  nf-quality_control_(quality-control) (CANCELLED, exit 0:0)
+    6  DANDI-Verify-Checksums (TIMEOUT, exit 0:0)
+    5  nf-visualization_(visualization) (CANCELLED, exit 0:0)
+- Most frequent errors of failed jobs:
+         43 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO TIME LIMIT ***
+         30 FATAL: While making image from oci registry: error fetching image to cache: failed to get checksum for docker:<path>:v<n>.<n>.<n>: reading manifest v<n>.<n>.<n> in ghcr.io<path>: manifest unknown
+          6 slurm_load_jobs error: Unable to contact slurm controller (connect failure)
+          5 ValueError: No threading layer could be loaded.
+          5 requests.exceptions.HTTPError: Error <n> while sending POST request to https:<path>: {"contentSize":["Ensure this value is greater than or equal to <n>."]}
+          5 + python -u run_capsule.py
+          5 Error: No such option '--allow-any-path'.
+          4 ValueError: Resampling produced nonfinite values. Check the input traces and resampling parameters.
+          3 ZeroDivisionError: division by zero
+          3 .<path>: line <n>: <n> Killed python -u run_capsule.py "$@"
