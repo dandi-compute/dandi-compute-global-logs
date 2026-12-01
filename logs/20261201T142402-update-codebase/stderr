@@ -1,0 +1,13 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   54b15c5..bae177c  main       -> origin/main
+From https://github.com/dandi-compute/dandi-compute-runner
+   c589339..390359f  main             -> origin/main
+ * [new branch]      blob-copy-ledger -> origin/blob-copy-ledger
+Updating files:  66% (10/15)Updating files:  73% (11/15)Updating files:  80% (12/15)Updating files:  86% (13/15)Updating files:  93% (14/15)Updating files: 100% (15/15)Updating files: 100% (15/15), done.
+From https://github.com/AllenNeuralDynamics/aind-ephys-pipeline
+   66c7533..c41dd61  dev                    -> origin/dev
+ * [new branch]      fix-seeds-and-cache    -> origin/fix-seeds-and-cache
+ * [new branch]      fix/cap-numba-threads  -> origin/fix/cap-numba-threads
+   ce1518d..b5c12d7  fix/co-resume-cache    -> origin/fix/co-resume-cache
+ * [new branch]      fix/resume-params-hash -> origin/fix/resume-params-hash
+Reset branch 'main'
