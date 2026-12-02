@@ -1,0 +1,12 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   bae177c..2430a19  main              -> origin/main
+ * [new branch]      backup-subpackage -> origin/backup-subpackage
+ * [new branch]      requeue-capsule-at-time-limit -> origin/requeue-capsule-at-time-limit
+From https://github.com/dandi-compute/dandi-compute-runner
+   390359f..6a54f62  main             -> origin/main
+ * [new branch]      backup-from-core -> origin/backup-from-core
+From https://github.com/AllenNeuralDynamics/aind-ephys-pipeline
+   c41dd61..7e6bb65  dev                    -> origin/dev
+   113fabd..213ac82  fix/resume-params-hash -> origin/fix/resume-params-hash
+ * [new branch]      step-bug-fixes         -> origin/step-bug-fixes
+Reset branch 'main'
