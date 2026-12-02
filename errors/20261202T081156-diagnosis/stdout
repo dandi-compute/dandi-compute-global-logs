@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 02aedc6a3aeb42c5d4e0b9eecce97314389bbadf, GitHub main 02aedc6a3aeb42c5d4e0b9eecce97314389bbadf, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: backup_blobs_batch_9.lock
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    none
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    none
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 34.83% used, files 43.90% used
+- dandi-cli log files: 1804
+- Directories holding the most files:
+    287748	~/.cache
+    110804	~/.conda
+    38750	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1444 capsules on the cluster: 1383 with their blob, 22 pointing at the wrong partition, 39 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 0
+- SLURM: 221 of 876 jobs and tasks since 2026-11-25 did not complete
+- Most frequent failures:
+    46  nf-preprocessing_(preprocessing) (CANCELLED, exit 0:0)
+    40  dandicompute-dispatch-lfp (FAILED, exit 1:0)
+    25  DANDI-Backup-Blobs (TIMEOUT, exit 0:0)
+    14  DANDI-Compute-Submitter (TIMEOUT, exit 0:0)
+    14  dandicompute-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    11  nf-spikesort_lupin_(spikesort-lupin) (CANCELLED, exit 0:0)
+    10  nf-job_dispatch_(job-dispatch) (CANCELLED, exit 0:0)
+    6  nf-quality_control_(quality-control) (CANCELLED, exit 0:0)
+    6  nf-nwb_ecephys_(nwb-ecephys) (CANCELLED, exit 0:0)
+    6  DANDI-Verify-Checksums (TIMEOUT, exit 0:0)
+- Most frequent errors of failed jobs:
+         30 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO TIME LIMIT ***
+         25 FATAL: While making image from oci registry: error fetching image to cache: failed to get checksum for docker:<path>:v<n>.<n>.<n>: reading manifest v<n>.<n>.<n> in ghcr.io<path>: manifest unknown
+          6 slurm_load_jobs error: Unable to contact slurm controller (connect failure)
+          5 requests.exceptions.HTTPError: Error <n> while sending POST request to https:<path>: {"contentSize":["Ensure this value is greater than or equal to <n>."]}
+          5 FATAL: While making image from oci registry: error fetching image to cache: while building SIF from layers: conveyor failed to get: error writing layer: stream error: stream ID <n>; PROTOCOL_ERROR; received from peer
+          5 Error: No such option '--allow-any-path'.
+          3 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO PREEMPTION ***
+          3 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: Detected <n> oom_kill event in StepId=<n>.batch. Some of the step tasks have been OOM Killed.
+          2 slurm_load_jobs error: Socket timed out on send<path> operation
+          2 slurm_load_jobs error: Connection reset by peer
