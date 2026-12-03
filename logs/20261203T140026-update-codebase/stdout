@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at d781dee Treat a missing not-in-bucket record as nothing pending in the overdue check (#411)
+Pulling ./dandi-compute-runner/
+HEAD is now at 8cf807b Submitted the priority copy of qualifying AIND blobs every 4 hours (#133)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
