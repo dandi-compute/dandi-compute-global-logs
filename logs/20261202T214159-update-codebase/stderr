@@ -1,0 +1,5 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   2430a19..6b185b0  main       -> origin/main
+ * [new branch]      claude/exclude-broken-dandisets -> origin/claude/exclude-broken-dandisets
+From https://github.com/dandi-compute/dandi-compute-runner
+   6a54f62..5fe7e53  main       -> origin/main
