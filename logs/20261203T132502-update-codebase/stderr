@@ -1,0 +1,10 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   8609e03..c1545e6  main       -> origin/main
+ * [new branch]      support-aind-ephys-pipeline-1.5.3 -> origin/support-aind-ephys-pipeline-1.5.3
+From https://github.com/dandi-compute/dandi-compute-runner
+ * [new branch]      priority-blobs-backup -> origin/priority-blobs-backup
+From https://github.com/AllenNeuralDynamics/aind-ephys-pipeline
+   7e6bb65..88d4e8b  dev                 -> origin/dev
+ * [new branch]      docs-params-editor  -> origin/docs-params-editor
+   54d367f..eca9475  step-bug-fixes      -> origin/step-bug-fixes
+ * [new branch]      timestamps-strategy -> origin/timestamps-strategy

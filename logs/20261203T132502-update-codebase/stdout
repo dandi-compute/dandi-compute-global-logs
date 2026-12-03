@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at c1545e6 Added a priority copy of newly qualifying AIND blobs that are not yet on the HPC (#410)
+Pulling ./dandi-compute-runner/
+HEAD is now at 0c20ab8 Published the backup dashboard to the global logs and took over backup-status's alerts (#132)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
