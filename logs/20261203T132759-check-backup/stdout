@@ -1,0 +1,31 @@
+::warning title=DANDI-Backup-Blobs ended early::2 of its tasks timed out, were preempted or were cancelled in the last 24 hours.
+::error title=DANDI-Backup-Blobs failed::1 of its tasks failed in the last 24 hours.
+DANDI-Backup-Blobs: 2 completed, 1 failed, 2 ended otherwise in the last 24 hours; 12 still pending or running.
+  31018773_9 TIMEOUT (exit 0:0 after 2-00:00:25)
+  31419544_6 PREEMPTED (exit 0:0 after 15:23:20)
+  31419544_3 NODE_FAIL (exit 1:0 after 15:23:34)
+  End of /orcd/data/dandi/001/backup/logs/DANDI-Backup-Blobs-31419544_3.log:
+    | cp s3://dandiarchive/blobs/38b/505/38b5058a-48c7-40e3-94db-305cacdafab3 /orcd/data/dandi/001/s3dandiarchive/blobs/38b/505/38b5058a-48c7-40e3-94db-305cacdafab3
+    | s5cmd cp --if-size-differ s3://dandiarchive/blobs/38c/* /orcd/data/dandi/001/s3dandiarchive/blobs/38c/
+    | cp s3://dandiarchive/blobs/38c/7f7/38c7f77d-bb9e-4b01-bc56-f8626053d78c /orcd/data/dandi/001/s3dandiarchive/blobs/38c/7f7/38c7f77d-bb9e-4b01-bc56-f8626053d78c
+    | cp s3://dandiarchive/blobs/38c/ed6/38ced62f-2df4-4044-bc86-b5481d37e41b /orcd/data/dandi/001/s3dandiarchive/blobs/38c/ed6/38ced62f-2df4-4044-bc86-b5481d37e41b
+    | cp s3://dandiarchive/blobs/38c/eab/38ceab22-6e12-45d9-942b-33696408f260 /orcd/data/dandi/001/s3dandiarchive/blobs/38c/eab/38ceab22-6e12-45d9-942b-33696408f260
+    | s5cmd cp --if-size-differ s3://dandiarchive/blobs/38d/* /orcd/data/dandi/001/s3dandiarchive/blobs/38d/
+    | cp s3://dandiarchive/blobs/38d/252/38d252a4-a211-4b6e-928e-932e85a654cd /orcd/data/dandi/001/s3dandiarchive/blobs/38d/252/38d252a4-a211-4b6e-928e-932e85a654cd
+    | cp s3://dandiarchive/blobs/38d/0ee/38d0ee2f-32be-4583-a088-9b3546a4b368 /orcd/data/dandi/001/s3dandiarchive/blobs/38d/0ee/38d0ee2f-32be-4583-a088-9b3546a4b368
+    | cp s3://dandiarchive/blobs/38d/24d/38d24d2c-9e60-4fd4-95e8-4a3f9a340866 /orcd/data/dandi/001/s3dandiarchive/blobs/38d/24d/38d24d2c-9e60-4fd4-95e8-4a3f9a340866
+    | cp s3://dandiarchive/blobs/38d/f31/38df3182-84de-4b93-ab03-9e3ffdb7b5c6 /orcd/data/dandi/001/s3dandiarchive/blobs/38d/f31/38df3182-84de-4b93-ab03-9e3ffdb7b5c6
+    | s5cmd cp --if-size-differ s3://dandiarchive/blobs/38e/* /orcd/data/dandi/001/s3dandiarchive/blobs/38e/
+    | cp s3://dandiarchive/blobs/38e/222/38e22283-a962-4b5f-9a62-5fd354f30d74 /orcd/data/dandi/001/s3dandiarchive/blobs/38e/222/38e22283-a962-4b5f-9a62-5fd354f30d74
+    | cp s3://dandiarchive/blobs/38e/dcc/38edcce5-d440-423e-9e8f-813696934e7b /orcd/data/dandi/001/s3dandiarchive/blobs/38e/dcc/38edcce5-d440-423e-9e8f-813696934e7b
+    | cp s3://dandiarchive/blobs/38e/fec/38efecee-6f81-457c-b2e3-8fc69c5d72c9 /orcd/data/dandi/001/s3dandiarchive/blobs/38e/fec/38efecee-6f81-457c-b2e3-8fc69c5d72c9
+    | cp s3://dandiarchive/blobs/38e/140/38e14061-5480-4649-b2e5-3d8e68469f3b /orcd/data/dandi/001/s3dandiarchive/blobs/38e/140/38e14061-5480-4649-b2e5-3d8e68469f3b
+    | cp s3://dandiarchive/blobs/38e/282/38e282c6-ee41-43e9-a95d-add1e3e03977 /orcd/data/dandi/001/s3dandiarchive/blobs/38e/282/38e282c6-ee41-43e9-a95d-add1e3e03977
+    | cp s3://dandiarchive/blobs/38e/541/38e541cd-366e-4dc8-b885-f9bf44ff21fb /orcd/data/dandi/001/s3dandiarchive/blobs/38e/541/38e541cd-366e-4dc8-b885-f9bf44ff21fb
+    | s5cmd cp --if-size-differ s3://dandiarchive/blobs/38f/* /orcd/data/dandi/001/s3dandiarchive/blobs/38f/
+    | cp s3://dandiarchive/blobs/38f/516/38f5164d-6277-44c4-9b27-9e100c62f05f /orcd/data/dandi/001/s3dandiarchive/blobs/38f/516/38f5164d-6277-44c4-9b27-9e100c62f05f
+    | cp s3://dandiarchive/blobs/38f/f7d/38ff7db0-d939-445c-9168-ee0d9d910e1c /orcd/data/dandi/001/s3dandiarchive/blobs/38f/f7d/38ff7db0-d939-445c-9168-ee0d9d910e1c
+DANDI-Backup-Nonblobs: 1 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+DANDI-Update-Backup-Dashboard: 1 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+DANDI-Verify-Checksums: 15 completed, 0 found checksum mismatches, 0 failed, 0 ended otherwise in the last 24 hours; 1 still pending or running.
+DANDI-Verify-Blobs: 1 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
