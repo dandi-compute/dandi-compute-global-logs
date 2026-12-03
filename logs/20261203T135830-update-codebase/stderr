@@ -1,0 +1,5 @@
+From https://github.com/dandi-compute/dandi-compute-core
+ * [new branch]      fix-pending-deletions-missing-record -> origin/fix-pending-deletions-missing-record
+From https://github.com/dandi-compute/dandi-compute-runner
+   0c20ab8..8cf807b  main                    -> origin/main
+ * [new branch]      schedule-priority-blobs -> origin/schedule-priority-blobs
