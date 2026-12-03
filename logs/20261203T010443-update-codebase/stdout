@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 8609e03 Retried AIND steps lost at launch with config revision 12 (#407)
+Pulling ./dandi-compute-runner/
+HEAD is now at 0c20ab8 Published the backup dashboard to the global logs and took over backup-status's alerts (#132)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
