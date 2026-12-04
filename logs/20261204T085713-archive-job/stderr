@@ -1,0 +1,15 @@
+INFO:dandi_compute_code.dandiset._move_job_capsule:Moving job capsule derivatives/dandisets-001/dandiset-001687/sub-Ephys126/sub-Ephys126_ses-20250320-sp-session-2_ecephys/pipeline-lfp/job-261203252e84 from 001697 to 001873 in /orcd/data/dandi/001/dandi-compute/processing/move-capsule-ypo3kiuu
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi download returned code 0 for dandi://dandi/001697/derivatives/dandisets-001/dandiset-001687/sub-Ephys126/sub-Ephys126_ses-20250320-sp-session-2_ecephys/pipeline-lfp/job-261203252e84/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi download of dandiset.yaml returned code 0 for dandi://dandi/001873/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi upload returned code 0 for dandi://dandi/001873/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi delete returned code 0 for dandi://dandi/001697/derivatives/dandisets-001/dandiset-001687/sub-Ephys126/sub-Ephys126_ses-20250320-sp-session-2_ecephys/pipeline-lfp/job-261203252e84/
+INFO:dandi_compute_code.dandiset._move_job_capsule:Moving job capsule derivatives/dandisets-000/dandiset-000892/Neuropixels/sub-260406/sub-260406_ses-g0/pipeline-lfp/job-261203c36e24 from 001697 to 001873 in /orcd/data/dandi/001/dandi-compute/processing/move-capsule-j9wc7ws2
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi download returned code 0 for dandi://dandi/001697/derivatives/dandisets-000/dandiset-000892/Neuropixels/sub-260406/sub-260406_ses-g0/pipeline-lfp/job-261203c36e24/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi download of dandiset.yaml returned code 0 for dandi://dandi/001873/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi upload returned code 0 for dandi://dandi/001873/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi delete returned code 0 for dandi://dandi/001697/derivatives/dandisets-000/dandiset-000892/Neuropixels/sub-260406/sub-260406_ses-g0/pipeline-lfp/job-261203c36e24/
+INFO:dandi_compute_code.dandiset._move_job_capsule:Moving job capsule derivatives/dandisets-000/dandiset-000687/sub-swil105/sub-swil105_ses-20220415T160508_ecephys/pipeline-lfp/job-26120494374e from 001697 to 001873 in /orcd/data/dandi/001/dandi-compute/processing/move-capsule-8kbp_zk7
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi download returned code 0 for dandi://dandi/001697/derivatives/dandisets-000/dandiset-000687/sub-swil105/sub-swil105_ses-20220415T160508_ecephys/pipeline-lfp/job-26120494374e/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi download of dandiset.yaml returned code 0 for dandi://dandi/001873/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi upload returned code 0 for dandi://dandi/001873/
+INFO:dandi_compute_code.dandiset._move_job_capsule:dandi delete returned code 0 for dandi://dandi/001697/derivatives/dandisets-000/dandiset-000687/sub-swil105/sub-swil105_ses-20220415T160508_ecephys/pipeline-lfp/job-26120494374e/
