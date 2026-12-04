@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 2d2cdf3e0efa583c44f90c7ffd2aa84af216fec5, GitHub main 2d2cdf3e0efa583c44f90c7ffd2aa84af216fec5, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: backup_blobs_batch_0.lock backup_blobs_batch_10.lock backup_blobs_batch_11.lock backup_blobs_batch_12.lock backup_blobs_batch_14.lock backup_blobs_batch_15.lock backup_blobs_batch_1.lock backup_blobs_batch_2.lock backup_blobs_batch_4.lock backup_blobs_batch_6.lock backup_blobs_batch_7.lock backup_blobs_batch_9.lock verify_checksums_batch_9.lock
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    the replay itself exited 124: 2026-12-04T17:27:14-05:00 starting backup_blobs task 4 (job replay on node1301)
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    the replay itself exited 124: 2026-12-04T17:32:14-05:00 starting backup_blobs task 4 (job replay on node1301)
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 35.12% used, files 44.69% used
+- dandi-cli log files: 2136
+- Directories holding the most files:
+    295368	~/.cache
+    110804	~/.conda
+    39082	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1478 capsules on the cluster: 1430 with their blob, 43 pointing at the wrong partition, 5 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 0
+- SLURM: 200 of 872 jobs and tasks since 2026-11-27 did not complete
+- Most frequent failures:
+    44  nf-preprocessing_(preprocessing) (CANCELLED, exit 0:0)
+    31  dandicompute-dispatch-lfp (FAILED, exit 1:0)
+    20  nf-job_dispatch_(job-dispatch) (CANCELLED, exit 0:0)
+    15  DANDI-Compute-Submitter (TIMEOUT, exit 0:0)
+    13  dandicompute-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    8  nf-nwb_ecephys_(nwb-ecephys) (CANCELLED, exit 0:0)
+    7  nf-spikesort_lupin_(spikesort-lupin) (CANCELLED, exit 0:0)
+    5  nf-visualization_(visualization) (CANCELLED, exit 0:0)
+    5  DANDI-Backup-Blobs (TIMEOUT, exit 0:0)
+    4  nf-postprocessing_(postprocessing) (CANCELLED, exit 0:0)
+- Most frequent errors of failed jobs:
+         15 FATAL: While making image from oci registry: error fetching image to cache: failed to get checksum for docker:<path>:v<n>.<n>.<n>: reading manifest v<n>.<n>.<n> in ghcr.io<path>: manifest unknown
+          7 requests.exceptions.HTTPError: Error <n> while sending POST request to https:<path>: {"contentSize":["Ensure this value is greater than or equal to <n>."]}
+          7 <path>: <path>: No such file or directory
+          7 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO TIME LIMIT ***
+          6 slurm_load_jobs error: Unable to contact slurm controller (connect failure)
+          5 FATAL: While making image from oci registry: error fetching image to cache: while building SIF from layers: conveyor failed to get: error writing layer: stream error: stream ID <n>; PROTOCOL_ERROR; received from peer
+          5 Error: No such option '--allow-any-path'.
+          4 slurm_load_jobs error: Socket timed out on send<path> operation
+          4 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO PREEMPTION ***
+          4 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: Detected <n> oom_kill event in StepId=<n>.batch. Some of the step tasks have been OOM Killed.
