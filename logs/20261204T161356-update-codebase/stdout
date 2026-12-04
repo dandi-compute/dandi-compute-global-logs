@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 2d2cdf3 Handled pipeline results with no visualization output (#413)
+Pulling ./dandi-compute-runner/
+HEAD is now at 17cdcd8 Archived jobs by copy then prune; fixed Archive jobs cooldown file name (#136)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.

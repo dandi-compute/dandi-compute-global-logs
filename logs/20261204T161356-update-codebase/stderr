@@ -1,0 +1,9 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   d781dee..2d2cdf3  main       -> origin/main
+Updating files:  75% (28/37)Updating files:  78% (29/37)Updating files:  81% (30/37)Updating files:  83% (31/37)Updating files:  86% (32/37)Updating files:  89% (33/37)Updating files:  91% (34/37)Updating files:  94% (35/37)Updating files:  97% (36/37)Updating files: 100% (37/37)Updating files: 100% (37/37), done.
+From https://github.com/dandi-compute/dandi-compute-runner
+   8cf807b..17cdcd8  main       -> origin/main
+From https://github.com/AllenNeuralDynamics/aind-ephys-pipeline
+   88d4e8b..2915c76  dev        -> origin/dev
+ * [new branch]      fix/concurrent-full-params -> origin/fix/concurrent-full-params
+ * [new branch]      fix/resume-other-session -> origin/fix/resume-other-session
