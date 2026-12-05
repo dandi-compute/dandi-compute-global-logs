@@ -1,0 +1,6 @@
+Added 0 copies from the blob backup's logs to the ledger of blob copies.
+The 16 task logs of the 1 DANDI-Backup-Blobs array jobs that wrote in the last 3 days show 23921 blobs copied, 23921 distinct.
+Between 2026-12-02T06:03:26-05:00 and 2026-12-05T06:07:04-05:00 the bucket went from 970752 to 984675 blobs (13923).
+The ledger of blob copies (/orcd/data/dandi/001/backup/blob_copies.tsv) holds 176672 copies of 176672 distinct blobs since 2026-11-22T15:01:35Z.
+In the last 3 days: 23959 copies of 23959 distinct blobs.
+No blob was ever copied more than once.
