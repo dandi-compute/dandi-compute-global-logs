@@ -1,0 +1,18 @@
+::warning title=DANDI-Backup-Blobs ended early::9 of its tasks timed out, were preempted, were cancelled or lost their node in the last 24 hours.
+::error title=DANDI-Backup-Nonblobs failed::1 of its tasks failed in the last 24 hours.
+::warning title=DANDI-Verify-Checksums ended early::1 of its tasks timed out, were preempted, were cancelled or lost their node in the last 24 hours.
+DANDI-Backup-Blobs: 1 completed, 0 failed, 9 ended otherwise in the last 24 hours; 2 still pending or running.
+  31419544_0 TIMEOUT (exit 0:0 after 2-00:00:26)
+  31419544_4 TIMEOUT (exit 0:0 after 2-00:00:26)
+  31419544_7 TIMEOUT (exit 0:0 after 2-00:00:26)
+  31419544_9 TIMEOUT (exit 0:0 after 2-00:00:26)
+  31419544_11 TIMEOUT (exit 0:0 after 2-00:00:26)
+DANDI-Backup-Nonblobs: 0 completed, 1 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+  31818472 OUT_OF_MEMORY (exit 0:125 after 00:01:00)
+  End of /orcd/data/dandi/001/backup/logs/DANDI-Backup-Nonblobs-31818472.log:
+    | [2026-12-05T18:02:34.314] error: Detected 1 oom_kill event in StepId=31818472.batch. Some of the step tasks have been OOM Killed.
+DANDI-Update-Backup-Dashboard: 1 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+DANDI-Verify-Checksums: 16 completed, 0 found checksum mismatches, 0 failed, 1 ended otherwise in the last 24 hours; 0 still pending or running.
+  31618335_9 TIMEOUT (exit 0:0 after 12:00:00)
+DANDI-Verify-Blobs: 1 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+DANDI-Backup-Priority-Blobs: 6 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
