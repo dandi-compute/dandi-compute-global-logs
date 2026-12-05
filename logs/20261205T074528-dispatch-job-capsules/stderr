@@ -1,0 +1,7 @@
+INFO:dandi_compute_code.queue._pipeline_queue:Sleeping 2.45 seconds (jitter) before dispatching jobs
+INFO:dandi_compute_code.queue._pipeline_queue:Found 105 pending queue entries
+WARNING:dandi_compute_code.queue._queue_utils:Unable to read JSON asset from https://dandiarchive.s3.amazonaws.com/blobs/223/275/223275bd-750b-47e4-be1a-98b9c932c248: <urlopen error [Errno 104] Connection reset by peer>
+INFO:dandi_compute_code.queue._capsule_params:Could not read the parameter set of 1 capsule(s); they fall back to their pipeline's own dispatcher
+INFO:dandi_compute_code.queue._dispatch:Dispatcher dandicompute-dispatch-aind-ephys-lupin is still active as job(s) 31505079_6, 31505079_7, 31505079_2, 31505079_3, 31505079_4, 31505079_5, 31505079_10, 31505079_8, 31505079_9, 31505079_1; leaving its array to be exhausted
+INFO:dandi_compute_code.queue._dispatch:Dispatcher dandicompute-dispatch-aind-ephys is still active as job(s) 30967997_48, 30967997_47, 30967997_46, 30967997_45, 30967997_44, 30967997_43, 30967997_42, 30967997_41, 30967997_40, 30967997_39, 30967997_38, 30967997_37, 30967997_36, 30967997_35, 30967997_34, 30967997_33, 30967997_32, 30967997_31, 30967997_30, 30967997_29, 30967997_28, 30967997_27, 30967997_26, 30967997_25, 30967997_24, 30967997_23, 30967997_22, 30967997_21, 30967997_20, 30967997_19, 30967997_18, 30967997_17, 30967997_16, 30967997_15, 30967997_14, 30967997_13, 30967997_10, 30967997_8, 30967997_6, 30967997_11, 30967997_12; leaving its array to be exhausted
+INFO:dandi_compute_code.queue._dispatch:No pending capsules for lfp
