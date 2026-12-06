@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 7ebf5cc Added `dandicompute backup check-email` to compose the Check backup email (#416)
+Pulling ./dandi-compute-runner/
+HEAD is now at 17cdcd8 Archived jobs by copy then prune; fixed Archive jobs cooldown file name (#136)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
