@@ -1,0 +1,14 @@
+[2026-12-07 00:00:05] [create] === create run starting (pid 4069798) ===
+[2026-12-07 00:00:05] [create] Sourcing /home/cb239/.dandi_env
+[2026-12-07 00:00:06] [create] Maintenance-held pending jobs: 0 (threshold 5)
+[2026-12-07 00:00:06] [create] Loading modules and activating conda environment
+[2026-12-07 00:00:07] [create] Checking GitHub API reachability
+[2026-12-07 00:00:07] [create] api.github.com reachable (HTTP 200)
+[2026-12-07 00:00:07] [create] Checking for work: dandicompute jobs creatable --silent
+[2026-12-07 00:00:50] INFO:dandi_compute_code.queue._pipeline_queue:lfp: 0 job capsules already created on 2026-12-07 (UTC), 2 more allowed by its daily cap of 2.
+[2026-12-07 00:00:50] INFO:dandi_compute_code.queue._queue_utils:Dropped 22 content IDs from excluded Dandisets ['000897', '001275']
+[2026-12-07 00:00:51] INFO:dandi_compute_code.queue._queue_utils:Dropped 22 content IDs from excluded Dandisets ['000897', '001275']
+[2026-12-07 00:00:51] INFO:dandi_compute_code.queue._pipeline_queue:Found 2345 job capsules to create
+[2026-12-07 00:00:52] [create] Work found; starting prepare-queue.yml
+[2026-12-07 00:00:54] [create] workflow_dispatch accepted (HTTP 204); run should appear in Actions.
+[2026-12-07 00:00:54] [create] === create run complete ===
