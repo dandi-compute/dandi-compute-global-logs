@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 0df30fe Throttled the blob backup array to 4 tasks at once (#418)
+Pulling ./dandi-compute-runner/
+HEAD is now at cf4b26d Scheduled Check backup at 23:30 UTC, after the day's nonblobs job (#138)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
