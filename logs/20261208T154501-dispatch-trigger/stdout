@@ -1,0 +1,11 @@
+[2026-12-08 15:45:44] [dispatch] === dispatch run starting (pid 531160) ===
+[2026-12-08 15:45:44] [dispatch] Sourcing /home/cb239/.dandi_env
+[2026-12-08 15:45:45] [dispatch] Maintenance-held pending jobs: 0 (threshold 5)
+[2026-12-08 15:45:45] [dispatch] Loading modules and activating conda environment
+[2026-12-08 15:45:45] [dispatch] Checking GitHub API reachability
+[2026-12-08 15:45:46] [dispatch] api.github.com reachable (HTTP 200)
+[2026-12-08 15:45:46] [dispatch] Checking for work: dandicompute jobs pending --silent
+[2026-12-08 15:46:30] INFO:dandi_compute_code.queue._pipeline_queue:Found 127 pending queue entries
+[2026-12-08 15:46:30] [dispatch] Work found; starting process-queue.yml
+[2026-12-08 15:46:32] [dispatch] workflow_dispatch accepted (HTTP 204); run should appear in Actions.
+[2026-12-08 15:46:32] [dispatch] === dispatch run complete ===
