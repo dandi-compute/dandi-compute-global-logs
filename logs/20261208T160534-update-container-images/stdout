@@ -1,0 +1,7 @@
+Pipeline 1.5.3 uses image tag 1.5.3
+Not cached yet: ghcr.io-allenneuraldynamics-aind-ephys-pipeline-base-1.5.3.img
+Not cached yet: ghcr.io-allenneuraldynamics-aind-ephys-pipeline-nwb-1.5.3.img
+Not cached yet: ghcr.io-allenneuraldynamics-aind-ephys-spikesort-kilosort4-1.5.3.img
+Not cached yet: ghcr.io-allenneuraldynamics-aind-ephys-spikesort-dartsort-1.5.3.img
+Submitted DANDI-Compute-Image-Cache job 32278306 to pull: ghcr.io-allenneuraldynamics-aind-ephys-pipeline-base-1.5.3.img ghcr.io-allenneuraldynamics-aind-ephys-pipeline-nwb-1.5.3.img ghcr.io-allenneuraldynamics-aind-ephys-spikesort-kilosort4-1.5.3.img ghcr.io-allenneuraldynamics-aind-ephys-spikesort-dartsort-1.5.3.img
+Its log will be processing/derivatives/logs/dandicompute-images/job-32278306_slurm.log. The next run checks whether it cached the images.
