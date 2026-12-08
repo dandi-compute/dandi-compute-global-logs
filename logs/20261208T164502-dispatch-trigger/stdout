@@ -1,0 +1,12 @@
+[2026-12-08 16:45:07] [dispatch] === dispatch run starting (pid 2573687) ===
+[2026-12-08 16:45:07] [dispatch] Sourcing /home/cb239/.dandi_env
+[2026-12-08 16:46:01] slurm_load_partitions: Socket timed out on send/recv operation
+[2026-12-08 16:46:01] [dispatch] Maintenance-held pending jobs: 0 (threshold 5)
+[2026-12-08 16:46:01] [dispatch] Loading modules and activating conda environment
+[2026-12-08 16:46:02] [dispatch] Checking GitHub API reachability
+[2026-12-08 16:46:02] [dispatch] api.github.com reachable (HTTP 200)
+[2026-12-08 16:46:02] [dispatch] Checking for work: dandicompute jobs pending --silent
+[2026-12-08 16:46:05] INFO:dandi_compute_code.queue._pipeline_queue:Found 127 pending queue entries
+[2026-12-08 16:46:05] [dispatch] Work found; starting process-queue.yml
+[2026-12-08 16:46:07] [dispatch] workflow_dispatch accepted (HTTP 204); run should appear in Actions.
+[2026-12-08 16:46:07] [dispatch] === dispatch run complete ===
