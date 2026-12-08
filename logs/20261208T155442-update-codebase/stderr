@@ -1,0 +1,12 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   0df30fe..4e39620  main       -> origin/main
+ * [new branch]      claude/busy-cannon-fuurkn -> origin/claude/busy-cannon-fuurkn
+ * [new branch]      claude/zen-maxwell-sy115w -> origin/claude/zen-maxwell-sy115w
+Updating files:  83% (5/6)Updating files: 100% (6/6)Updating files: 100% (6/6), done.
+From https://github.com/dandi-compute/dandi-compute-runner
+   cf4b26d..2e7c117  main       -> origin/main
+Updating files:  40% (13/32)Updating files:  43% (14/32)Updating files:  46% (15/32)Updating files:  50% (16/32)Updating files:  53% (17/32)Updating files:  56% (18/32)Updating files:  59% (19/32)Updating files:  62% (20/32)Updating files:  65% (21/32)Updating files:  68% (22/32)Updating files:  71% (23/32)Updating files:  75% (24/32)Updating files:  78% (25/32)Updating files:  81% (26/32)Updating files:  84% (27/32)Updating files:  87% (28/32)Updating files:  90% (29/32)Updating files:  93% (30/32)Updating files:  96% (31/32)Updating files: 100% (32/32)Updating files: 100% (32/32), done.
+From https://github.com/AllenNeuralDynamics/aind-ephys-pipeline
+   2915c76..9584f69  dev        -> origin/dev
+   2fb0f5b..a2f9dc2  main       -> origin/main
+ * [new tag]         1.5.3      -> 1.5.3
