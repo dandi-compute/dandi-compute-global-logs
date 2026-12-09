@@ -1,0 +1,6 @@
+Pruning from 001697 the job IDs confirmed identical in 001873: 261207b2f9cd
+
+261207b2f9cd: derivatives/dandisets-000/dandiset-000213/sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3540um-1288um-20160227-160227-121226_behavior+ecephys/pipeline-lfp/job-261207b2f9cd
+  nothing to delete: already absent from 001697
+
+1 of 1 capsule(s) were pruned from Dandiset 001697.
