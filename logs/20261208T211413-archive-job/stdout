@@ -1,0 +1,33 @@
+Copying job IDs from 001697 to 001873: 261207b2f9cd,261201265240,261201dc3526,261205bab31e,2612068fd63a,261130e755b9,26113034e260,2611302bb7c5,26113083df61,261130e075e1
+
+261207b2f9cd: derivatives/dandisets-000/dandiset-000213/sub-DT2/sub-DT2_ses-DT2-rPPC-rCCG-3540um-1288um-20160227-160227-121226_behavior+ecephys/pipeline-lfp/job-261207b2f9cd
+  copied 9, skipped 0, conflicts 0, errors 0
+
+261201265240: derivatives/dandisets-000/dandiset-000473/sub-147463/sub-147463_ses-147463-20191113-probe0_desc-raw_ecephys/pipeline-lfp/job-261201265240
+  copied 8, skipped 0, conflicts 0, errors 0
+
+261201dc3526: derivatives/dandisets-001/dandiset-001282/sub-C/sub-C_ses-20220218T140109_ecephys/pipeline-lfp/job-261201dc3526
+  copied 8, skipped 0, conflicts 0, errors 0
+
+261205bab31e: derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-261205bab31e
+  copied 8, skipped 0, conflicts 0, errors 0
+
+2612068fd63a: derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-4/sub-Chronic-Implant-4_obj-zzab4o_ecephys/pipeline-lfp/job-2612068fd63a
+  copied 8, skipped 0, conflicts 0, errors 0
+
+261130e755b9: derivatives/dandisets-001/dandiset-001475/sub-RMBE112m1/sub-RMBE112m1_ses-2b2F8_ephys/pipeline-lfp/job-261130e755b9
+  copied 4, skipped 0, conflicts 0, errors 0
+
+26113034e260: derivatives/dandisets-000/dandiset-000710/sub-VR32/sub-VR32_ecephys/pipeline-lfp/job-26113034e260
+  copied 4, skipped 0, conflicts 0, errors 0
+
+2611302bb7c5: derivatives/dandisets-001/dandiset-001603/sub-HO3/sub-HO3_ses-20250926T121244_ecephys/pipeline-lfp/job-2611302bb7c5
+  copied 4, skipped 0, conflicts 0, errors 0
+
+26113083df61: derivatives/dandisets-001/dandiset-001827/sub-240530/sub-240530_ses-19_ecephys/pipeline-lfp/job-26113083df61
+  copied 4, skipped 0, conflicts 0, errors 0
+
+261130e075e1: derivatives/dandisets-002/dandiset-002014/sub-Monkey-T/sub-Monkey-T_ses-09272024_ecephys/pipeline-lfp/job-261130e075e1
+  copied 4, skipped 0, conflicts 0, errors 0
+
+Copied 10 of 10 capsule(s) into Dandiset 001873.
