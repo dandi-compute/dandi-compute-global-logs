@@ -1,0 +1,6 @@
+INFO:dandi_compute_code.queue._pipeline_queue:Sleeping 18.87 seconds (jitter) before dispatching jobs
+WARNING:dandi_compute_code.dandiset._load_assets_jsonld_metadata:Unable to load metadata from https://dandiarchive.s3.amazonaws.com/dandisets/001697/draft/assets.jsonld: The read operation timed out
+INFO:dandi_compute_code.queue._pipeline_queue:Found 0 pending queue entries
+INFO:dandi_compute_code.queue._dispatch:No pending capsules for aind+ephys/lupin
+INFO:dandi_compute_code.queue._dispatch:No pending capsules for aind+ephys
+INFO:dandi_compute_code.queue._dispatch:No pending capsules for lfp
