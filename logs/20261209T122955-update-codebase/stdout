@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 379be0f Counted a blob copy the backfill recorded again from a running task's log once (#427)
+Pulling ./dandi-compute-runner/
+HEAD is now at 1cb7385 Installed the crontab in Update codebase, and upgraded the DANDI CLI in the cached environment (#144)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
