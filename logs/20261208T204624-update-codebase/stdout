@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 67788b0 Wrote the LFP in blocks bounded by the source span each one needs (#425)
+Pulling ./dandi-compute-runner/
+HEAD is now at d9b0c6d Rename SLURM job names to the dc- prefix, in lockstep with the matchers (#143)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
