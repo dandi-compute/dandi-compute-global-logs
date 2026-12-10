@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 379be0f64a8bec8f785bac07524880968f60c6d3, GitHub main 379be0f64a8bec8f785bac07524880968f60c6d3, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: backup_blobs_batch_0.lock backup_blobs_batch_1.lock backup_blobs_batch_2.lock backup_blobs_batch_4.lock verify_checksums_batch_11.lock verify_checksums_batch_12.lock verify_checksums_batch_13.lock verify_checksums_batch_9.lock
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    the replay itself exited 124: 2026-12-10T00:39:57-05:00 starting backup_blobs task 4 (job replay on node1320)
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    the replay itself exited 124: 2026-12-10T00:44:58-05:00 starting backup_blobs task 4 (job replay on node1320)
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 40.43% used, files 44.99% used
+- dandi-cli log files: 71
+- Directories holding the most files:
+    300401	~/.cache
+    110804	~/.conda
+    37017	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1563 capsules on the cluster: 1514 with their blob, 43 pointing at the wrong partition, 6 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 0
+- SLURM: 168 of 475 jobs and tasks since 2026-12-03 did not complete
+- Most frequent failures:
+    35  nf-preprocessing_(preprocessing) (CANCELLED, exit 0:0)
+    20  nf-job_dispatch_(job-dispatch) (CANCELLED, exit 0:0)
+    13  dandicompute-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    12  nf-nwb_ecephys_(nwb-ecephys) (CANCELLED, exit 0:0)
+    11  DANDI-Backup-Blobs (TIMEOUT, exit 0:0)
+    9  DANDI-Compute-Submitter (TIMEOUT, exit 0:0)
+    7  nf-preprocessing_(preprocessing) (OUT_OF_MEMORY, exit 0:125)
+    6  dandicompute-dispatch-aind-ephys (FAILED, exit 1:0)
+    5  nf-spikesort_lupin_(spikesort-lupin) (OUT_OF_MEMORY, exit 0:125)
+    5  dandicompute-dispatch-lfp (FAILED, exit 1:0)
+- Most frequent errors of failed jobs:
+         16 .<path>: line <n>: <n> Killed python -u run_capsule.py "$@"
+         12 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO TIME LIMIT ***
+          9 slurm_load_jobs error: Socket timed out on send<path> operation
+          7 requests.exceptions.HTTPError: Error <n> while sending POST request to https:<path>: {"contentSize":["Ensure this value is greater than or equal to <n>."]}
+          7 <path>: <path>: No such file or directory
+          7 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: Detected <n> oom_kill event in StepId=<n>.batch. Some of the step tasks have been OOM Killed.
+          6 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO PREEMPTION ***
+          4 ValueError: ProbeGroup.get_slice() with empty selection is not handled
+          3 ValueError: No threading layer could be loaded.
+          3 dandi.exceptions.NotFoundError: No assets found under folder 'derivatives<path>'
