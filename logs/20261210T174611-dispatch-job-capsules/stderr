@@ -1,0 +1,7 @@
+INFO:dandi_compute_code.queue._pipeline_queue:Sleeping 20.84 seconds (jitter) before dispatching jobs
+INFO:dandi_compute_code.queue._pipeline_queue:Found 144 pending queue entries
+WARNING:dandi_compute_code.queue._queue_utils:Unable to read a text asset from https://dandiarchive.s3.amazonaws.com/blobs/5ef/ff8/5efff883-52c4-4e8e-9684-51b77547efa8: <urlopen error [Errno 104] Connection reset by peer>
+INFO:dandi_compute_code.queue._capsule_resources:Could not read requested resources for 1 capsule(s); they fall back to pipeline defaults
+INFO:dandi_compute_code.queue._dispatch:Dispatcher dc-dispatch-aind-ephys-lupin is still active as job(s) 32334261_1, 32334261_4, 32334261_5, 32334261_2; leaving its array to be exhausted
+INFO:dandi_compute_code.queue._dispatch:Dispatcher dc-dispatch-aind-ephys is still active as job(s) 32282421_[3-66,68,70-127], 32282421_69, 32282421_67; leaving its array to be exhausted
+INFO:dandi_compute_code.queue._dispatch:No pending capsules for lfp
