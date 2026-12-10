@@ -1,0 +1,13 @@
+Added 0 copies from the blob backup's logs to the ledger of blob copies.
+::error title=Blob copied again::The blob backup copied again, in the last 3 days, a blob it had copied before, for no reason the ledger knows of.
+The 6 task logs of the 1 dc-Backup-Blobs array jobs that wrote in the last 3 days show 761 blobs copied, 761 distinct.
+Between 2026-12-07T06:07:07-05:00 and 2026-12-10T06:07:06-05:00 the bucket went from 985276 to 988913 blobs (3637).
+The ledger of blob copies (/orcd/data/dandi/001/backup/blob_copies.tsv) holds 189551 copies of 189550 distinct blobs since 2026-11-22T15:01:35Z.
+In the last 3 days: 8690 copies of 8689 distinct blobs.
+1 blobs were ever copied more than once, in 1 later copies: 1 unexplained, none explained.
+1 unexplained copies of blobs copied before, in the last 3 days:
+  blobs/3d4/75e/3d475ef0-585f-4412-9c86-b35670d931e6 copy 2 by 32316583_3 (the one before by 32437533), before 2026-12-10T01:16:27Z: unexplained
+A blob is copied only when the mirror has no copy of the bucket's size. Neither a checksum mismatch
+nor a blob no longer in the bucket deleted the copy before, and its size did not change, so something
+else deleted or changed it: see the logs of both tasks. Every such copy is listed at
+https://github.com/dandi-compute/dandi-compute-global-logs/blob/blob-copy-repeats/blob-copy-repeats.tsv
