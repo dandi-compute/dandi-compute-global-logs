@@ -1,0 +1,7 @@
+INFO:dandi_compute_code.queue._pipeline_queue:Sleeping 24.21 seconds (jitter) before dispatching jobs
+INFO:dandi_compute_code.queue._pipeline_queue:Found 161 pending queue entries
+INFO:dandi_compute_code.queue._dispatch:Dispatcher dc-dispatch-aind-ephys-lupin is still active as job(s) 32334261_5, 32334261_1, 32334261_4, 32334261_2; leaving its array to be exhausted
+INFO:dandi_compute_code.queue._dispatch:Dispatcher dc-dispatch-aind-ephys is still active as job(s) 32282421_[3-66,68,70-127], 32282421_69, 32282421_67; leaving its array to be exhausted
+INFO:dandi_compute_code.queue._dispatch:Dispatching 2 capsule(s) for lfp as array dc-dispatch-lfp requesting 16GB / 1 CPU / mit_preemptable / 48:00:00 (at most 2 at a time)
+INFO:dandi_compute_code.queue._dispatch:sbatch returned code 0; stdout: Submitted batch job 32598975
+
