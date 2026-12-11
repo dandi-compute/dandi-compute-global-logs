@@ -1,0 +1,6 @@
+dc-Backup-Blobs: 3 completed, 0 failed, 0 ended otherwise in the last 24 hours; 4 still pending or running.
+dc-Backup-Nonblobs: 1 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+dc-Update-Backup-Dashboard: 1 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+dc-Verify-Checksums: 17 completed, 0 found checksum mismatches, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+dc-Verify-Blobs: 1 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
+dc-Backup-Priority-Blobs: 6 completed, 0 failed, 0 ended otherwise in the last 24 hours; 0 still pending or running.
