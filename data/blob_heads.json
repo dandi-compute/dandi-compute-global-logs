@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-11T06:07:49-05:00",
+  "updated": "2026-12-12T06:07:14-05:00",
   "partitions": {
     "001": {
       "size_bytes": 967570232442880,
-      "used_bytes": 824348946464768
+      "used_bytes": 826790744424448
     },
     "002": {
       "size_bytes": 681697209221120,
-      "used_bytes": 512317354672128
+      "used_bytes": 516170126983168
     }
   },
   "heads": [
     {
       "head": "0",
       "partition": "001",
-      "remote_bytes": 94352351349904,
-      "remote_objects": 62207,
+      "remote_bytes": 94484347758124,
+      "remote_objects": 62333,
       "subdirectories": {
         "001": 256,
         "002": 0
@@ -24,8 +24,8 @@
     {
       "head": "1",
       "partition": "001",
-      "remote_bytes": 89695082652258,
-      "remote_objects": 62006,
+      "remote_bytes": 89906090159792,
+      "remote_objects": 62139,
       "subdirectories": {
         "001": 256,
         "002": 0
@@ -34,8 +34,8 @@
     {
       "head": "2",
       "partition": "001",
-      "remote_bytes": 89188563977383,
-      "remote_objects": 61974,
+      "remote_bytes": 89422629076007,
+      "remote_objects": 62127,
       "subdirectories": {
         "001": 256,
         "002": 0
@@ -44,8 +44,8 @@
     {
       "head": "3",
       "partition": "001",
-      "remote_bytes": 86951860051188,
-      "remote_objects": 62249,
+      "remote_bytes": 87119407948481,
+      "remote_objects": 62420,
       "subdirectories": {
         "001": 256,
         "002": 0
@@ -54,8 +54,8 @@
     {
       "head": "4",
       "partition": "001",
-      "remote_bytes": 89350774246534,
-      "remote_objects": 61849,
+      "remote_bytes": 89490876760146,
+      "remote_objects": 61977,
       "subdirectories": {
         "001": 256,
         "002": 0
@@ -64,8 +64,8 @@
     {
       "head": "5",
       "partition": "001",
-      "remote_bytes": 92443977161869,
-      "remote_objects": 61585,
+      "remote_bytes": 92654054862415,
+      "remote_objects": 61734,
       "subdirectories": {
         "001": 256,
         "002": 0
@@ -74,8 +74,8 @@
     {
       "head": "6",
       "partition": "001",
-      "remote_bytes": 90867867468756,
-      "remote_objects": 61768,
+      "remote_bytes": 91063938185075,
+      "remote_objects": 61916,
       "subdirectories": {
         "001": 256,
         "002": 0
@@ -84,8 +84,8 @@
     {
       "head": "7",
       "partition": "001",
-      "remote_bytes": 86382408263846,
-      "remote_objects": 61744,
+      "remote_bytes": 86550718818185,
+      "remote_objects": 61896,
       "subdirectories": {
         "001": 256,
         "002": 0
@@ -94,8 +94,8 @@
     {
       "head": "8",
       "partition": "001",
-      "remote_bytes": 86858059026582,
-      "remote_objects": 61992,
+      "remote_bytes": 87112571153821,
+      "remote_objects": 62148,
       "subdirectories": {
         "001": 256,
         "002": 0
@@ -104,8 +104,8 @@
     {
       "head": "9",
       "partition": "001",
-      "remote_bytes": 92034282717578,
-      "remote_objects": 61739,
+      "remote_bytes": 92253995950487,
+      "remote_objects": 61884,
       "subdirectories": {
         "001": 256,
         "002": 0
@@ -114,8 +114,8 @@
     {
       "head": "a",
       "partition": "002",
-      "remote_bytes": 89165683844809,
-      "remote_objects": 61506,
+      "remote_bytes": 89405255929886,
+      "remote_objects": 61653,
       "subdirectories": {
         "001": 0,
         "002": 256
@@ -124,8 +124,8 @@
     {
       "head": "b",
       "partition": "002",
-      "remote_bytes": 90199881254075,
-      "remote_objects": 62048,
+      "remote_bytes": 90392240443223,
+      "remote_objects": 62192,
       "subdirectories": {
         "001": 0,
         "002": 256
@@ -134,8 +134,8 @@
     {
       "head": "c",
       "partition": "002",
-      "remote_bytes": 89253680706457,
-      "remote_objects": 62010,
+      "remote_bytes": 89386385687926,
+      "remote_objects": 62149,
       "subdirectories": {
         "001": 0,
         "002": 256
@@ -144,8 +144,8 @@
     {
       "head": "d",
       "partition": "002",
-      "remote_bytes": 88995819993573,
-      "remote_objects": 61456,
+      "remote_bytes": 89177911558858,
+      "remote_objects": 61570,
       "subdirectories": {
         "001": 0,
         "002": 256
@@ -154,8 +154,8 @@
     {
       "head": "e",
       "partition": "002",
-      "remote_bytes": 94158949044304,
-      "remote_objects": 62254,
+      "remote_bytes": 94403067482357,
+      "remote_objects": 62395,
       "subdirectories": {
         "001": 0,
         "002": 256
@@ -164,8 +164,8 @@
     {
       "head": "f",
       "partition": "002",
-      "remote_bytes": 92653876782661,
-      "remote_objects": 61971,
+      "remote_bytes": 92787802450917,
+      "remote_objects": 62115,
       "subdirectories": {
         "001": 0,
         "002": 256
