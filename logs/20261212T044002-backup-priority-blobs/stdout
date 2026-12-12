@@ -1,0 +1,2 @@
+Deleted 0 backup logs older than 30 days from /orcd/data/dandi/001/backup/logs.
+Sat Dec 12 04:40:04 EST 2026: 1 dc-Backup-Priority-Blobs job(s) already pending or running, skipping: sbatch --job-name=dc-Backup-Priority-Blobs --output=/orcd/data/dandi/001/backup/logs/%x-%j.log --error=/orcd/data/dandi/001/backup/logs/%x-%j.log /orcd/data/dandi/001/dandi-compute/dandi-compute-core/src/dandi_compute_code/backup/slurm/backup_priority_blobs_deployment.sh
