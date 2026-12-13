@@ -1,0 +1,4 @@
+[2026-12-13 16:30:04] [dispatch] === dispatch run starting (pid 2479256) ===
+[2026-12-13 16:30:04] [dispatch] Sourcing /home/cb239/.dandi_env
+[2026-12-13 16:30:04] [dispatch] Maintenance-held pending jobs: 6 (threshold 5)
+[2026-12-13 16:30:04] [dispatch] At/over maintenance threshold; skipping dispatch.
