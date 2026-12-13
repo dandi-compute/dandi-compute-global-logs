@@ -1,0 +1,5 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   379be0f..4c74c2b  main          -> origin/main
+ * [new branch]      eviction-plan -> origin/eviction-plan
+From https://github.com/AllenNeuralDynamics/aind-ephys-pipeline
+ * [new branch]      test-drop-page-cache -> origin/test-drop-page-cache

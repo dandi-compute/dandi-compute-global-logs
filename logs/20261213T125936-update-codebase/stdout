@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 4c74c2b Recorded a blob copy as starting when the backup found the blob missing (#433)
+Pulling ./dandi-compute-runner/
+HEAD is now at 1cb7385 Installed the crontab in Update codebase, and upgraded the DANDI CLI in the cached environment (#144)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
