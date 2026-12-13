@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 1a0b649 Stopped mirroring embargoed blobs (#435)
+Pulling ./dandi-compute-runner/
+HEAD is now at af9d0cf Evicted the least used blobs every day at 20:00, and published the evictions (#145)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
