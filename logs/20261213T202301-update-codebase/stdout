@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 76101b6 Let dispatch arrays start shortened before maintenance reservations (#436)
+Pulling ./dandi-compute-runner/
+HEAD is now at 88a30ee Record SLURM reservations in the monitor and keep squeue's full pending reason (#146)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
