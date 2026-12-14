@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 76101b6e065db09e94c1b278e46fc380ebf628fe, GitHub main 76101b6e065db09e94c1b278e46fc380ebf628fe, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: backup_blobs_batch_9.lock
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    none
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    none
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 40.41% used, files 45.28% used
+- dandi-cli log files: 5
+- Directories holding the most files:
+    166176	~/.cache (at least; counting stopped after 300 seconds)
+    110804	~/.conda
+    36951	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1614 capsules on the cluster: 1565 with their blob, 43 pointing at the wrong partition, 6 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 0
+- SLURM: 83 of 464 jobs and tasks since 2026-12-07 did not complete
+- Most frequent failures:
+    20  nf-job_dispatch_(job-dispatch) (CANCELLED, exit 0:0)
+    6  nf-nwb_ecephys_(nwb-ecephys) (OUT_OF_MEMORY, exit 0:125)
+    5  nf-preprocessing_(preprocessing) (OUT_OF_MEMORY, exit 0:125)
+    5  dandicompute-dispatch-aind-ephys (FAILED, exit 1:0)
+    4  nf-spikesort_lupin_(spikesort-lupin) (OUT_OF_MEMORY, exit 0:125)
+    4  dc-dispatch-lfp (FAILED, exit 1:0)
+    4  dc-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    3  nf-spikesort_dartsort_(spikesort-dartsort) (FAILED, exit 140:0)
+    3  nf-quality_control_(quality-control) (OUT_OF_MEMORY, exit 0:125)
+    3  nf-postprocessing_(postprocessing) (OUT_OF_MEMORY, exit 0:125)
+- Most frequent errors of failed jobs:
+         12 .<path>: line <n>: <n> Killed python -u run_capsule.py "$@"
+          8 concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.
+          6 PermissionError: <path>, owned by uid <n>
+          4 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO PREEMPTION ***
+          3 ValueError: No threading layer could be loaded.
+          3 slurm_load_jobs error: Connection reset by peer
+          3 dandi.exceptions.NotFoundError: No assets found under folder 'derivatives<path>'
+          2 ZeroDivisionError: division by zero
+          2 slurm_load_jobs error: Socket timed out on send<path> operation
+          2 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: Detected <n> oom_kill event in StepId=<n>.batch. Some of the step tasks have been OOM Killed.
