@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 76101b6e065db09e94c1b278e46fc380ebf628fe, GitHub main 76101b6e065db09e94c1b278e46fc380ebf628fe, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: backup_blobs_batch_4.lock backup_blobs_batch_5.lock backup_blobs_batch_6.lock backup_blobs_batch_7.lock
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    the replay itself exited 124: 2026-12-16T02:22:18-05:00 starting backup_blobs task 4 (job replay on node2429)
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    the replay itself exited 124: 2026-12-16T02:27:19-05:00 starting backup_blobs task 4 (job replay on node2429)
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 40.41% used, files 45.42% used
+- dandi-cli log files: 57
+- Directories holding the most files:
+    304724	~/.cache
+    110804	~/.conda
+    37003	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1631 capsules on the cluster: 1582 with their blob, 43 pointing at the wrong partition, 6 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 0
+- SLURM: 77 of 492 jobs and tasks since 2026-12-09 did not complete
+- Most frequent failures:
+    25  nf-job_dispatch_(job-dispatch) (CANCELLED, exit 0:0)
+    6  nf-nwb_ecephys_(nwb-ecephys) (OUT_OF_MEMORY, exit 0:125)
+    5  dc-dispatch-lfp (FAILED, exit 1:0)
+    5  dc-dispatch-aind-ephys-lupin (PREEMPTED, exit 0:0)
+    5  dc-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    5  dandicompute-dispatch-aind-ephys (FAILED, exit 1:0)
+    3  nf-job_dispatch_(job-dispatch) (FAILED, exit 1:0)
+    3  dc-man (TIMEOUT, exit 0:0)
+    3  dc-dispatch-aind-ephys (FAILED, exit 1:0)
+    2  nf-quality_control_(quality-control) (OUT_OF_MEMORY, exit 0:125)
+- Most frequent errors of failed jobs:
+          8 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO PREEMPTION ***
+          8 concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.
+          6 PermissionError: <path>, owned by uid <n>
+          3 slurm_load_jobs error: Socket timed out on send<path> operation
+          3 slurm_load_jobs error: Connection reset by peer
+          3 .<path>: line <n>: <n> Killed python -u run_capsule.py "$@"
+          3 dandi.exceptions.NotFoundError: No assets found under folder 'derivatives<path>'
+          2 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO TIME LIMIT ***
+          1 ValueError: The NWB file has <n> ElectricalSeries under acquisition (Ephys_experiment<n>_recording<n>, Ephys_experiment<n>_recording<n>, Ephys_experiment<n>_recording<n>, Ephys_experiment<n>_recording<n>, Ephys_experiment<n>_recording<n>, Ephys_experiment<n>_recording<n>). The LFP pipeline runs on o
+          1 ValueError: The NWB file has <n> ElectricalSeries under acquisition (ElectricalSeries_stream_<n>_Filter_<n>_Spike_Filter_Filter_Data<n>, ElectricalSeries_stream_<n>_Filter_<n>_Notch_Filter_Filter_Data<n>). The LFP pipeline runs on one continuous recording and cannot tell which of them to use.
