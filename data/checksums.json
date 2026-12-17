@@ -1,0 +1,199 @@
+{
+  "updated": "2026-12-17T06:10:47-05:00",
+  "stale_days": 7,
+  "heads": [
+    {
+      "head": "0",
+      "recorded": false,
+      "stale": true
+    },
+    {
+      "head": "1",
+      "recorded": false,
+      "stale": true
+    },
+    {
+      "head": "2",
+      "recorded": false,
+      "stale": true
+    },
+    {
+      "head": "3",
+      "recorded": false,
+      "stale": true
+    },
+    {
+      "head": "4",
+      "recorded": false,
+      "stale": true
+    },
+    {
+      "head": "5",
+      "recorded": false,
+      "stale": true
+    },
+    {
+      "head": "6",
+      "recorded": false,
+      "stale": true
+    },
+    {
+      "head": "7",
+      "recorded": false,
+      "stale": true
+    },
+    {
+      "head": "8",
+      "recorded": false,
+      "stale": true
+    },
+    {
+      "head": "9",
+      "recorded": false,
+      "stale": true
+    },
+    {
+      "head": "a",
+      "recorded": false,
+      "stale": true
+    },
+    {
+      "head": "b",
+      "started": "2026-12-16T18:04:42+00:00",
+      "ended": "2026-12-16T18:19:15+00:00",
+      "finished": true,
+      "stopped_by": null,
+      "listed": true,
+      "rehash_days": 90.0,
+      "mirrored_blobs": 62405,
+      "mirrored_bytes": 90384704232180,
+      "current_blobs": 62175,
+      "current_bytes": 90318463895019,
+      "never_read_blobs": 0,
+      "never_read_bytes": 0,
+      "overdue_blobs": 0,
+      "overdue_bytes": 0,
+      "unverifiable_blobs": 0,
+      "mismatched_blobs": 0,
+      "oldest_checksum": "2026-11-22T01:36:37+00:00",
+      "recorded": true,
+      "stale": false
+    },
+    {
+      "head": "c",
+      "started": "2026-12-16T18:07:45+00:00",
+      "ended": "2026-12-16T18:17:01+00:00",
+      "finished": true,
+      "stopped_by": null,
+      "listed": true,
+      "rehash_days": 90.0,
+      "mirrored_blobs": 62137,
+      "mirrored_bytes": 89349232129031,
+      "current_blobs": 62137,
+      "current_bytes": 89349232129031,
+      "never_read_blobs": 0,
+      "never_read_bytes": 0,
+      "overdue_blobs": 0,
+      "overdue_bytes": 0,
+      "unverifiable_blobs": 0,
+      "mismatched_blobs": 0,
+      "oldest_checksum": "2026-11-22T02:36:35+00:00",
+      "recorded": true,
+      "stale": false
+    },
+    {
+      "head": "d",
+      "started": "2026-12-16T18:24:16+00:00",
+      "ended": "2026-12-16T18:34:56+00:00",
+      "finished": true,
+      "stopped_by": null,
+      "listed": true,
+      "rehash_days": 90.0,
+      "mirrored_blobs": 61584,
+      "mirrored_bytes": 89293644563739,
+      "current_blobs": 61584,
+      "current_bytes": 89293644563739,
+      "never_read_blobs": 0,
+      "never_read_bytes": 0,
+      "overdue_blobs": 0,
+      "overdue_bytes": 0,
+      "unverifiable_blobs": 0,
+      "mismatched_blobs": 0,
+      "oldest_checksum": "2026-11-22T02:50:32+00:00",
+      "recorded": true,
+      "stale": false
+    },
+    {
+      "head": "e",
+      "started": "2026-12-16T18:24:16+00:00",
+      "ended": "2026-12-16T18:37:28+00:00",
+      "finished": true,
+      "stopped_by": null,
+      "listed": true,
+      "rehash_days": 90.0,
+      "mirrored_blobs": 62411,
+      "mirrored_bytes": 94542048382949,
+      "current_blobs": 62411,
+      "current_bytes": 94542048382949,
+      "never_read_blobs": 0,
+      "never_read_bytes": 0,
+      "overdue_blobs": 0,
+      "overdue_bytes": 0,
+      "unverifiable_blobs": 0,
+      "mismatched_blobs": 0,
+      "oldest_checksum": "2026-11-22T09:53:36+00:00",
+      "recorded": true,
+      "stale": false
+    },
+    {
+      "head": "f",
+      "started": "2026-12-16T18:24:22+00:00",
+      "ended": "2026-12-16T18:54:16+00:00",
+      "finished": true,
+      "stopped_by": null,
+      "listed": true,
+      "rehash_days": 90.0,
+      "mirrored_blobs": 62119,
+      "mirrored_bytes": 92828684283568,
+      "current_blobs": 62119,
+      "current_bytes": 92828684283568,
+      "never_read_blobs": 0,
+      "never_read_bytes": 0,
+      "overdue_blobs": 0,
+      "overdue_bytes": 0,
+      "unverifiable_blobs": 0,
+      "mismatched_blobs": 0,
+      "oldest_checksum": "2026-11-22T13:38:13+00:00",
+      "recorded": true,
+      "stale": false
+    }
+  ],
+  "total": {
+    "mirrored_blobs": 310656,
+    "mirrored_bytes": 456398313591467,
+    "current_blobs": 310426,
+    "current_bytes": 456332073254306,
+    "never_read_blobs": 0,
+    "never_read_bytes": 0,
+    "overdue_blobs": 0,
+    "overdue_bytes": 0,
+    "unverifiable_blobs": 0,
+    "mismatched_blobs": 0,
+    "oldest_checksum": "2026-11-22T01:36:37+00:00",
+    "last_run": "2026-12-16T18:54:16+00:00",
+    "stale_heads": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "a"
+    ],
+    "stale_days": 7
+  }
+}
