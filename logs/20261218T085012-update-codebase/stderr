@@ -1,0 +1,9 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   e1454a8..61447e5  main       -> origin/main
+   afb64c0..60342c9  claude/zen-maxwell-p1xnhk -> origin/claude/zen-maxwell-p1xnhk
+From https://github.com/dandi-compute/dandi-compute-runner
+   87be24a..d7e1c65  main       -> origin/main
+Updating files:  84% (16/19)Updating files:  89% (17/19)Updating files:  94% (18/19)Updating files: 100% (19/19)Updating files: 100% (19/19), done.
+From https://github.com/AllenNeuralDynamics/aind-ephys-pipeline
+   346834f..83ac8c6  support-zarrv3 -> origin/support-zarrv3
+   c0a6d37..f39c924  zarrv3         -> origin/zarrv3
