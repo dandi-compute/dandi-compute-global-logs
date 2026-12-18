@@ -1,0 +1,6 @@
+remote: Internal Server Error        
+remote: Request ID A150:3A1B22:A7B01D:C6F1E9:6B254A82        
+remote: Time 2026-12-18T15:00:23Z
+To https://github.com/dandi-compute/dandi-compute-global-logs.git
+ ! [remote rejected]       logs/2026-12-18 -> logs/2026-12-18 (Internal Server Error)
+error: failed to push some refs to 'https://github.com/dandi-compute/dandi-compute-global-logs.git'
