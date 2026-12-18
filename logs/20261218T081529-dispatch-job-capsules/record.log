@@ -1,0 +1,10 @@
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': The requested URL returned error: 403
+2026-12-18 08:17:08 could not fetch from GitHub
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': The requested URL returned error: 403
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': The requested URL returned error: 403
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': The requested URL returned error: 403
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': The requested URL returned error: 403
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': The requested URL returned error: 403
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': The requested URL returned error: 403
+2026-12-18 08:17:45 could not push logs/2026-12-18 from the shared checkout; it stays there for the next push
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': The requested URL returned error: 403
