@@ -1,0 +1,6 @@
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': Failed to connect to github.com port 443: Connection refused
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': Failed to connect to github.com port 443: Connection refused
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': Failed to connect to github.com port 443: Connection refused
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': Failed to connect to github.com port 443: Connection refused
+fatal: unable to access 'https://github.com/dandi-compute/dandi-compute-global-logs.git/': Failed to connect to github.com port 443: Connection refused
+2026-12-18 15:07:36 could not push logs/2026-12-18 from the shared checkout; it stays there for the next push
