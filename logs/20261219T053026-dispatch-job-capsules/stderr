@@ -1,0 +1,5 @@
+INFO:dandi_compute_code.queue._pipeline_queue:Sleeping 8.08 seconds (jitter) before dispatching jobs
+INFO:dandi_compute_code.queue._pipeline_queue:Found 109 pending queue entries
+INFO:dandi_compute_code.queue._dispatch:Dispatcher dc-dispatch-aind-ephys-lupin is still active as job(s) 33140180_20, 33140180_18, 33140180_17, 33140180_16, 33140180_14, 33140180_13, 33140180_12, 33140180_10, 33140180_7, 33140180_3, 33140180_19, 33140180_15, 33140180_5, 33140180_4, 33140180_11, 33140180_2, 33140180_8, 33140180_6, 33140180_9, 33140180_1; leaving its array to be exhausted
+INFO:dandi_compute_code.queue._dispatch:Dispatcher dc-dispatch-aind-ephys is still active as job(s) 33578406_[3-189], 33578406_1, 33578406_2; leaving its array to be exhausted
+INFO:dandi_compute_code.queue._dispatch:No pending capsules for lfp
