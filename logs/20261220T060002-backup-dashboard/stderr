@@ -1,0 +1,2 @@
+sbatch: error: Batch job submission failed: Socket timed out on send/recv operation
+Submitting dc-Update-Backup-Dashboard failed (exit 1).
