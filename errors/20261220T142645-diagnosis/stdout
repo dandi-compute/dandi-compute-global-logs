@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 61447e5fc34c40976ede96dde53d9a8cd0950966, GitHub main ca0930633c24d39e7716f798043814827f938a72, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: backup_blobs_batch_10.lock backup_blobs_batch_6.lock backup_blobs_batch_7.lock backup_blobs_batch_9.lock
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    none
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    none
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 36.02% used, files 45.77% used
+- dandi-cli log files: 3
+- Directories holding the most files:
+    308261	~/.cache
+    110804	~/.conda
+    36949	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1699 capsules on the cluster: 1650 with their blob, 47 pointing at the wrong partition, 2 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 0
+- SLURM: 97 of 523 jobs and tasks since 2026-12-13 did not complete
+- Most frequent failures:
+    44  nf-job_dispatch_(job-dispatch) (CANCELLED, exit 0:0)
+    9  dc-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    6  nf-nwb_ecephys_(nwb-ecephys) (OUT_OF_MEMORY, exit 0:125)
+    6  dc-dispatch-lfp (FAILED, exit 1:0)
+    4  nf-job_dispatch_(job-dispatch) (FAILED, exit 1:0)
+    4  dc-dispatch-aind-ephys (CANCELLED, exit 0:0)
+    3  dc-man (TIMEOUT, exit 0:0)
+    3  dc-dispatch-aind-ephys (PREEMPTED, exit 0:0)
+    2  nf-quality_control_(quality-control) (OUT_OF_MEMORY, exit 0:125)
+    2  nf-preprocessing_(preprocessing) (OUT_OF_MEMORY, exit 0:125)
+- Most frequent errors of failed jobs:
+          8 PermissionError: <path>, owned by uid <n>
+          8 concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.
+          6 dandi.exceptions.NotFoundError: No assets found under folder 'derivatives<path>'
+          5 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO PREEMPTION ***
+          4 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE to SIGNAL Terminated ***
+          3 .<path>: line <n>: <n> Killed python -u run_capsule.py "$@"
+          2 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO TIME LIMIT ***
+          2 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO JOB REQUEUE ***
+          1 ValueError: The NWB file has no ElectricalSeries under acquisition to extract the LFP from.
+          1 ValueError: The NWB file has <n> ElectricalSeries under acquisition (ElectricalSeries<n>, ElectricalSeries<n>, ElectricalSeries<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeE
