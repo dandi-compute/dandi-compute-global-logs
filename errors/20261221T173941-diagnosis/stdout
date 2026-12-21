@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 61447e5fc34c40976ede96dde53d9a8cd0950966, GitHub main ca0930633c24d39e7716f798043814827f938a72, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: backup_blobs_batch_9.lock
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    none
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    none
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 36.03% used, files 45.88% used
+- dandi-cli log files: 33
+- Directories holding the most files:
+    309410	~/.cache
+    110804	~/.conda
+    36979	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1716 capsules on the cluster: 1667 with their blob, 47 pointing at the wrong partition, 2 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 0
+- SLURM: 91 of 493 jobs and tasks since 2026-12-14 did not complete
+- Most frequent failures:
+    46  nf-job_dispatch_(job-dispatch) (CANCELLED, exit 0:0)
+    11  dc-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    8  nf-job_dispatch_(job-dispatch) (FAILED, exit 1:0)
+    6  dc-dispatch-lfp (FAILED, exit 1:0)
+    4  dc-dispatch-aind-ephys (FAILED, exit 1:0)
+    4  dc-dispatch-aind-ephys (CANCELLED, exit 0:0)
+    3  dc-man (TIMEOUT, exit 0:0)
+    3  dc-dispatch-aind-ephys (PREEMPTED, exit 0:0)
+    2  dc-Backup-Blobs (TIMEOUT, exit 0:0)
+    2  dandicompute-dispatch-aind-ephys (FAILED, exit 1:0)
+- Most frequent errors of failed jobs:
+         16 PermissionError: <path>, owned by uid <n>
+          6 dandi.exceptions.NotFoundError: No assets found under folder 'derivatives<path>'
+          5 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO PREEMPTION ***
+          4 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE to SIGNAL Terminated ***
+          2 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO TIME LIMIT ***
+          2 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO JOB REQUEUE ***
+          1 ValueError: The NWB file has no ElectricalSeries under acquisition to extract the LFP from.
+          1 ValueError: The NWB file has <n> ElectricalSeries under acquisition (ElectricalSeries<n>, ElectricalSeries<n>, ElectricalSeries<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeE
+          1 ValueError: The NWB file has <n> ElectricalSeries under acquisition (ecephys.eeg, ecephys.ieeg, ecephys.lfp). The LFP pipeline runs on one continuous recording and cannot tell which of them to use.
+          1 ValueError: The length of the input vector x must be greater than padlen, which is <n>.
