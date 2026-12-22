@@ -1,0 +1,67 @@
+INFO:dandi_compute_code.queue._queue_utils:Dropped 22 content IDs from excluded Dandisets ['000897', '001275']
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/default/9da9f8fc-7b51-4b11-9260-d10cf4c3ea87.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/dartsort/9da9f8fc-7b51-4b11-9260-d10cf4c3ea87.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/lupin/9da9f8fc-7b51-4b11-9260-d10cf4c3ea87.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/default/c4d2e4bb-e08b-4e35-847f-97e9f14751f5.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/dartsort/c4d2e4bb-e08b-4e35-847f-97e9f14751f5.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/lupin/c4d2e4bb-e08b-4e35-847f-97e9f14751f5.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/default/cb856774-637d-4caf-ac3a-719a47913188.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/dartsort/cb856774-637d-4caf-ac3a-719a47913188.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/lupin/cb856774-637d-4caf-ac3a-719a47913188.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Skipping aind+ephys/1.5.3/default/cff26e47-3362-46e6-b8bb-f1cf878dc01e: a job capsule already exists.
+INFO:dandi_compute_code.queue._pipeline_queue:Skipping aind+ephys/1.5.3/dartsort/cff26e47-3362-46e6-b8bb-f1cf878dc01e: a job capsule already exists.
+INFO:dandi_compute_code.queue._pipeline_queue:Skipping aind+ephys/1.5.3/lupin/cff26e47-3362-46e6-b8bb-f1cf878dc01e: a job capsule already exists.
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/default/5bc52972-2a99-4c81-867f-62004f49fde2.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/dartsort/5bc52972-2a99-4c81-867f-62004f49fde2.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/lupin/5bc52972-2a99-4c81-867f-62004f49fde2.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Skipping aind+ephys/1.5.3/default/985bad23-821c-46b5-bf9a-e505c2aa2bd3: a job capsule already exists.
+INFO:dandi_compute_code.queue._pipeline_queue:Skipping aind+ephys/1.5.3/dartsort/985bad23-821c-46b5-bf9a-e505c2aa2bd3: a job capsule already exists.
+INFO:dandi_compute_code.queue._pipeline_queue:Skipping aind+ephys/1.5.3/lupin/985bad23-821c-46b5-bf9a-e505c2aa2bd3: a job capsule already exists.
+INFO:dandi_compute_code.queue._pipeline_queue:Skipping aind+ephys/1.5.3/default/92ecfb86-b844-4ab1-99c5-9e5e172f9a67: a job capsule already exists.
+INFO:dandi_compute_code.queue._pipeline_queue:Skipping aind+ephys/1.5.3/dartsort/92ecfb86-b844-4ab1-99c5-9e5e172f9a67: a job capsule already exists.
+INFO:dandi_compute_code.queue._pipeline_queue:Skipping aind+ephys/1.5.3/lupin/92ecfb86-b844-4ab1-99c5-9e5e172f9a67: a job capsule already exists.
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/default/fecce052-19ae-43bb-9961-db1d75fddd37.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/dartsort/fecce052-19ae-43bb-9961-db1d75fddd37.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for aind+ephys/1.5.3/lupin/fecce052-19ae-43bb-9961-db1d75fddd37.
+INFO:dandi_compute_code.aind_ephys_pipeline._prepare_job:Writing job files to /orcd/data/dandi/001/dandi-compute/aind-ephys-pipeline/pipeline
+INFO:dandi:Found 7 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Reached the creation limit of 15 job capsules.
+WARNING:dandi_compute_code.queue._queue_utils:Job capsule derivatives/dandisets-000/dandiset-000732/sub-U/sub-U_ses-20231119T113000_obj-zvgjcc_ecephys/pipeline-aind+ephys/job-26122267fcb2 has no dataset_description.json asset
+WARNING:dandi_compute_code.queue._queue_utils:No job provenance for capsule derivatives/dandisets-000/dandiset-000732/sub-U/sub-U_ses-20231119T113000_obj-zvgjcc_ecephys/pipeline-aind+ephys/job-26122267fcb2; version, codebase, params and config are left blank
+INFO:dandi_compute_code.queue._pipeline_queue:lfp: 0 job capsules already created on 2026-12-22 (UTC), 2 more allowed by its daily cap of 2.
+INFO:dandi_compute_code.queue._queue_utils:Dropped 22 content IDs from excluded Dandisets ['000897', '001275']
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for lfp/v0.13.26/default/3dcce331-1555-4763-b758-058ee70e8df7.
+INFO:dandi_compute_code.lfp_pipeline._prepare_job:Writing LFP job files to /orcd/data/dandi/001/dandi-compute/processing/prepare-job-jpafihob/001697/derivatives/dandisets-001/dandiset-001889/sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior/pipeline-lfp/job-261222de840d
+INFO:dandi:Found 4 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Creating a job capsule for lfp/v0.13.26/default/7c7c16d2-1ce8-47ac-af54-cf9633ec880d.
+INFO:dandi_compute_code.lfp_pipeline._prepare_job:Writing LFP job files to /orcd/data/dandi/001/dandi-compute/processing/prepare-job-66kyo95w/001697/derivatives/dandisets-001/dandiset-001073/sub-Godzilla-2-STD/sub-Godzilla-2-STD_ses-LITMUS-Rat-2-STD_ecephys/pipeline-lfp/job-2612227888eb
+INFO:dandi:Found 4 files to consider
+INFO:dandi_compute_code.queue._pipeline_queue:Reached the daily creation cap of lfp.
