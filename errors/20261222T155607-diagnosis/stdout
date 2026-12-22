@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 61447e5fc34c40976ede96dde53d9a8cd0950966, GitHub main ca0930633c24d39e7716f798043814827f938a72, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: backup_blobs_batch_13.lock backup_blobs_batch_14.lock backup_blobs_batch_15.lock backup_blobs_batch_9.lock verify_checksums_batch_15.lock verify_checksums_batch_4.lock verify_checksums_batch_8.lock
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    none
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    none
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 36.03% used, files 46.33% used
+- dandi-cli log files: 183
+- Directories holding the most files:
+    313724	~/.cache
+    110804	~/.conda
+    37129	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1733 capsules on the cluster: 1684 with their blob, 47 pointing at the wrong partition, 2 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 0
+- SLURM: 195 of 647 jobs and tasks since 2026-12-15 did not complete
+- Most frequent failures:
+    54  nf-job_dispatch_(job-dispatch) (FAILED, exit 1:0)
+    49  dc-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    48  nf-job_dispatch_(job-dispatch) (CANCELLED, exit 0:0)
+    20  dc-dispatch-aind-ephys (FAILED, exit 1:0)
+    7  dc-dispatch-lfp (FAILED, exit 1:0)
+    4  dc-dispatch-aind-ephys (CANCELLED, exit 0:0)
+    3  dc-dispatch-aind-ephys (PREEMPTED, exit 0:0)
+    2  dc-man (TIMEOUT, exit 0:0)
+    2  dc-Backup-Blobs (TIMEOUT, exit 0:0)
+    2  dc-Backup-Blobs (PREEMPTED, exit 0:0)
+- Most frequent errors of failed jobs:
+        106 PermissionError: <path>, owned by uid <n>
+         14 dandi.exceptions.NotFoundError: No assets found under folder 'derivatives<path>'
+          7 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO PREEMPTION ***
+          4 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE to SIGNAL Terminated ***
+          2 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO TIME LIMIT ***
+          2 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO JOB REQUEUE ***
+          1 WARN: Got an interrupted exception while taking agent result | java.lang.InterruptedException
+          1 ValueError: The NWB file has no ElectricalSeries under acquisition to extract the LFP from.
+          1 ValueError: The NWB file has <n> ElectricalSeries under acquisition (raw, sync). The LFP pipeline runs on one continuous recording and cannot tell which of them to use.
+          1 ValueError: The NWB file has <n> ElectricalSeries under acquisition (ElectricalSeries<n>, ElectricalSeries<n>, ElectricalSeries<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeEvents_Electrode_<n>, SpikeE
