@@ -1,0 +1,8 @@
+Added 0 copies from the blob backup's logs to the ledger of blob copies.
+The 20 task logs of the 2 dc-Backup-Blobs array jobs that wrote in the last 3 days show 48306 blobs copied, 48306 distinct.
+Between 2026-12-18T07:07:04-05:00 and 2026-12-21T09:07:03-05:00 the bucket went from 1045441 to 1062823 blobs (17382).
+The ledger of blob copies (/orcd/data/dandi/001/backup/blob_copies.tsv) holds 280584 copies of 280581 distinct blobs since 2026-11-22T15:01:35Z.
+In the last 3 days: 47384 copies of 47383 distinct blobs.
+3 blobs were ever copied more than once, in 3 later copies: 0 unexplained, 3 priority-race.
+1 explained copies of blobs copied before, in the last 3 days:
+  blobs/9df/adf/9dfadf98-026c-4a69-a76b-81cc56bea4ae copy 2 by 33767737 (the one before by 33657632_9), before 2026-12-20T02:07:06Z: priority-race 33767737
