@@ -1,0 +1,14 @@
+                         JOBID PARTITION       NAME                                     ST       TIME  NODES CP MIN_MEMORY   PRIORITY QOS        NODELIST(REASON)
+                   34317886_10 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      34520 normal     (Priority)
+                    34317886_9 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      34520 normal     (Priority)
+                    34317886_8 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      34520 normal     (Priority)
+                    34317886_7 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      34520 normal     (Priority)
+                    34317886_6 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      34520 normal     (Priority)
+                    34317886_5 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      34520 normal     (Priority)
+                    34317886_4 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      34520 normal     (Priority)
+                    34317886_3 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      34520 normal     (Priority)
+                    34317886_2 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      34520 normal     (Priority)
+                    34317886_1 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      34520 normal     (Priority)
+                      34314814 mit_preemptable dc-rev                                   PD       0:00      1  1       100M      34505 normal     (BeginTime)
+                      33746398 mit_preemptable dc-man                                    R 1-21:50:38      1  1         4G      34658 normal     node1705
+                    34016819_9 mit_preemptable dc-Backup-Blobs                           R    7:14:36      1  1         1G      34538 normal     node1340
