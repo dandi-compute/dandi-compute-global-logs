@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at db79e6b Ran the end-to-end pipeline tests under Apptainer with the registered config (#446)
+Pulling ./dandi-compute-runner/
+HEAD is now at d7e1c65 Pruned the copied capsules even when the archive copy failed for some (#148)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
