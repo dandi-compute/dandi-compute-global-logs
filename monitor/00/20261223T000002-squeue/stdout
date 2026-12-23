@@ -1,0 +1,8 @@
+                         JOBID PARTITION       NAME                                     ST       TIME  NODES CP MIN_MEMORY   PRIORITY QOS        NODELIST(REASON)
+                   34016819_11 mit_preemptable dc-Backup-Blobs                          PD       0:00      1  1         1G      36661 normal     (JobArrayTaskLimit)
+                      34197241 mit_preemptable dc-rev                                   PD       0:00      1  1       100M      34679 normal     (BeginTime)
+                   34016819_15 mit_preemptable dc-Backup-Blobs                           R    8:47:39      1  1         1G      39795 normal     node2435
+                   34016819_14 mit_preemptable dc-Backup-Blobs                           R    9:40:01      1  1         1G      39534 normal     node3624
+                    34016819_9 mit_preemptable dc-Backup-Blobs                           R   14:50:08      1  1         1G      37985 normal     node1301
+                   34016819_12 mit_preemptable dc-Backup-Blobs                           R    6:25:22      1  1         1G      35592 normal     node2421
+                      33746398 mit_preemptable dc-man                                    R 1-06:30:37      1  1         4G      34658 normal     node1705
