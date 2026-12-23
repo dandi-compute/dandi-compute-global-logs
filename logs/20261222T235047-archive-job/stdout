@@ -1,0 +1,144 @@
+Copying job IDs from 001697 to 001873: 261217f7037a,2612178ae3e2,26121608db63,261218e3ffbe,26121629dafa,2612169ef5ec,261217a5e8e0,26121793ec96,26121693f87c,261219c3bf44,26121928b526,2612198103be,261219d01550,26121980e8f5,261220efdab8,2612207c5c29,2612202f853c,2612205f0d33,26122021f844,261221a13b0f,261221ba91ac,261221e45bbe,2612216daee7,2612219e5f3f,261222187fc8,261222ff7d7e,261222fba770,261222310f4d,26122239bd1a,261218149f29,2612187b07e7,2612174bae1c,2612170c9425,261218c7d462,261217fa2ce2,261216d51caf,2612186cb5a6,261218020675,261218370940,2612185ab593,2612132c6040,26121347854e,261212cc6e0f,261212f1a94c,261213ce0789,261213fd71de,261217e81dc9
+
+261217f7037a: derivatives/dandisets-000/dandiset-000568/sub-fCamk5/sub-fCamk5_ses-fCamk5-210408-sess12-raw_ecephys/pipeline-aind+ephys/job-261217f7037a
+  copied 9, skipped 0, conflicts 0, errors 0
+
+2612178ae3e2: derivatives/dandisets-000/dandiset-000732/sub-U/sub-U_ses-20231119T113000_obj-en3uzn_ecephys/pipeline-aind+ephys/job-2612178ae3e2
+  copied 9, skipped 0, conflicts 0, errors 0
+
+26121608db63: derivatives/dandisets-001/dandiset-001250/sub-004/sub-004_ecephys/pipeline-aind+ephys/job-26121608db63
+  copied 12, skipped 0, conflicts 0, errors 0
+
+261218e3ffbe: derivatives/dandisets-001/dandiset-001250/sub-mearec-synthetics-s3/sub-mearec-synthetics-s3_ecephys/pipeline-aind+ephys/job-261218e3ffbe
+  copied 12, skipped 0, conflicts 0, errors 0
+
+26121629dafa: derivatives/dandisets-001/dandiset-001260/sub-PL082/sub-PL082_ses-PL082-20230911-probe1_desc-raw_ecephys/pipeline-aind+ephys/job-26121629dafa
+  copied 9, skipped 0, conflicts 0, errors 0
+
+2612169ef5ec: derivatives/dandisets-001/dandiset-001435/sub-Offenbach/sub-Offenbach_ses-20230202_ecephys/pipeline-aind+ephys/job-2612169ef5ec
+  copied 9, skipped 0, conflicts 0, errors 0
+
+261217a5e8e0: derivatives/dandisets-001/dandiset-001603/sub-HO3/sub-HO3_ses-20250912T144841_ecephys/pipeline-aind+ephys/job-261217a5e8e0
+  copied 9, skipped 0, conflicts 0, errors 0
+
+26121793ec96: derivatives/dandisets-001/dandiset-001765/sourcedata/sub-NP03/ecephys/sub-NP03_ecephys/pipeline-aind+ephys/job-26121793ec96
+  copied 9, skipped 0, conflicts 0, errors 0
+
+26121693f87c: derivatives/dandisets-001/dandiset-001765/sourcedata/sub-NP05/ecephys/sub-NP05_ecephys/pipeline-aind+ephys/job-26121693f87c
+  copied 12, skipped 0, conflicts 0, errors 0
+
+261219c3bf44: derivatives/dandisets-001/dandiset-001132/sub-10F-7/sub-10F-7_ses-20240928T165426_ecephys/pipeline-aind+ephys/job-261219c3bf44
+  copied 14, skipped 0, conflicts 0, errors 0
+
+26121928b526: derivatives/dandisets-001/dandiset-001435/sub-Lalo/sub-Lalo_ses-20230208_ecephys/pipeline-aind+ephys/job-26121928b526
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612198103be: derivatives/dandisets-000/dandiset-000473/sub-128514/sub-128514_ses-128514-20191215-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-2612198103be
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261219d01550: derivatives/dandisets-000/dandiset-000397/sub-Pt02/sub-Pt02_ecephys/pipeline-aind+ephys/job-261219d01550
+  copied 14, skipped 0, conflicts 0, errors 0
+
+26121980e8f5: derivatives/dandisets-001/dandiset-001603/sub-MO11/sub-MO11_ses-20250924T011948_ecephys/pipeline-aind+ephys/job-26121980e8f5
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261220efdab8: derivatives/dandisets-000/dandiset-000473/sub-258414/sub-258414_ses-258414-20200915-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-261220efdab8
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612207c5c29: derivatives/dandisets-001/dandiset-001177/sub-D0/sub-D0_ses-PPXopenField-D0-day1_ecephys/pipeline-aind+ephys/job-2612207c5c29
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612202f853c: derivatives/dandisets-001/dandiset-001132/sub-8D-1/sub-8D-1_ses-20240928T165423_ecephys/pipeline-aind+ephys/job-2612202f853c
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612205f0d33: derivatives/dandisets-001/dandiset-001699/sub-H3022/sub-H3022_ses-210806_behavior+ecephys+image/pipeline-aind+ephys/job-2612205f0d33
+  copied 14, skipped 0, conflicts 0, errors 0
+
+26122021f844: derivatives/dandisets-000/dandiset-000732/sub-U/sub-U_ses-20231119T113000_obj-1yigkds_ecephys/pipeline-aind+ephys/job-26122021f844
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261221a13b0f: derivatives/dandisets-001/dandiset-001435/sub-Offenbach/sub-Offenbach_ses-20230113_ecephys/pipeline-aind+ephys/job-261221a13b0f
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261221ba91ac: derivatives/dandisets-000/dandiset-000409/sub-KS022/sub-KS022_ses-15f742e1-1043-45c9-9504-f1e8a53c1744_desc-raw_ecephys/pipeline-aind+ephys/job-261221ba91ac
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261221e45bbe: derivatives/dandisets-001/dandiset-001428/sub-aged-mice/sub-aged-mice_ses-after_ecephys/pipeline-aind+ephys/job-261221e45bbe
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612216daee7: derivatives/dandisets-000/dandiset-000957/sub-ZYE-0040/sub-ZYE-0040_ecephys+image/pipeline-aind+ephys/job-2612216daee7
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612219e5f3f: derivatives/dandisets-000/dandiset-000568/sub-fCamk3/sub-fCamk3_ses-fCamk3-201102-sess13-raw_ecephys/pipeline-aind+ephys/job-2612219e5f3f
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261222187fc8: derivatives/dandisets-001/dandiset-001260/sub-PL026/sub-PL026_ses-PL026-20190430-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-261222187fc8
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261222ff7d7e: derivatives/dandisets-001/dandiset-001177/sub-H0-2/sub-H0-2_ses-PPXopenField-H0-2-day1_ecephys/pipeline-aind+ephys/job-261222ff7d7e
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261222fba770: derivatives/dandisets-000/dandiset-000732/sub-U/sub-U_ses-20231119T113000_obj-zvgjcc_ecephys/pipeline-aind+ephys/job-261222fba770
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261222310f4d: derivatives/dandisets-000/dandiset-000939/sub-A6211/sub-A6211_ses-210407_behavior+ecephys+ogen/pipeline-aind+ephys/job-261222310f4d
+  copied 14, skipped 0, conflicts 0, errors 0
+
+26122239bd1a: derivatives/dandisets-001/dandiset-001250/sub-002/sub-002_ecephys/pipeline-aind+ephys/job-26122239bd1a
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261218149f29: derivatives/dandisets-000/dandiset-000409/sub-CSH-ZAD-025/sub-CSH-ZAD-025_ses-280ee768-f7b8-4c6c-9ea0-48ca75d6b6f3_desc-raw_ecephys/pipeline-aind+ephys/job-261218149f29
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612187b07e7: derivatives/dandisets-000/dandiset-000473/sub-225758/sub-225758_ses-225758-20200519-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-2612187b07e7
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612174bae1c: derivatives/dandisets-000/dandiset-000568/sub-fCamk5/sub-fCamk5_ses-fCamk5-210408-sess12-raw_ecephys/pipeline-aind+ephys/job-2612174bae1c
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612170c9425: derivatives/dandisets-000/dandiset-000732/sub-U/sub-U_ses-20231119T113000_obj-en3uzn_ecephys/pipeline-aind+ephys/job-2612170c9425
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261218c7d462: derivatives/dandisets-000/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261217fa2ce2: derivatives/dandisets-000/dandiset-000957/sub-ZYE-0057/sub-ZYE-0057_ecephys+image/pipeline-aind+ephys/job-261217fa2ce2
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261216d51caf: derivatives/dandisets-001/dandiset-001177/sub-K4/sub-K4_ses-PPXopenField-K4-day4_ecephys/pipeline-aind+ephys/job-261216d51caf
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612186cb5a6: derivatives/dandisets-001/dandiset-001203/sub-CeA-NPX-04/sub-CeA-NPX-04_ses-20221222-Disc-NPX4-NPX5-g0-imec0_ecephys/pipeline-aind+ephys/job-2612186cb5a6
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261218020675: derivatives/dandisets-000/dandiset-000409/sub-CSH-ZAD-025/sub-CSH-ZAD-025_ses-280ee768-f7b8-4c6c-9ea0-48ca75d6b6f3_desc-raw_ecephys/pipeline-aind+ephys/job-261218020675
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261218370940: derivatives/dandisets-000/dandiset-000473/sub-225758/sub-225758_ses-225758-20200519-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-261218370940
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612185ab593: derivatives/dandisets-000/dandiset-000473/sub-225758/sub-225758_ses-225758-20200519-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-2612185ab593
+  copied 14, skipped 0, conflicts 0, errors 0
+
+2612132c6040: derivatives/dandisets-000/dandiset-000473/sub-258416/sub-258416_ses-258416-20200921-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-2612132c6040
+  copied 14, skipped 0, conflicts 0, errors 0
+
+26121347854e: derivatives/dandisets-000/dandiset-000473/sub-258416/sub-258416_ses-258416-20200921-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-26121347854e
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261212cc6e0f: derivatives/dandisets-000/dandiset-000552/sub-e13-26m1/sub-e13-26m1_ses-e13-26m1-211124-raw_ecephys/pipeline-aind+ephys/job-261212cc6e0f
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261212f1a94c: derivatives/dandisets-000/dandiset-000552/sub-e13-26m1/sub-e13-26m1_ses-e13-26m1-211124-raw_ecephys/pipeline-aind+ephys/job-261212f1a94c
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261213ce0789: derivatives/dandisets-000/dandiset-000552/sub-e15-13f1/sub-e15-13f1_ses-e15-13f1-220120-raw_ecephys/pipeline-aind+ephys/job-261213ce0789
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261213fd71de: derivatives/dandisets-000/dandiset-000552/sub-e15-13f1/sub-e15-13f1_ses-e15-13f1-220120-raw_ecephys/pipeline-aind+ephys/job-261213fd71de
+  copied 14, skipped 0, conflicts 0, errors 0
+
+261217e81dc9: derivatives/dandisets-000/dandiset-000568/sub-fCamk5/sub-fCamk5_ses-fCamk5-210408-sess12-raw_ecephys/pipeline-aind+ephys/job-261217e81dc9
+  copied 14, skipped 0, conflicts 0, errors 0
+
+Copied 47 of 47 capsule(s) into Dandiset 001873.
