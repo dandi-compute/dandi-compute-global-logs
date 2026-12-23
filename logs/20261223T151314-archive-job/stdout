@@ -1,0 +1,78 @@
+Copying job IDs from 001697 to 001873: 2612027a44ca,26121005eb44,26121014eece,261210317311,26121049e90c,2612112ea4a4,2612114db1e4,2612117e237c,26121198c1c2,261211a0e857,261212169b38,261212443d46,261212720b39,261212a02542,26121394e465,261213a059d5,261213ba3939,261129ac2c96,261129b3ab5c,261206610b8a,261206d5b46d,26112641b028,2612036329e3,261206450591
+
+2612027a44ca: derivatives/dandisets-001/dandiset-001203/sub-Ast-NPX-10/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca
+  copied 3, skipped 6, conflicts 3, errors 0
+  conflict derivatives/dandisets-001/dandiset-001203/sub-Ast-NPX-10/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/logs/job-31505501_slurm.log: digest mismatch on dandi:sha2-256 (source 23b19e1e1ecce07ec766d928fdd7e409d61c879cfea222a536dc31c84cb05462, target e8e0d0aa576ec7d9e47a6b019eae9744c2c6329883b074d2304d9edc37138ad0)
+  conflict derivatives/dandisets-001/dandiset-001203/sub-Ast-NPX-10/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/logs/nextflow.log: digest mismatch on dandi:sha2-256 (source 851fb947d11342aba4b1291a881c6027ac34395c24cfb186d44ee07ef14dadbf, target d372fdf9fc925648928ca6faef468b4ef06f8d5d654f5775c99df5e4c24a883b)
+  conflict derivatives/dandisets-001/dandiset-001203/sub-Ast-NPX-10/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/logs/nextflow.log.1: digest mismatch on dandi:sha2-256 (source 271db11b4a1209cdf828b09a5c0bda89776850c11d637c090b4b2da1dda7117d, target d372fdf9fc925648928ca6faef468b4ef06f8d5d654f5775c99df5e4c24a883b)
+
+26121005eb44: derivatives/dandisets-001/dandiset-001603/sub-HO3/sub-HO3_ses-20250912T144846_ecephys/pipeline-aind+ephys/job-26121005eb44
+  copied 16, skipped 0, conflicts 0, errors 0
+
+26121014eece: derivatives/dandisets-001/dandiset-001203/sub-CeA-NPX-01/sub-CeA-NPX-01_ses-20221220-Disc-NPX1-NPX2-g0-imec0_ecephys/pipeline-aind+ephys/job-26121014eece
+  copied 15, skipped 0, conflicts 0, errors 0
+
+261210317311: derivatives/dandisets-001/dandiset-001687/sub-Ephys126/sub-Ephys126_ses-20250320-sp-session-1_ecephys/pipeline-aind+ephys/job-261210317311
+  copied 16, skipped 0, conflicts 0, errors 0
+
+26121049e90c: derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-elludz_ecephys/pipeline-aind+ephys/job-26121049e90c
+  copied 17, skipped 0, conflicts 0, errors 0
+
+2612112ea4a4: derivatives/dandisets-001/dandiset-001177/sub-J0/sub-J0_ses-PPXopenField-J0-day1_ecephys/pipeline-aind+ephys/job-2612112ea4a4
+  copied 16, skipped 0, conflicts 0, errors 0
+
+2612114db1e4: derivatives/dandisets-001/dandiset-001747/sub-chip19894/sub-chip19894_ses-recording133_ecephys/pipeline-aind+ephys/job-2612114db1e4
+  copied 16, skipped 0, conflicts 0, errors 0
+
+2612117e237c: derivatives/dandisets-001/dandiset-001435/sub-Offenbach/sub-Offenbach_ses-20230125_ecephys/pipeline-aind+ephys/job-2612117e237c
+  copied 16, skipped 0, conflicts 0, errors 0
+
+26121198c1c2: derivatives/dandisets-000/dandiset-000939/sub-A3703/sub-A3703_ses-191215_behavior+ecephys/pipeline-aind+ephys/job-26121198c1c2
+  copied 16, skipped 0, conflicts 0, errors 0
+
+261211a0e857: derivatives/dandisets-001/dandiset-001469/sub-Chronic-Implant-2/sub-Chronic-Implant-2_obj-drihe2_ecephys/pipeline-aind+ephys/job-261211a0e857
+  copied 15, skipped 0, conflicts 0, errors 0
+
+261212169b38: derivatives/dandisets-000/dandiset-000939/sub-A5508/sub-A5508_ses-200930_behavior+ecephys/pipeline-aind+ephys/job-261212169b38
+  copied 16, skipped 0, conflicts 0, errors 0
+
+261212443d46: derivatives/dandisets-000/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ses-4_ecephys+image/pipeline-aind+ephys/job-261212443d46
+  copied 15, skipped 0, conflicts 0, errors 0
+
+261212720b39: derivatives/dandisets-001/dandiset-001603/sub-HO2/sub-HO2_ses-20250924T011901_ecephys/pipeline-aind+ephys/job-261212720b39
+  copied 15, skipped 0, conflicts 0, errors 0
+
+261212a02542: derivatives/dandisets-000/dandiset-000552/sub-e13-26m1/sub-e13-26m1_ses-e13-26m1-211124-raw_ecephys/pipeline-aind+ephys/job-261212a02542
+  copied 16, skipped 0, conflicts 0, errors 0
+
+26121394e465: derivatives/dandisets-000/dandiset-000473/sub-258416/sub-258416_ses-258416-20200921-probe0_desc-raw_ecephys/pipeline-aind+ephys/job-26121394e465
+  copied 16, skipped 0, conflicts 0, errors 0
+
+261213a059d5: derivatives/dandisets-000/dandiset-000892/Neuropixels/sub-260408/sub-260408_ses-g1/pipeline-aind+ephys/job-261213a059d5
+  copied 17, skipped 0, conflicts 0, errors 0
+
+261213ba3939: derivatives/dandisets-001/dandiset-001747/sub-chip19894/sub-chip19894_ses-recording151_ecephys/pipeline-aind+ephys/job-261213ba3939
+  copied 15, skipped 0, conflicts 0, errors 0
+
+261129ac2c96: derivatives/dandisets-001/dandiset-001132/sub-10F-6/sub-10F-6_ses-20240928T165427_ecephys/pipeline-aind+ephys/job-261129ac2c96
+  copied 9, skipped 0, conflicts 0, errors 0
+
+261129b3ab5c: derivatives/dandisets-001/dandiset-001132/sub-10F-6/sub-10F-6_ses-20240928T165427_ecephys/pipeline-aind+ephys/job-261129b3ab5c
+  copied 9, skipped 0, conflicts 0, errors 0
+
+261206610b8a: derivatives/dandisets-000/dandiset-000397/sub-Pt01/sub-Pt01_ecephys/pipeline-aind+ephys/job-261206610b8a
+  copied 9, skipped 0, conflicts 0, errors 0
+
+261206d5b46d: derivatives/dandisets-000/dandiset-000397/sub-Pt01/sub-Pt01_ecephys/pipeline-aind+ephys/job-261206d5b46d
+  copied 9, skipped 0, conflicts 0, errors 0
+
+26112641b028: derivatives/dandisets-001/dandiset-001374/sub-001/sub-001_ses-20250502_obj-23124iiiKH2iiid38iii5iii17iii2024iiidorsaliiipasca_ecephys/pipeline-aind+ephys/job-26112641b028
+  copied 7, skipped 0, conflicts 0, errors 0
+
+2612036329e3: derivatives/dandisets-000/dandiset-000568/sub-fCamk5/sub-fCamk5_ses-fCamk5-210406-sess10_behavior+ecephys/pipeline-aind+ephys/job-2612036329e3
+  copied 7, skipped 0, conflicts 0, errors 0
+
+261206450591: derivatives/dandisets-000/dandiset-000397/sub-Pt01/sub-Pt01_ecephys/pipeline-aind+ephys/job-261206450591
+  copied 7, skipped 0, conflicts 0, errors 0
+
+Copied 23 of 24 capsule(s) into Dandiset 001873.
