@@ -1,0 +1,6 @@
+                         JOBID PARTITION       NAME                                     ST       TIME  NODES CP MIN_MEMORY   PRIORITY QOS        NODELIST(REASON)
+                      34314814 mit_preemptable dc-rev                                   PD       0:00      1  1       100M      34505 normal     (BeginTime)
+                      34221839 mit_preemptable nf-spikesort_lupin_(spikesort-lupin)      R   11:56:39      1 16       256G      34684 normal     node2435
+                    34199979_1 mit_preemptable dc-dispatch-aind-ephys-lupin              R   14:55:01      1  1         1G      34679 normal     node1293
+                      33746398 mit_preemptable dc-man                                    R 1-21:45:37      1  1         4G      34658 normal     node1705
+                    34016819_9 mit_preemptable dc-Backup-Blobs                           R    7:09:35      1  1         1G      34538 normal     node1340
