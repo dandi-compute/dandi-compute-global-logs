@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 36be8243b16158723b07e73a047fd54994b82d46, GitHub main 4f4dd2ee7e36c2d3135d94231dbafd2ad1ec9d34, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: backup_blobs_batch_9.lock
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    none
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    none
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 36.13% used, files 46.73% used
+- dandi-cli log files: 275
+- Directories holding the most files:
+    317863	~/.cache
+    110804	~/.conda
+    37220	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1767 capsules on the cluster: 1719 with their blob, 48 pointing at the wrong partition, 0 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 0
+- SLURM: 255 of 889 jobs and tasks since 2026-12-17 did not complete
+- Most frequent failures:
+    54  nf-job_dispatch_(job-dispatch) (FAILED, exit 1:0)
+    50  nf-job_dispatch_(job-dispatch) (CANCELLED, exit 0:0)
+    50  dc-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    24  dc-dispatch-aind-ephys (FAILED, exit 1:0)
+    9  nf-spikesort_lupin_(spikesort-lupin) (OUT_OF_MEMORY, exit 0:125)
+    8  nf-postprocessing_(postprocessing) (OUT_OF_MEMORY, exit 0:125)
+    7  dc-dispatch-lfp (FAILED, exit 1:0)
+    7  dc-dispatch-aind-ephys-lupin (CANCELLED, exit 0:0)
+    7  dc-dispatch-aind-ephys (CANCELLED, exit 0:0)
+    5  nf-quality_control_(quality-control) (OUT_OF_MEMORY, exit 0:125)
+- Most frequent errors of failed jobs:
+        106 PermissionError: <path>, owned by uid <n>
+         21 .<path>: line <n>: <n> Killed python -u run_capsule.py "$@"
+         14 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE to SIGNAL Terminated ***
+         14 dandi.exceptions.NotFoundError: No assets found under folder 'derivatives<path>'
+          6 ValueError: No threading layer could be loaded.
+          6 + python -u run_capsule.py
+          6 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO PREEMPTION ***
+          2 ZeroDivisionError: division by zero
+          2 WARN: Got an interrupted exception while taking agent result | java.lang.InterruptedException
+          2 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO TIME LIMIT ***
