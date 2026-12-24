@@ -1,0 +1,12 @@
+                         JOBID PARTITION       NAME                                     ST       TIME  NODES CP MIN_MEMORY   PRIORITY QOS        NODELIST(REASON)
+                    34317886_5 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      37978 normal     (JobArrayTaskLimit)
+                    34317886_7 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      36480 normal     (JobArrayTaskLimit)
+                    34317886_1 mit_preemptable dc-dispatch-aind-ephys                    R      21:16      1  1         1G      40189 normal     node1704
+                    34317886_9 mit_preemptable dc-dispatch-aind-ephys                    R    9:18:21      1  1         1G      37709 normal     node1928
+                      34339995 mit_preemptable dc-man                                    R   13:53:35      1  1         4G      34541 normal     node1392
+                    34016819_9 mit_preemptable dc-Backup-Blobs                           R 1-05:24:38      1  1         1G      34538 normal     node1340
+                      34478191 mit_preemptable nf-preprocessing_(preprocessing)          R       0:03      1 16        16G      34285 normal     node1340
+                      34478197 mit_preemptable nf-nwb_ecephys_(nwb-ecephys)              R       0:03      1  4        16G      34284 normal     node1319
+                      34478226 mit_preemptable nf-quality_control_(quality-control)      R       0:03      1 16        16G      34284 normal     node1460
+                      34478230 mit_preemptable nf-results_collector_(result-collector)   R       0:03      1  4        16G      34283 normal     node2007
+                      34471868 mit_preemptable dc-rev                                    R       0:03      1  1       100M      34256 normal     node1328
