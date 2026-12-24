@@ -1,0 +1,15 @@
+                         JOBID PARTITION       NAME                                     ST       TIME  NODES CP MIN_MEMORY   PRIORITY QOS        NODELIST(REASON)
+                      34380773 mit_normal,mit_ nf-job_dispatch_(job-dispatch)           PD       0:00      1  4        16G      34571 normal     (Priority)
+                      34380771 mit_normal,mit_ nf-save_provenance_(provenance)          PD       0:00      1  1         2G      34570 normal     (Priority)
+                      34340787 mit_normal_gpu  nf-spikesort_dartsort_(spikesort-dartsor  R    2:13:00      1 16        16G     365265 normal     node3405
+                   34317886_10 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      36060 normal     (JobArrayTaskLimit)
+                    34317886_9 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      36060 normal     (JobArrayTaskLimit)
+                    34317886_8 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      36060 normal     (JobArrayTaskLimit)
+                    34317886_7 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      36060 normal     (JobArrayTaskLimit)
+                    34317886_6 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      36060 normal     (JobArrayTaskLimit)
+                    34317886_1 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      36060 normal     (JobArrayTaskLimit)
+                      34374535 mit_preemptable dc-rev                                   PD       0:00      1  1       100M      34542 normal     (BeginTime)
+                    34317886_5 mit_preemptable dc-dispatch-aind-ephys                    R       6:28      1  1         1G      36010 normal     node1900
+                    34016819_9 mit_preemptable dc-Backup-Blobs                           R   14:04:37      1  1         1G      34538 normal     node1340
+                    34317886_4 mit_preemptable dc-dispatch-aind-ephys                    R    5:03:17      1  1         1G      34492 normal     node1387
+                      34339995 mit_preemptable dc-man                                    R    4:36:43      1  1         4G      34480 normal     node1363
