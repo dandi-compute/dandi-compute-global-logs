@@ -1,0 +1,8 @@
+                         JOBID PARTITION       NAME                                     ST       TIME  NODES CP MIN_MEMORY   PRIORITY QOS        NODELIST(REASON)
+                      34502664 mit_normal,mit_ nf-postprocessing_(postprocessing)       PD       0:00      1 16       128G      34276 normal     (Priority)
+                      34493337 mit_normal_gpu  nf-spikesort_dartsort_(spikesort-dartsor  R    1:32:58      1 16        16G     364281 normal     node4205
+                      34502263 mit_preemptable dc-rev                                   PD       0:00      1  1       100M      34268 normal     (BeginTime)
+                    34317886_1 mit_preemptable dc-dispatch-aind-ephys                    R    4:12:06      1  1         1G      40189 normal     node1704
+                    34317886_7 mit_preemptable dc-dispatch-aind-ephys                    R    1:36:42      1  1         1G      37149 normal     node1397
+                      34339995 mit_preemptable dc-man                                    R   17:44:25      1  1         4G      34541 normal     node1392
+                    34016819_9 mit_preemptable dc-Backup-Blobs                           R 1-09:15:28      1  1         1G      34538 normal     node1340
