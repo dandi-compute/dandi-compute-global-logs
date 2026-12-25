@@ -1,0 +1,14 @@
+                         JOBID PARTITION       NAME                                     ST       TIME  NODES CP MIN_MEMORY   PRIORITY QOS        NODELIST(REASON)
+                      34605434 mit_normal,mit_ nf-quality_control_collector_(qc-collect PD       0:00      1  4        16G      34251 normal     (Priority)
+                   34528039_10 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      39546 normal     (JobArrayTaskLimit)
+                    34528039_9 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      39546 normal     (JobArrayTaskLimit)
+                    34528039_8 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      39546 normal     (JobArrayTaskLimit)
+                    34528039_7 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      39546 normal     (JobArrayTaskLimit)
+                    34528039_6 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      39546 normal     (JobArrayTaskLimit)
+                    34528039_5 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      39546 normal     (JobArrayTaskLimit)
+                      34605173 mit_preemptable dc-rev                                   PD       0:00      1  1       100M      33996 normal     (BeginTime)
+                      34609708 mit_preemptable dc-Backup-Priority-Blobs                 PD       0:00      1  1         1G      33996 normal     (Priority)
+                    34528039_3 mit_preemptable dc-dispatch-aind-ephys                    R   14:33:56      1  1         1G      35392 normal     node1301
+                      34339995 mit_preemptable dc-man                                    R 1-17:08:34      1  1         4G      34541 normal     node1392
+                    34540185_5 mit_preemptable dc-dispatch-aind-ephys-lupin              R   16:08:08      1  1         1G      34334 normal     node1331
+                      34561924 mit_preemptable nf-spikesort_lupin_(spikesort-lupin)      R   11:30:17      1 16       128G      34162 normal     node1379
