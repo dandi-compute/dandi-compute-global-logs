@@ -1,0 +1,15 @@
+[2026-12-25 00:00:04] [create] === create run starting (pid 151181) ===
+[2026-12-25 00:00:04] [create] Sourcing /home/cb239/.dandi_env
+[2026-12-25 00:00:04] [create] Maintenance-held pending jobs: 0 (threshold 5)
+[2026-12-25 00:00:04] [create] Loading modules and activating conda environment
+[2026-12-25 00:00:10] [create] Checking GitHub API reachability
+[2026-12-25 00:00:10] [create] api.github.com reachable (HTTP 200)
+[2026-12-25 00:00:10] [create] Checking for work: dandicompute jobs creatable --silent
+[2026-12-25 00:00:47] WARNING:dandi_compute_code.queue._queue_utils:Unable to read a text asset from https://dandiarchive.s3.amazonaws.com/blobs/091/c8b/091c8bcb-7eb3-4d27-9b2c-2414fc899fdd: <urlopen error _ssl.c:1015: The handshake operation timed out>
+[2026-12-25 00:01:05] INFO:dandi_compute_code.queue._pipeline_queue:lfp: 0 job capsules already created on 2026-12-25 (UTC), 2 more allowed by its daily cap of 2.
+[2026-12-25 00:01:06] INFO:dandi_compute_code.queue._queue_utils:Dropped 22 content IDs from excluded Dandisets ['000897', '001275']
+[2026-12-25 00:01:07] INFO:dandi_compute_code.queue._queue_utils:Dropped 22 content IDs from excluded Dandisets ['000897', '001275']
+[2026-12-25 00:01:07] INFO:dandi_compute_code.queue._pipeline_queue:Found 4592 job capsules to create
+[2026-12-25 00:01:07] [create] Work found; starting prepare-queue.yml
+[2026-12-25 00:01:10] [create] workflow_dispatch accepted (HTTP 204); run should appear in Actions.
+[2026-12-25 00:01:10] [create] === create run complete ===
