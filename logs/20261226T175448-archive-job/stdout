@@ -1,0 +1,9 @@
+Copying job IDs from 001697 to 001873: 2612247ba47f,2612243b53e2
+
+2612247ba47f: derivatives/dandisets-001/dandiset-001259/sub-m77/sub-m77_ses-240812_behavior+ecephys+image/pipeline-aind+ephys/job-2612247ba47f
+  copied 7, skipped 0, conflicts 0, errors 0
+
+2612243b53e2: derivatives/dandisets-001/dandiset-001687/sub-Ephys36/sub-Ephys36_ses-20230608-sp-session-1_ecephys/pipeline-aind+ephys/job-2612243b53e2
+  copied 6, skipped 0, conflicts 0, errors 0
+
+Copied 2 of 2 capsule(s) into Dandiset 001873.
