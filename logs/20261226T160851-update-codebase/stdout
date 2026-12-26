@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 0c89894 Quoted the values in submission scripts and checked asset paths before preparing jobs (#454)
+Pulling ./dandi-compute-runner/
+HEAD is now at 3d84158 Added a force option to Delete failed runs (#151)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.

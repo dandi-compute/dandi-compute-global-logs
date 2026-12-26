@@ -1,0 +1,13 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   36be824..0c89894  main                 -> origin/main
+ * [new branch]      claude/aind-coverage -> origin/claude/aind-coverage
+ * [new branch]      claude/aind-params-latest-release-check -> origin/claude/aind-params-latest-release-check
+ * [new branch]      claude/delete-through-archive-client -> origin/claude/delete-through-archive-client
+ * [new branch]      claude/partial-success-status -> origin/claude/partial-success-status
+ * [new branch]      claude/remove-submit-command -> origin/claude/remove-submit-command
+From https://github.com/dandi-compute/dandi-compute-runner
+   4e57aeb..3d84158  main       -> origin/main
+ * [new branch]      claude/generalize-queue-workflows -> origin/claude/generalize-queue-workflows
+From https://github.com/AllenNeuralDynamics/aind-ephys-pipeline
+   9584f69..a61c108  dev            -> origin/dev
+   08daea4..fb02235  support-zarrv3 -> origin/support-zarrv3
