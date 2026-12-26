@@ -1,0 +1,9 @@
+Pruning from 001697 the job IDs confirmed identical in 001873: 2612247ba47f,2612243b53e2
+
+2612247ba47f: derivatives/dandisets-001/dandiset-001259/sub-m77/sub-m77_ses-240812_behavior+ecephys+image/pipeline-aind+ephys/job-2612247ba47f
+  deleted 7 verified asset(s)
+
+2612243b53e2: derivatives/dandisets-001/dandiset-001687/sub-Ephys36/sub-Ephys36_ses-20230608-sp-session-1_ecephys/pipeline-aind+ephys/job-2612243b53e2
+  deleted 6 verified asset(s)
+
+2 of 2 capsule(s) were pruned from Dandiset 001697.
