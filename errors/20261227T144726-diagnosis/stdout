@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 2602188f4aff806cb071a364cd77277f5f8dd397, GitHub main 2602188f4aff806cb071a364cd77277f5f8dd397, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: backup_blobs_batch_12.lock backup_blobs_batch_13.lock backup_blobs_batch_14.lock backup_blobs_batch_9.lock
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    none
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    none
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 36.08% used, files 47.13% used
+- dandi-cli log files: 15
+- Directories holding the most files:
+    321919	~/.cache
+    110804	~/.conda
+    36961	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1801 capsules on the cluster: 1753 with their blob, 48 pointing at the wrong partition, 0 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 0
+- SLURM: 272 of 1140 jobs and tasks since 2026-12-20 did not complete
+- Most frequent failures:
+    54  nf-job_dispatch_(job-dispatch) (FAILED, exit 1:0)
+    50  dc-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    30  dc-dispatch-aind-ephys (FAILED, exit 1:0)
+    20  nf-postprocessing_(postprocessing) (OUT_OF_MEMORY, exit 0:125)
+    19  nf-spikesort_lupin_(spikesort-lupin) (OUT_OF_MEMORY, exit 0:125)
+    19  nf-job_dispatch_(job-dispatch) (CANCELLED, exit 0:0)
+    14  nf-quality_control_(quality-control) (OUT_OF_MEMORY, exit 0:125)
+    8  nf-spikesort_dartsort_(spikesort-dartsort) (FAILED, exit 140:0)
+    7  dc-dispatch-aind-ephys-lupin (CANCELLED, exit 0:0)
+    6  nf-preprocessing_(preprocessing) (OUT_OF_MEMORY, exit 0:125)
+- Most frequent errors of failed jobs:
+        106 PermissionError: <path>, owned by uid <n>
+         54 .<path>: line <n>: <n> Killed python -u run_capsule.py "$@"
+         19 ValueError: No threading layer could be loaded.
+         11 + python -u run_capsule.py
+         10 [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE to SIGNAL Terminated ***
+          9 dandi.exceptions.NotFoundError: No assets found under folder 'derivatives<path>'
+          8 Exception: Spike sorting error trace:
+          4 ZeroDivisionError: division by zero
+          4 AssertionError
+          2 WARN: Got an interrupted exception while taking agent result | java.lang.InterruptedException
