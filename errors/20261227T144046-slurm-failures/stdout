@@ -1,0 +1,529 @@
+## Jobs of the runner's user since 2026-12-20 that did not complete
+272 of the 1140 jobs and tasks since 2026-12-20 did not complete.
+
+### By job name, state and exit code (most frequent first)
+    54  nf-job_dispatch_(job-dispatch) | FAILED | exit 1:0 | last ended 2026-12-22T09:26:41
+    50  dc-dispatch-aind-ephys-lupin | FAILED | exit 1:0 | last ended 2026-12-27T01:50:32
+    30  dc-dispatch-aind-ephys | FAILED | exit 1:0 | last ended 2026-12-27T09:51:19
+    20  nf-postprocessing_(postprocessing) | OUT_OF_MEMORY | exit 0:125 | last ended 2026-12-27T11:40:01
+    19  nf-spikesort_lupin_(spikesort-lupin) | OUT_OF_MEMORY | exit 0:125 | last ended 2026-12-27T12:59:53
+    19  nf-job_dispatch_(job-dispatch) | CANCELLED | exit 0:0 | last ended 2026-12-23T15:25:02
+    14  nf-quality_control_(quality-control) | OUT_OF_MEMORY | exit 0:125 | last ended 2026-12-27T12:21:12
+     8  nf-spikesort_dartsort_(spikesort-dartsort) | FAILED | exit 140:0 | last ended 2026-12-27T09:50:57
+     7  dc-dispatch-aind-ephys-lupin | CANCELLED | exit 0:0 | last ended 2026-12-22T23:46:10
+     6  nf-preprocessing_(preprocessing) | OUT_OF_MEMORY | exit 0:125 | last ended 2026-12-27T12:59:34
+     6  dc-dispatch-lfp | FAILED | exit 1:0 | last ended 2026-12-27T00:38:33
+     5  nf-spikesort_lupin_(spikesort-lupin) | PREEMPTED | exit 0:0 | last ended 2026-12-25T01:36:42
+     4  dc-dispatch-aind-ephys | CANCELLED | exit 0:0 | last ended 2026-12-26T17:51:53
+     2  nf-spikesort_lupin_(spikesort-lupin) | FAILED | exit 1:0 | last ended 2026-12-27T01:49:05
+     2  nf-spikesort_lupin_(spikesort-lupin) | CANCELLED | exit 0:0 | last ended 2026-12-27T12:32:33
+     2  nf-spikesort_dartsort_(spikesort-dartsort) | FAILED | exit 1:0 | last ended 2026-12-26T03:58:03
+     2  nf-spikesort_dartsort_(spikesort-dartsort) | CANCELLED | exit 0:0 | last ended 2026-12-26T03:56:20
+     2  nf-postprocessing_(postprocessing) | PREEMPTED | exit 0:0 | last ended 2026-12-24T17:17:47
+     2  dc-man | TIMEOUT | exit 0:0 | last ended 2026-12-25T23:36:39
+     2  dc-Backup-Blobs | TIMEOUT | exit 0:0 | last ended 2026-12-25T08:05:55
+     1  nf-spikesort_lupin_(spikesort-lupin) | TIMEOUT | exit 0:0 | last ended 2026-12-25T17:15:35
+     1  nf-spikesort_lupin_(spikesort-lupin) | FAILED | exit 140:0 | last ended 2026-12-23T15:17:58
+     1  nf-spikesort_dartsort_(spikesort-dartsort) | TIMEOUT | exit 0:0 | last ended 2026-12-25T05:15:28
+     1  nf-save_provenance_(provenance) | CANCELLED | exit 0:0 | last ended 2026-12-23T15:25:02
+     1  nf-results_collector_(result-collector) | FAILED | exit 1:0 | last ended 2026-12-24T02:19:34
+     1  nf-results_collector_(result-collector) | CANCELLED | exit 0:0 | last ended 2026-12-24T00:57:36
+     1  nf-quality_control_(quality-control) | NODE_FAIL | exit 1:0 | last ended 2026-12-25T14:08:58
+     1  nf-quality_control_(quality-control) | FAILED | exit 1:0 | last ended 2026-12-24T15:38:07
+     1  nf-quality_control_(quality-control) | CANCELLED | exit 0:0 | last ended 2026-12-24T00:57:36
+     1  nf-preprocessing_(preprocessing) | PREEMPTED | exit 0:0 | last ended 2026-12-27T01:27:29
+     1  nf-preprocessing_(preprocessing) | CANCELLED | exit 0:0 | last ended 2026-12-23T15:07:34
+     1  nf-postprocessing_(postprocessing) | CANCELLED | exit 0:0 | last ended 2026-12-24T02:05:21
+     1  nf-nwb_units_(nwb-units) | CANCELLED | exit 0:0 | last ended 2026-12-24T15:38:15
+     1  nf-nwb_ecephys_(nwb-ecephys) | CANCELLED | exit 0:0 | last ended 2026-12-23T15:07:35
+     1  nf-curation_(curation) | OUT_OF_MEMORY | exit 0:125 | last ended 2026-12-24T12:55:01
+     1  nf-curation_(curation) | CANCELLED | exit 0:0 | last ended 2026-12-26T17:51:53
+
+### The errors failed jobs ended with
+Found the output of 243 of the newest 272 failed jobs.
+
+106 x PermissionError: <path>, owned by uid <n>
+  from: nf-job_dispatch (54), dc-dispatch-aind-ephys-lupin (43), dc-dispatch-aind-ephys (9)
+  e.g. PermissionError: /tmp, owned by uid 65534
+  the end of /orcd/data/dandi/001/dandi-compute/work/job-2612205f0d33/97/768f7cefc9a0f170d93acd4daaebc4/.command.err:
+    |            ^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/conda/lib/python3.11/site-packages/platformdirs/unix.py", line 78, in user_cache_dir
+    |     return self._append_app_name_and_version(expand_user("~/.cache"), private=True)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/conda/lib/python3.11/site-packages/platformdirs/api.py", line 460, in _append_app_name_and_version
+    |     self._optionally_create_directory(path, private=private, site=not private, strict=strict)
+    |   File "/opt/conda/lib/python3.11/site-packages/platformdirs/api.py", line 172, in _optionally_create_directory
+    |     self._create_directory(Path(path), private=private, site=site, strict=strict)
+    |   File "/opt/conda/lib/python3.11/site-packages/platformdirs/unix.py", line 230, in _create_directory
+    |     super()._create_directory(path, private=private, site=site, strict=strict)
+    |   File "/opt/conda/lib/python3.11/site-packages/platformdirs/api.py", line 185, in _create_directory
+    |     create_checked_directories(path, private=private, policy="runtime" if strict else "user")
+    |   File "/opt/conda/lib/python3.11/site-packages/platformdirs/_paths.py", line 30, in create_checked_directories
+    |     raise PermissionError(problem)
+    | PermissionError: /tmp, owned by uid 65534
+
+54 x .<path>: line <n>: <n> Killed python -u run_capsule.py "$@"
+  from: nf-postprocessing (19), nf-quality_control (15), nf-spikesort_lupin (13), nf-preprocessing (6), nf-curation (1)
+  e.g. ./run: line 5:   131 Killed                  python -u run_capsule.py "$@"
+  the end of /orcd/data/dandi/001/dandi-compute/work/job-261225e14dd0/b6/b686d89ce5f683d0f984ef3309134d/.command.err:
+    | Cloning into 'capsule-repo'...
+    | + python -u run_capsule.py
+    | ./run: line 5:   131 Killed                  python -u run_capsule.py "$@"
+
+19 x ValueError: No threading layer could be loaded.
+  from: nf-spikesort_dartsort (11), dc-dispatch-aind-ephys (8)
+  e.g. ValueError: No threading layer could be loaded.
+  the end of /orcd/data/dandi/001/dandi-compute/work/job-261225adf388/fb/1df4b3530d51eb86145ecd4e3fe4de/.command.err:
+    |   File "/usr/local/lib/python3.12/dist-packages/numba/parfors/parfor_lowering.py", line 68, in _lower_parfor_parallel
+    |     return _lower_parfor_parallel_std(lowerer, parfor)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/usr/local/lib/python3.12/dist-packages/numba/parfors/parfor_lowering.py", line 382, in _lower_parfor_parallel_std
+    |     call_parallel_gufunc(
+    |   File "/usr/local/lib/python3.12/dist-packages/numba/parfors/parfor_lowering.py", line 1693, in call_parallel_gufunc
+    |     _launch_threads()
+    |   File "/usr/local/lib/python3.12/dist-packages/numba/np/ufunc/parallel.py", line 515, in _launch_threads
+    |     raise_with_hint(requirements)
+    |   File "/usr/local/lib/python3.12/dist-packages/numba/np/ufunc/parallel.py", line 460, in raise_with_hint
+    |     raise ValueError(errmsg % hint)
+    | ValueError: No threading layer could be loaded.
+    | HINT:
+    | Intel TBB is required, try:
+    | $ conda/pip install tbb
+
+11 x + python -u run_capsule.py
+  from: nf-spikesort_lupin (6), nf-postprocessing (3), nf-preprocessing (1), nf-nwb_units (1)
+  e.g. + python -u run_capsule.py
+  the end of /orcd/data/dandi/001/dandi-compute/work/job-261227aa2de1/1a/a778b16838d0f9e2d1fcee8d48a52d/.command.err:
+    | Cloning into 'capsule-repo'...
+    | + python -u run_capsule.py
+
+10 x [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE to SIGNAL Terminated ***
+  from: dc-dispatch-aind-ephys-lupin (7), dc-dispatch-aind-ephys (3)
+  e.g. [2026-12-23T15:07:36.410] error: *** JOB 34198410 ON node1393 CANCELLED AT 2026-12-23T15:07:36 DUE to SIGNAL Terminated ***
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-aind-ephys/20261223-000050-dispatch-1-34198410_1.log:
+    | ...ub-Ast-NPX-10/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/code/main.nf 54.2 kB                    skipped               file exists                   
+    | ...NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/code/name-lupin_version-1+5+2.json 21.1 kB                    skipped               file exists                   
+    | ...ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/code/name-mit+engaging_revision-11.config 5.9 kB                     skipped               file exists                   
+    | .../sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/code/process_versions.env 2.4 kB                     skipped               file exists                   
+    | ...-Ast-NPX-10/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/code/submit.sh 7.5 kB                     skipped               file exists                   
+    | ...0/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/dataset_description.json 1.2 kB                     skipped               file exists                   
+    | ...ub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/logs/job-31505501_slurm.log 62.4 kB               100% done                  exists (older) - reuploading  
+    | ...ub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/logs/job-34198410_slurm.log 33.5 kB               100% done                                                
+    | ...t-NPX-10/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/logs/nextflow.log 142.0 kB              100% done                  exists (older) - reuploading  
+    | ...NPX-10/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/logs/nextflow.log.1 277.3 kB                   done                  exists (older) - reuploading  
+    | ...NPX-10/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/logs/nextflow.log.2 27.5 kB                    done                                                
+    | Summary:                                                                                                                 637.4 kB         82.8 kB/s 7 skipped             1 should be edited online     
+    |                                                                                                                                                     5 done                6 file exists                 
+    |                                                                                                                                                                           3 exists (older) - reuploading
+    | Capsule derivatives/dandisets-001/dandiset-001203/sub-Ast-NPX-10/sub-Ast-NPX-10_ses-Disc5-NPX10-NPX11-g0-imec0_ecephys/pipeline-aind+ephys/job-2612027a44ca/code exited with status 1.
+
+9 x dandi.exceptions.NotFoundError: No assets found under folder 'derivatives<path>'
+  from: dc-dispatch-aind-ephys (8), dc-dispatch-aind-ephys-lupin (1)
+  e.g. dandi.exceptions.NotFoundError: No assets found under folder 'derivatives/dandisets-001/dandiset-001428/sub-aged-mouse2/sub-aged-mouse2_ses-after_ecephys/pipeline-aind+ephys/job-26121272dc54/code/'
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-aind-ephys-lupin/20261215-143044-dispatch-1-33140180_11.log:
+    |     for asset in assets:
+    |                  ^^^^^^
+    |   File "/orcd/data/dandi/001/environments/name-dandi+compute_env/lib/python3.13/site-packages/dandi/support/iterators.py", line 120, in feed
+    |     raise self._exc  # lgtm [py/illegal-raise]
+    |     ^^^^^^^^^^^^^^^
+    |   File "/orcd/data/dandi/001/environments/name-dandi+compute_env/lib/python3.13/site-packages/dandi/support/iterators.py", line 91, in worker
+    |     for value in iterator:
+    |                  ^^^^^^^^
+    |   File "/orcd/data/dandi/001/environments/name-dandi+compute_env/lib/python3.13/site-packages/dandi/dandiarchive.py", line 592, in get_assets
+    |     yield from _iter_multi_assets(
+    |     ...<5 lines>...
+    |     )
+    |   File "/orcd/data/dandi/001/environments/name-dandi+compute_env/lib/python3.13/site-packages/dandi/dandiarchive.py", line 665, in _iter_multi_assets
+    |     raise NotFoundError(not_found_msg)
+    | dandi.exceptions.NotFoundError: No assets found under folder 'derivatives/dandisets-001/dandiset-001428/sub-aged-mouse2/sub-aged-mouse2_ses-after_ecephys/pipeline-aind+ephys/job-26121272dc54/code/'
+
+8 x Exception: Spike sorting error trace:
+  from: nf-spikesort_lupin (7), dc-dispatch-aind-ephys-lupin (1)
+  e.g. Exception: Spike sorting error trace:
+  the end of /orcd/data/dandi/001/dandi-compute/work/job-261227bb27e5/88/f80fdcfff4976b077d7f2758722b40/.command.err:
+    |     for element in iterable:
+    |   File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    |     yield _result_or_cancel(fs.pop())
+    |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    |     return fut.result(timeout)
+    |            ^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 456, in result
+    |     return self.__get_result()
+    |            ^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    |     raise self._exception
+    | concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.
+    | 
+    | Spike sorting failed. You can inspect the runtime trace in /orcd/data/dandi/001/dandi-compute/work/job-261227bb27e5/88/f80fdcfff4976b077d7f2758722b40/capsule/code/../scratch/spikesorted_raw/block0_acquisition-ElectricalSeriesAP_recording1/spikeinterface_log.json.
+
+4 x ZeroDivisionError: division by zero
+  from: nf-spikesort_lupin (2), dc-dispatch-aind-ephys-lupin (2)
+  e.g. ZeroDivisionError: division by zero
+  the end of /orcd/data/dandi/001/dandi-compute/work/job-261227f3435d/41/03de74eb0388349d02c69b122eacf5/.command.err:
+    |     for element in iterable:
+    |   File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    |     yield _result_or_cancel(fs.pop())
+    |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    |     return fut.result(timeout)
+    |            ^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    |     return self.__get_result()
+    |            ^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/conda/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    |     raise self._exception
+    | ZeroDivisionError: division by zero
+    | 
+    | Spike sorting failed. You can inspect the runtime trace in /orcd/data/dandi/001/dandi-compute/work/job-261227f3435d/41/03de74eb0388349d02c69b122eacf5/capsule/code/../scratch/spikesorted_raw/block0_acquisition-ElectricalSeries_recording1/spikeinterface_log.json.
+
+4 x AssertionError
+  from: nf-spikesort_dartsort (2), dc-dispatch-aind-ephys (2)
+  e.g. AssertionError
+  the end of /orcd/data/dandi/001/dandi-compute/work/job-26122423bfdc/b5/9fed1f48f0a6c98484c1cfbfdf678a/.command.err:
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/usr/local/lib/python3.12/dist-packages/dartsort/transform/pipeline.py", line 172, in from_class_names_and_kwargs
+    |     transformer = transformer_cls(
+    |                   ^^^^^^^^^^^^^^^^
+    |   File "/usr/local/lib/python3.12/dist-packages/dartsort/transform/decollider.py", line 122, in __init__
+    |     super().__init__(
+    |   File "/usr/local/lib/python3.12/dist-packages/dartsort/transform/_multichan_denoiser_kit.py", line 100, in __init__
+    |     model_channel_index = regularize_channel_index(
+    |                           ^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/usr/local/lib/python3.12/dist-packages/dartsort/util/waveform_util.py", line 400, in regularize_channel_index
+    |     assert np.array_equal(np.sort(newc), np.sort(oldc))
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | AssertionError
+    | 
+    | Spike sorting failed. You can inspect the runtime trace in /orcd/data/dandi/001/dandi-compute/work/job-26122423bfdc/b5/9fed1f48f0a6c98484c1cfbfdf678a/capsule/scratch/spikesorted_raw/block0_acquisition-ElectricalSeries_recording1/spikeinterface_log.json.
+
+2 x WARN: Got an interrupted exception while taking agent result | java.lang.InterruptedException
+  from: dc-dispatch-aind-ephys (2)
+  e.g. WARN: Got an interrupted exception while taking agent result | java.lang.InterruptedException
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-aind-ephys/20261223-151546-dispatch-1-34317886_2.log:
+    | ...d-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/code/name-dartsort_version-1+5+3.json 21.1 kB                     skipped               file exists              
+    | ...af-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/code/name-mit+engaging_revision-14.config 7.9 kB                      skipped               file exists              
+    | ..._ses-85dc2ebd-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/code/process_versions.env 2.4 kB                      skipped               file exists              
+    | ...sub-CSHL052_ses-85dc2ebd-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/code/submit.sh 10.8 kB                     skipped               file exists              
+    | ...2_ses-85dc2ebd-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/dataset_description.json 1.3 kB                      skipped               file exists              
+    | .../sub-CSHL052_ses-85dc2ebd-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/logs/dag.html 3.3 kB                      done                                           
+    | ...es-85dc2ebd-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/logs/job-34317889_slurm.log 81.4 kB                100% done                                           
+    | ...-CSHL052_ses-85dc2ebd-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/logs/nextflow.log 84.2 kB                100% done                                           
+    | ...HL052_ses-85dc2ebd-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/logs/provenance.json 65.0 kB                100% done                                           
+    | ...b-CSHL052_ses-85dc2ebd-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/logs/report.html 3.0 MB                 100% done                                           
+    | ...CSHL052_ses-85dc2ebd-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/logs/timeline.html 253.0 kB               100% done                                           
+    | ...sub-CSHL052_ses-85dc2ebd-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/logs/trace.txt 763 Bytes              100% done                                           
+    | Summary:                                                                                                                     3.6 MB             1.1 MB/s 7 skipped             1 should be edited online
+    |                                                                                                                                                          7 done                6 file exists            
+    | Capsule derivatives/dandisets-000/dandiset-000409/sub-CSHL052/sub-CSHL052_ses-85dc2ebd-8aaf-46b0-9284-a197aee8b16f_desc-raw_ecephys/pipeline-aind+ephys/job-2612234ad34e/code exited with status 1.
+
+2 x ValueError: ProbeGroup.get_slice() with empty selection is not handled
+  from: dc-dispatch-lfp (2)
+  e.g. ValueError: ProbeGroup.get_slice() with empty selection is not handled
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-lfp/20261227-001544-dispatch-1-34754061_1.log:
+    | 2026-12-27 00:38:30,510 [ WARNING] Server uses schema version 0.7.0 older than client's 0.8.0 (dandischema library 0.14.0). Library will attempt (but might fail) to downgrade outgoing metadata to this schema version on upload. Server might fail to validate such assets and you might not be able to pu
+    | 2026-12-27 00:38:31,332 [    INFO] Found 8 files to consider
+    | 2026-12-27 00:38:32,662 [    INFO] Logs saved in ~/.local/state/dandi-cli/log/2026.12.27-05.38.30Z-3027297.log
+    | PATH                                                                                                                          SIZE      ERRORS  PROGRESS STATUS                MESSAGE                  
+    | dandiset.yaml                                                                                                                 2.5 kB                     skipped               should be edited online  
+    | ...001/dandiset-001259/sub-m77/sub-m77_ses-240812_behavior+ecephys+image/pipeline-lfp/job-261227f1788f/code/name-default.json 255 Bytes                  skipped               file exists              
+    | ...ndisets-001/dandiset-001259/sub-m77/sub-m77_ses-240812_behavior+ecephys+image/pipeline-lfp/job-261227f1788f/code/submit.sh 7.1 kB                     skipped               file exists              
+    | ...1/dandiset-001259/sub-m77/sub-m77_ses-240812_behavior+ecephys+image/pipeline-lfp/job-261227f1788f/dataset_description.json 1.2 kB                     skipped               file exists              
+    | ...ts-001/dandiset-001259/sub-m77/sub-m77_ses-240812_behavior+ecephys+image/pipeline-lfp/job-261227f1788f/logs/duct_info.json 3.7 kB                100% done                                           
+    | ...isets-001/dandiset-001259/sub-m77/sub-m77_ses-240812_behavior+ecephys+image/pipeline-lfp/job-261227f1788f/logs/duct_stderr 12.9 kB               100% done                                           
+    | ...-001/dandiset-001259/sub-m77/sub-m77_ses-240812_behavior+ecephys+image/pipeline-lfp/job-261227f1788f/logs/duct_usage.jsonl 1.7 kB                100% done                                           
+    | ...andiset-001259/sub-m77/sub-m77_ses-240812_behavior+ecephys+image/pipeline-lfp/job-261227f1788f/logs/job-34754066_slurm.log 15.5 kB               100% done                                           
+    | Summary:                                                                                                                      44.8 kB          25.7 kB/s 4 skipped             1 should be edited online
+    |                                                                                                                                                          4 done                3 file exists            
+    | Capsule derivatives/dandisets-001/dandiset-001259/sub-m77/sub-m77_ses-240812_behavior+ecephys+image/pipeline-lfp/job-261227f1788f/code exited with status 1.
+
+2 x _pickle.UnpicklingError: pickle data was truncated
+  from: nf-spikesort_lupin (1), nf-postprocessing (1)
+  e.g. _pickle.UnpicklingError: pickle data was truncated
+  the end of /orcd/data/dandi/001/dandi-compute/work/job-2612230bc018/e2/f2a6854c47e015f88f72b81980d5f0/.command.err:
+    | Cloning into 'capsule-repo'...
+    | + python -u run_capsule.py
+    | ./run: line 5:   237 Killed                  python -u run_capsule.py "$@"
+    | Traceback (most recent call last):
+    |   File "/opt/conda/lib/python3.11/multiprocessing/forkserver.py", line 274, in main
+    |     code = _serve_one(child_r, fds,
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/conda/lib/python3.11/multiprocessing/forkserver.py", line 313, in _serve_one
+    |     code = spawn._main(child_r, parent_sentinel)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/conda/lib/python3.11/multiprocessing/spawn.py", line 132, in _main
+    |     self = reduction.pickle.load(from_parent)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    | _pickle.UnpicklingError: pickle data was truncated
+
+2 x [<n>-<n>-<n>T<n>:<n>:<n>.<n>] error: *** JOB <n> ON node<n> CANCELLED AT <n>-<n>-<n>T<n>:<n>:<n> DUE TO TIME LIMIT ***
+  from: dc-Backup-Blobs (2)
+  e.g. [2026-12-25T08:05:56.010] error: *** JOB 34016829 ON node1340 CANCELLED AT 2026-12-25T08:05:55 DUE TO TIME LIMIT ***
+  the end of /orcd/data/dandi/001/backup/logs/dc-Backup-Blobs-34016819_9.log:
+    | cp s3://dandiarchive/blobs/9fd/e64/9fde64dd-edd2-42a4-a023-5746767edcb1 /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/e64/9fde64dd-edd2-42a4-a023-5746767edcb1
+    | cp s3://dandiarchive/blobs/9fd/e6f/9fde6fa5-9666-4007-969a-070f41ed329a /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/e6f/9fde6fa5-9666-4007-969a-070f41ed329a
+    | cp s3://dandiarchive/blobs/9fd/e80/9fde8051-e650-424b-ae23-ac9cf1b283ae /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/e80/9fde8051-e650-424b-ae23-ac9cf1b283ae
+    | cp s3://dandiarchive/blobs/9fd/e8b/9fde8bb1-11d4-4387-b32f-2aebf0e130d2 /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/e8b/9fde8bb1-11d4-4387-b32f-2aebf0e130d2
+    | cp s3://dandiarchive/blobs/9fd/e8e/9fde8e8e-182b-48c5-bb91-d70c8aa8c040 /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/e8e/9fde8e8e-182b-48c5-bb91-d70c8aa8c040
+    | cp s3://dandiarchive/blobs/9fd/ea7/9fdea763-deb1-4150-abbe-09a1fc7768a0 /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/ea7/9fdea763-deb1-4150-abbe-09a1fc7768a0
+    | cp s3://dandiarchive/blobs/9fd/eba/9fdeba51-6cad-45e0-a1c6-f7f4b2fd9703 /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/eba/9fdeba51-6cad-45e0-a1c6-f7f4b2fd9703
+    | cp s3://dandiarchive/blobs/9fd/ebc/9fdebc7b-7899-4408-b034-8c4ae8c08bd8 /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/ebc/9fdebc7b-7899-4408-b034-8c4ae8c08bd8
+    | cp s3://dandiarchive/blobs/9fd/df9/9fddf945-f71b-4bef-86fa-5a05ed275ac3 /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/df9/9fddf945-f71b-4bef-86fa-5a05ed275ac3
+    | cp s3://dandiarchive/blobs/9fd/ec2/9fdec24b-7012-43e9-8ad4-d0858fb58530 /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/ec2/9fdec24b-7012-43e9-8ad4-d0858fb58530
+    | cp s3://dandiarchive/blobs/9fd/eca/9fdeca39-b1a5-4d53-bb8c-3e6f6977f864 /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/eca/9fdeca39-b1a5-4d53-bb8c-3e6f6977f864
+    | cp s3://dandiarchive/blobs/9fd/ecc/9fdeccd0-4efa-458f-af6c-19ada2a003a5 /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/ecc/9fdeccd0-4efa-458f-af6c-19ada2a003a5
+    | cp s3://dandiarchive/blobs/9fd/edb/9fdedbfe-a21e-4456-bb01-8171c92f49ed /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/edb/9fdedbfe-a21e-4456-bb01-8171c92f49ed
+    | cp s3://dandiarchive/blobs/9fd/ee3/9fdee315-c00f-4648-ba80-3349c2afe6f8 /orcd/data/dandi/001/s3dandiarchive/blobs/9fd/ee3/9fdee315-c00f-4648-ba80-3349c2afe6f8
+    | [2026-12-25T08:05:56.010] error: *** JOB 34016829 ON node1340 CANCELLED AT 2026-12-25T08:05:55 DUE TO TIME LIMIT ***
+
+2 x Command error:
+  from: dc-dispatch-aind-ephys-lupin (2)
+  e.g. Command error:
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-aind-ephys-lupin/20261225-001638-dispatch-1-34540185_5.log:
+    | ...01765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/code/name-lupin_version-1+5+3.json 21.1 kB                    skipped               file exists              
+    | ...ourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/code/name-mit+engaging_revision-14.config 7.9 kB                     skipped               file exists              
+    | ...andiset-001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/code/process_versions.env 2.4 kB                     skipped               file exists              
+    | ...isets-001/dandiset-001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/code/submit.sh 10.5 kB                    skipped               file exists              
+    | ...dandiset-001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/dataset_description.json 1.2 kB                     skipped               file exists              
+    | ...disets-001/dandiset-001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/logs/dag.html 3.3 kB                     done                                           
+    | ...diset-001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/logs/job-34540185_slurm.log 63.3 kB               100% done                                           
+    | ...ts-001/dandiset-001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/logs/nextflow.log 129.8 kB              100% done                                           
+    | ...001/dandiset-001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/logs/provenance.json 65.0 kB               100% done                                           
+    | ...ets-001/dandiset-001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/logs/report.html 3.0 MB                100% done                                           
+    | ...s-001/dandiset-001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/logs/timeline.html 253.8 kB              100% done                                           
+    | ...isets-001/dandiset-001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/logs/trace.txt 1.1 kB                100% done                                           
+    | Summary:                                                                                                                      3.6 MB          790.6 kB/s 7 skipped             1 should be edited online
+    |                                                                                                                                                          7 done                6 file exists            
+    | Capsule derivatives/dandisets-001/dandiset-001765/sourcedata/sub-NP06/ecephys/sub-NP06_ecephys/pipeline-aind+ephys/job-2612253a2b09/code exited with status 1.
+
+1 x warnings.warn(
+  from: nf-quality_control (1)
+  e.g.   warnings.warn(
+  the end of /orcd/data/dandi/001/dandi-compute/work/job-2612244c6234/e3/7f10b49399fbf37888ab1b4c7e6dd5/.command.err:
+    | Cloning into 'capsule-repo'...
+    | + python -u run_capsule.py
+    | /opt/conda/lib/python3.11/site-packages/spikeinterface/core/sortinganalyzer.py:1262: UserWarning: SortingAnalyzer recording is already set. The current recording is temporarily replaced.
+    |   warnings.warn("SortingAnalyzer recording is already set. The current recording is temporarily replaced.")
+    | /opt/conda/lib/python3.11/site-packages/spikeinterface/preprocessing/filter.py:127: UserWarning: The margin size (1500000 samples) is more than 20% of the global chunk size 30000 samples. This may lead to performance bottlenecks when chunking. Consider increasing the chunk_size or chunk_duration to 
+    |   warnings.warn(
+
+1 x ValueError: The NWB file has no ElectricalSeries under acquisition to extract the LFP from.
+  from: dc-dispatch-lfp (1)
+  e.g. ValueError: The NWB file has no ElectricalSeries under acquisition to extract the LFP from.
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-lfp/20261220-001627-dispatch-1-33788526_1.log:
+    | 2026-12-20 01:50:03,425 [ WARNING] Server uses schema version 0.7.0 older than client's 0.8.0 (dandischema library 0.14.0). Library will attempt (but might fail) to downgrade outgoing metadata to this schema version on upload. Server might fail to validate such assets and you might not be able to pu
+    | 2026-12-20 01:50:04,529 [    INFO] Found 8 files to consider
+    | 2026-12-20 01:50:10,585 [    INFO] Logs saved in ~/.local/state/dandi-cli/log/2026.12.20-06.50.02Z-1282191.log
+    | PATH                                                                                                                        SIZE      ERRORS    PROGRESS STATUS                MESSAGE                  
+    | dandiset.yaml                                                                                                               2.5 kB                       skipped               should be edited online  
+    | ...363/sub-484674/sub-484674_ses-20210506T174036_behavior+ecephys+ogen/pipeline-lfp/job-2612201cbec4/code/name-default.json 255 Bytes                    skipped               file exists              
+    | ...iset-000363/sub-484674/sub-484674_ses-20210506T174036_behavior+ecephys+ogen/pipeline-lfp/job-2612201cbec4/code/submit.sh 7.3 kB                       skipped               file exists              
+    | ...3/sub-484674/sub-484674_ses-20210506T174036_behavior+ecephys+ogen/pipeline-lfp/job-2612201cbec4/dataset_description.json 1.2 kB                       skipped               file exists              
+    | ...000363/sub-484674/sub-484674_ses-20210506T174036_behavior+ecephys+ogen/pipeline-lfp/job-2612201cbec4/logs/duct_info.json 3.8 kB                  100% done                                           
+    | ...et-000363/sub-484674/sub-484674_ses-20210506T174036_behavior+ecephys+ogen/pipeline-lfp/job-2612201cbec4/logs/duct_stderr 886 Bytes               100% done                                           
+    | ...0363/sub-484674/sub-484674_ses-20210506T174036_behavior+ecephys+ogen/pipeline-lfp/job-2612201cbec4/logs/duct_usage.jsonl 1.8 kB                  100% done                                           
+    | ...ub-484674/sub-484674_ses-20210506T174036_behavior+ecephys+ogen/pipeline-lfp/job-2612201cbec4/logs/job-33797747_slurm.log 3.5 kB                  100% done                                           
+    | Summary:                                                                                                                    21.1 kB             1.6 kB/s 4 skipped             1 should be edited online
+    |                                                                                                                                                          4 done                3 file exists            
+    | Capsule derivatives/dandisets-000/dandiset-000363/sub-484674/sub-484674_ses-20210506T174036_behavior+ecephys+ogen/pipeline-lfp/job-2612201cbec4/code exited with status 1.
+
+1 x ValueError: The NWB file has <n> ElectricalSeries under acquisition (raw, sync). The LFP pipeline runs on one continuous recording and cannot tell which of them to use.
+  from: dc-dispatch-lfp (1)
+  e.g. ValueError: The NWB file has 2 ElectricalSeries under acquisition (raw, sync). The LFP pipeline runs on one continuous recording and cannot tell which of them to use.
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-lfp/20261222-001602-dispatch-1-34038390_2.log:
+    | 2026-12-22 00:24:31,537 [ WARNING] Server uses schema version 0.7.0 older than client's 0.8.0 (dandischema library 0.14.0). Library will attempt (but might fail) to downgrade outgoing metadata to this schema version on upload. Server might fail to validate such assets and you might not be able to pu
+    | 2026-12-22 00:24:34,805 [    INFO] Found 8 files to consider
+    | 2026-12-22 00:24:46,937 [    INFO] Logs saved in ~/.local/state/dandi-cli/log/2026.12.22-05.24.27Z-110591.log
+    | PATH                                                                                                                        SIZE      ERRORS    PROGRESS STATUS                MESSAGE                  
+    | dandiset.yaml                                                                                                               2.5 kB                       skipped               should be edited online  
+    | ...ts-001/dandiset-001889/sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior/pipeline-lfp/job-261222de840d/code/name-default.json 255 Bytes                    skipped               file exists              
+    | .../dandisets-001/dandiset-001889/sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior/pipeline-lfp/job-261222de840d/code/submit.sh 7.1 kB                       skipped               file exists              
+    | ...-001/dandiset-001889/sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior/pipeline-lfp/job-261222de840d/dataset_description.json 1.1 kB                       skipped               file exists              
+    | ...isets-001/dandiset-001889/sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior/pipeline-lfp/job-261222de840d/logs/duct_info.json 3.6 kB                  100% done                                           
+    | ...andisets-001/dandiset-001889/sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior/pipeline-lfp/job-261222de840d/logs/duct_stderr 961 Bytes               100% done                                           
+    | ...ets-001/dandiset-001889/sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior/pipeline-lfp/job-261222de840d/logs/duct_usage.jsonl 1.7 kB                  100% done                                           
+    | ...1/dandiset-001889/sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior/pipeline-lfp/job-261222de840d/logs/job-34038390_slurm.log 3.4 kB                  100% done                                           
+    | Summary:                                                                                                                    20.7 kB          801 Bytes/s 4 skipped             1 should be edited online
+    |                                                                                                                                                          4 done                3 file exists            
+    | Capsule derivatives/dandisets-001/dandiset-001889/sub-M26/sub-M26_ses-D23MCVR_ecephys+behavior/pipeline-lfp/job-261222de840d/code exited with status 1.
+
+1 x ValueError: The NWB file has <n> ElectricalSeries under acquisition (ElectricalSeries<n>, ElectricalSeries<n>, ElectricalSeries<n>, ElectricalSeries<n>). The LFP pipeline runs on one continuous recording and cannot tell which of them to use.
+  from: dc-dispatch-lfp (1)
+  e.g. ValueError: The NWB file has 4 ElectricalSeries under acquisition (ElectricalSeries0, ElectricalSeries1, ElectricalSeries2, ElectricalSeries3). The LFP pipeline runs on one continuous recording and cannot tell which of them to use.
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-lfp/20261224-001602-dispatch-1-34398504_2.log:
+    | 2026-12-24 00:25:15,262 [ WARNING] Server uses schema version 0.7.0 older than client's 0.8.0 (dandischema library 0.14.0). Library will attempt (but might fail) to downgrade outgoing metadata to this schema version on upload. Server might fail to validate such assets and you might not be able to pu
+    | 2026-12-24 00:25:16,194 [    INFO] Found 8 files to consider
+    | 2026-12-24 00:25:18,070 [    INFO] Logs saved in ~/.local/state/dandi-cli/log/2026.12.24-05.25.14Z-3027429.log
+    | PATH                                                                                                                        SIZE      ERRORS    PROGRESS STATUS                MESSAGE                  
+    | dandiset.yaml                                                                                                               2.5 kB                       skipped               should be edited online  
+    | ...et-001678/sub-2023-08-08/sub-2023-08-08_ses-20230808T115323_ecephys/pipeline-lfp/job-261224ae7628/code/name-default.json 255 Bytes                    skipped               file exists              
+    | ...1/dandiset-001678/sub-2023-08-08/sub-2023-08-08_ses-20230808T115323_ecephys/pipeline-lfp/job-261224ae7628/code/submit.sh 7.2 kB                       skipped               file exists              
+    | ...-001678/sub-2023-08-08/sub-2023-08-08_ses-20230808T115323_ecephys/pipeline-lfp/job-261224ae7628/dataset_description.json 1.2 kB                       skipped               file exists              
+    | ...diset-001678/sub-2023-08-08/sub-2023-08-08_ses-20230808T115323_ecephys/pipeline-lfp/job-261224ae7628/logs/duct_info.json 3.8 kB                  100% done                                           
+    | ...dandiset-001678/sub-2023-08-08/sub-2023-08-08_ses-20230808T115323_ecephys/pipeline-lfp/job-261224ae7628/logs/duct_stderr 1.0 kB                  100% done                                           
+    | ...set-001678/sub-2023-08-08/sub-2023-08-08_ses-20230808T115323_ecephys/pipeline-lfp/job-261224ae7628/logs/duct_usage.jsonl 1.7 kB                  100% done                                           
+    | ...1678/sub-2023-08-08/sub-2023-08-08_ses-20230808T115323_ecephys/pipeline-lfp/job-261224ae7628/logs/job-34398504_slurm.log 3.7 kB                  100% done                                           
+    | Summary:                                                                                                                    21.4 kB             5.5 kB/s 4 skipped             1 should be edited online
+    |                                                                                                                                                          4 done                3 file exists            
+    | Capsule derivatives/dandisets-001/dandiset-001678/sub-2023-08-08/sub-2023-08-08_ses-20230808T115323_ecephys/pipeline-lfp/job-261224ae7628/code exited with status 1.
+
+1 x ValueError: The length of the input vector x must be greater than padlen, which is <n>.
+  from: dc-dispatch-lfp (1)
+  e.g. ValueError: The length of the input vector x must be greater than padlen, which is 27.
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-lfp/20261220-001627-dispatch-1-33788526_2.log:
+    | 2026-12-20 01:50:03,421 [ WARNING] Server uses schema version 0.7.0 older than client's 0.8.0 (dandischema library 0.14.0). Library will attempt (but might fail) to downgrade outgoing metadata to this schema version on upload. Server might fail to validate such assets and you might not be able to pu
+    | 2026-12-20 01:50:04,527 [    INFO] Found 8 files to consider
+    | 2026-12-20 01:50:10,333 [    INFO] Logs saved in ~/.local/state/dandi-cli/log/2026.12.20-06.50.02Z-1282225.log
+    | PATH                                                                                                                        SIZE      ERRORS    PROGRESS STATUS                MESSAGE                  
+    | dandiset.yaml                                                                                                               2.5 kB                       skipped               should be edited online  
+    | ...atives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-2612206239c4/code/name-default.json 255 Bytes                    skipped               file exists              
+    | derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-2612206239c4/code/submit.sh       7.0 kB                       skipped               file exists              
+    | ...ives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-2612206239c4/dataset_description.json 1.1 kB                       skipped               file exists              
+    | derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-2612206239c4/logs/duct_info.json  3.5 kB                  100% done                                           
+    | derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-2612206239c4/logs/duct_stderr     8.2 kB                  100% done                                           
+    | ...vatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-2612206239c4/logs/duct_usage.jsonl 1.7 kB                  100% done                                           
+    | ...s/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-2612206239c4/logs/job-33788526_slurm.log 10.7 kB                 100% done                                           
+    | Summary:                                                                                                                    34.9 kB             4.2 kB/s 4 skipped             1 should be edited online
+    |                                                                                                                                                          4 done                3 file exists            
+    | Capsule derivatives/dandisets-000/dandiset-000717/sub-mock/sub-mock_ses-ecephys1/pipeline-lfp/job-2612206239c4/code exited with status 1.
+
+1 x requests.exceptions.HTTPError: Error <n> while sending GET request to https:<path>: {"detail":"Invalid token."}
+  from: dc-dispatch-aind-ephys (1)
+  e.g. requests.exceptions.HTTPError: Error 401 while sending GET request to https://api.dandiarchive.org/api/auth/token: {"detail":"Invalid token."}
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-aind-ephys/20261224-220101-dispatch-1-34528039_8.log:
+    |            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/orcd/data/dandi/001/environments/name-nextflow_version-25+10+4_python-3+13_environment/lib/python3.13/site-packages/dandi/dandiapi.py", line 971, in request
+    |     return super().request(
+    |            ~~~~~~~~~~~~~~~^
+    |         method,
+    |         ^^^^^^^
+    |     ...<10 lines>...
+    |         **kwargs,
+    |         ^^^^^^^^^
+    |     )
+    |     ^
+    |   File "/orcd/data/dandi/001/environments/name-nextflow_version-25+10+4_python-3+13_environment/lib/python3.13/site-packages/dandi/dandiapi.py", line 396, in request
+    |     raise requests.HTTPError(msg, response=result)
+    | requests.exceptions.HTTPError: Error 401 while sending GET request to https://api.dandiarchive.org/api/auth/token: {"detail":"Invalid token."}
+    | Capsule derivatives/dandisets-001/dandiset-001259/sub-m77/sub-m77_ses-240812_behavior+ecephys+image/pipeline-aind+ephys/job-2612247ba47f/code exited with status 1.
+
+1 x Process `quality_control (quality-control)` terminated with an error exit status (<n>)
+  from: dc-dispatch-aind-ephys (1)
+  e.g.   Process `quality_control (quality-control)` terminated with an error exit status (1)
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-aind-ephys/20261223-151546-dispatch-1-34317886_5.log:
+    | ...ogs/intermediate/spikesorted/motion/block0_acquisition-ElectricalSeries_recording1/spikeinterface_info.json 158 Bytes               100% done                                                        
+    | ...ogs/intermediate/spikesorted/motion/block0_acquisition-ElectricalSeries_recording1/temporal_bins_s_seg0.npy 1.8 kB                  100% done                                                        
+    | ...es-20250924T011912_ecephys/pipeline-aind+ephys/job-261223193e54/logs/intermediate/visualization_output.json 2 Bytes                      done                                                        
+    | ...ub-MO1/sub-MO1_ses-20250924T011912_ecephys/pipeline-aind+ephys/job-261223193e54/logs/job-34317892_slurm.log 365.0 kB                100% done                          exists (older) - reuploading  
+    | ...t-001603/sub-MO1/sub-MO1_ses-20250924T011912_ecephys/pipeline-aind+ephys/job-261223193e54/logs/nextflow.log 33.3 kB                 100% done                          exists (older) - reuploading  
+    | ...001603/sub-MO1/sub-MO1_ses-20250924T011912_ecephys/pipeline-aind+ephys/job-261223193e54/logs/nextflow.log.1 50.0 kB                      done                                                        
+    | ...01603/sub-MO1/sub-MO1_ses-20250924T011912_ecephys/pipeline-aind+ephys/job-261223193e54/logs/provenance.json 65.0 kB                 100% done                                                        
+    | ...et-001603/sub-MO1/sub-MO1_ses-20250924T011912_ecephys/pipeline-aind+ephys/job-261223193e54/logs/report.html 3.1 MB                  100% done                                                        
+    | ...-001603/sub-MO1/sub-MO1_ses-20250924T011912_ecephys/pipeline-aind+ephys/job-261223193e54/logs/timeline.html 255.1 kB                100% done                                                        
+    | ...iset-001603/sub-MO1/sub-MO1_ses-20250924T011912_ecephys/pipeline-aind+ephys/job-261223193e54/logs/trace.txt 1.6 kB                  100% done                                                        
+    | 2026-12-24 15:39:46,292 [    INFO] Logs saved in ~/.local/state/dandi-cli/log/2026.12.24-20.38.17Z-1554497.log
+    | Summary:                                                                                                       781.1 MB            9.0 MB/s 7 skipped                     1 should be edited online     
+    |                                                                                                                                             45 done                       6 file exists                 
+    |                                                                                                                                                                           2 exists (older) - reuploading
+    | Capsule derivatives/dandisets-001/dandiset-001603/sub-MO1/sub-MO1_ses-20250924T011912_ecephys/pipeline-aind+ephys/job-261223193e54/code exited with status 1.
+
+1 x PermissionError: <path>, owned by uid <n>[K
+  from: dc-dispatch-aind-ephys-lupin (1)
+  e.g.   PermissionError: /tmp, owned by uid 65534[K
+  the end of /orcd/data/dandi/001/dandi-compute/processing/derivatives/logs/dc-dispatch-aind-ephys-lupin/20261222-070222-dispatch-1-34080484_13.log:
+    | ...et-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/code/name-lupin_version-1+5+3.json 21.1 kB                     skipped               file exists              
+    | ...57/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/code/name-mit+engaging_revision-12.config 6.5 kB                      skipped               file exists              
+    | ...00/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/code/process_versions.env 2.4 kB                      skipped               file exists              
+    | ...dandisets-000/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/code/submit.sh 10.5 kB                     skipped               file exists              
+    | ...000/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/dataset_description.json 1.2 kB                      skipped               file exists              
+    | .../dandisets-000/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/logs/dag.html 3.3 kB                      done                                           
+    | .../dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/logs/job-34082065_slurm.log 50.4 kB                100% done                                           
+    | ...disets-000/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/logs/nextflow.log 39.3 kB                100% done                                           
+    | ...ets-000/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/logs/provenance.json 65.0 kB                100% done                                           
+    | ...ndisets-000/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/logs/report.html 3.0 MB                 100% done                                           
+    | ...isets-000/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/logs/timeline.html 252.1 kB               100% done                                           
+    | ...dandisets-000/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/logs/trace.txt 331 Bytes              100% done                                           
+    | Summary:                                                                                                                     3.5 MB           772.4 kB/s 7 skipped             1 should be edited online
+    |                                                                                                                                                          7 done                6 file exists            
+    | Capsule derivatives/dandisets-000/dandiset-000957/sub-ZYE-0031/sub-ZYE-0031_ecephys+image/pipeline-aind+ephys/job-261218c7d462/code exited with status 1.
+
+1 x FileExistsError: [Errno <n>] File exists: '..<path>'
+  from: nf-results_collector (1)
+  e.g. FileExistsError: [Errno 17] File exists: '../results/preprocessed/motion/block0_acquisition-ElectricalSeries0_recording1'
+  the end of /orcd/data/dandi/001/dandi-compute/work/job-26122443c3bb/e5/055e8164f1328e5ad4a7652393f4f3/.command.err:
+    | Cloning into 'capsule-repo'...
+    | + python -u run_capsule.py
+    | Traceback (most recent call last):
+    |   File "/orcd/data/dandi/001/dandi-compute/work/job-26122443c3bb/e5/055e8164f1328e5ad4a7652393f4f3/capsule/code/run_capsule.py", line 615, in <module>
+    |     run()
+    |   File "/orcd/data/dandi/001/dandi-compute/work/job-26122443c3bb/e5/055e8164f1328e5ad4a7652393f4f3/capsule/code/run_capsule.py", line 293, in run
+    |     shutil.copytree(motion_folder, motion_results_folder / recording_name)
+    |   File "/opt/conda/lib/python3.11/shutil.py", line 561, in copytree
+    |     return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "/opt/conda/lib/python3.11/shutil.py", line 459, in _copytree
+    |     os.makedirs(dst, exist_ok=dirs_exist_ok)
+    |   File "<frozen os>", line 225, in makedirs
+    | FileExistsError: [Errno 17] File exists: '../results/preprocessed/motion/block0_acquisition-ElectricalSeries0_recording1'
+
+### The other failed jobs, newest first
+34754061_1 dc-dispatch-lfp FAILED exit 1:0 ended 2026-12-27T00:38:33 after 00:03:25 in /orcd/data/dandi/001/dandi-compute
+34754054_4 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-27T01:50:32 after 01:15:24 in /orcd/data/dandi/001/dandi-compute
+34720519_2 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-27T09:51:19 after 11:01:56 in /orcd/data/dandi/001/dandi-compute
+34540185_5 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-25T17:17:34 after 16:40:36 in /orcd/data/dandi/001/dandi-compute
+34540185_1 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-25T14:03:54 after 13:26:56 in /orcd/data/dandi/001/dandi-compute
+34528039_9 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-26T14:47:31 after 10:26:38 in /orcd/data/dandi/001/dandi-compute
+34528039_8 dc-dispatch-aind-ephys CANCELLED by 203222 exit 0:0 ended 2026-12-26T17:51:53 after 13:31:00 in /orcd/data/dandi/001/dandi-compute
+34528039_7 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-26T03:59:00 after 02:22:59 in /orcd/data/dandi/001/dandi-compute
+34528039_6 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-26T03:56:30 after 10:29:45 in /orcd/data/dandi/001/dandi-compute
+34528039_4 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-25T16:17:43 after 09:12:12 in /orcd/data/dandi/001/dandi-compute
+34528039_2 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-25T05:16:23 after 07:01:24 in /orcd/data/dandi/001/dandi-compute
+34317886_7 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-24T21:48:35 after 06:04:20 in /orcd/data/dandi/001/dandi-compute
+34317886_5 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-24T15:39:46 after 00:23:46 in /orcd/data/dandi/001/dandi-compute
+34398504_2 dc-dispatch-lfp FAILED exit 1:0 ended 2026-12-24T00:25:18 after 00:01:44 in /orcd/data/dandi/001/dandi-compute
+34339995 dc-man TIMEOUT exit 0:0 ended 2026-12-25T23:36:39 after 2-00:00:07 in ~
+34317886_10 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-24T12:58:30 after 06:51:02 in /orcd/data/dandi/001/dandi-compute
+34317886_6 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-24T01:57:21 after 00:45:30 in /orcd/data/dandi/001/dandi-compute
+34317886_4 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-24T01:57:18 after 08:50:29 in /orcd/data/dandi/001/dandi-compute
+34317886_2 dc-dispatch-aind-ephys FAILED exit 1:0 ended 2026-12-23T21:58:48 after 06:36:27 in /orcd/data/dandi/001/dandi-compute
+34016819_9 dc-Backup-Blobs TIMEOUT exit 0:0 ended 2026-12-25T08:05:55 after 2-00:00:26 in ~
+34199980_2 dc-dispatch-lfp FAILED exit 1:0 ended 2026-12-23T00:34:06 after 00:14:03 in /orcd/data/dandi/001/dandi-compute
+34199979_3 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-23T01:00:04 after 00:40:01 in /orcd/data/dandi/001/dandi-compute
+34199979_1 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-23T15:18:58 after 14:58:55 in /orcd/data/dandi/001/dandi-compute
+34198410_1 dc-dispatch-aind-ephys CANCELLED by 203222 exit 0:0 ended 2026-12-23T15:07:36 after 14:57:55 in /orcd/data/dandi/001/dandi-compute
+34080484_35 dc-dispatch-aind-ephys-lupin CANCELLED by 203222 exit 0:0 ended 2026-12-22T23:46:10 after 14:24:59 in /orcd/data/dandi/001/dandi-compute
+34080484_34 dc-dispatch-aind-ephys-lupin CANCELLED by 203222 exit 0:0 ended 2026-12-22T23:46:10 after 14:24:59 in /orcd/data/dandi/001/dandi-compute
+34080484_33 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T09:27:13 after 00:06:02 in /orcd/data/dandi/001/dandi-compute
+34080484_32 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T09:10:26 after 00:21:32 in /orcd/data/dandi/001/dandi-compute
+34080484_31 dc-dispatch-aind-ephys-lupin CANCELLED by 203222 exit 0:0 ended 2026-12-22T23:46:10 after 14:57:16 in /orcd/data/dandi/001/dandi-compute
+34080484_30 dc-dispatch-aind-ephys-lupin CANCELLED by 203222 exit 0:0 ended 2026-12-22T23:46:10 after 14:57:16 in /orcd/data/dandi/001/dandi-compute
+34080484_29 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T09:10:29 after 00:21:37 in /orcd/data/dandi/001/dandi-compute
+34080484_28 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T09:10:29 after 00:21:37 in /orcd/data/dandi/001/dandi-compute
+34080484_27 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T09:10:32 after 00:21:40 in /orcd/data/dandi/001/dandi-compute
+34080484_26 dc-dispatch-aind-ephys-lupin CANCELLED by 203222 exit 0:0 ended 2026-12-22T23:46:10 after 14:57:18 in /orcd/data/dandi/001/dandi-compute
+34080484_25 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T09:10:32 after 00:21:40 in /orcd/data/dandi/001/dandi-compute
+34080484_24 dc-dispatch-aind-ephys-lupin CANCELLED by 203222 exit 0:0 ended 2026-12-22T23:46:10 after 14:57:18 in /orcd/data/dandi/001/dandi-compute
+34080484_23 dc-dispatch-aind-ephys-lupin CANCELLED by 203222 exit 0:0 ended 2026-12-22T23:46:10 after 14:57:18 in /orcd/data/dandi/001/dandi-compute
+34080484_22 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T08:08:13 after 00:04:09 in /orcd/data/dandi/001/dandi-compute
+34080484_21 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T08:13:26 after 00:09:22 in /orcd/data/dandi/001/dandi-compute
+34080484_20 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T08:13:03 after 00:08:59 in /orcd/data/dandi/001/dandi-compute
+34080484_19 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T08:04:43 after 00:12:30 in /orcd/data/dandi/001/dandi-compute
+34080484_18 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:52:56 after 00:11:24 in /orcd/data/dandi/001/dandi-compute
+34080484_17 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:52:53 after 00:11:21 in /orcd/data/dandi/001/dandi-compute
+34080484_16 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:53:16 after 00:11:44 in /orcd/data/dandi/001/dandi-compute
+34080484_15 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T08:12:18 after 00:51:30 in /orcd/data/dandi/001/dandi-compute
+34080484_14 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:41:55 after 00:21:07 in /orcd/data/dandi/001/dandi-compute
+34080484_13 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T08:13:26 after 00:52:38 in /orcd/data/dandi/001/dandi-compute
+34080484_12 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:25:41 after 00:04:53 in /orcd/data/dandi/001/dandi-compute
+34080484_11 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:26:25 after 00:05:37 in /orcd/data/dandi/001/dandi-compute
+34080484_10 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T08:15:40 after 01:05:29 in /orcd/data/dandi/001/dandi-compute
+34080484_9 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:14:17 after 00:04:06 in /orcd/data/dandi/001/dandi-compute
+34080484_8 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T08:12:24 after 01:02:13 in /orcd/data/dandi/001/dandi-compute
+34080484_7 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:14:15 after 00:04:04 in /orcd/data/dandi/001/dandi-compute
+34080484_6 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:14:11 after 00:04:00 in /orcd/data/dandi/001/dandi-compute
+34080484_5 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T08:13:08 after 01:02:57 in /orcd/data/dandi/001/dandi-compute
+34080484_4 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:22:45 after 00:12:34 in /orcd/data/dandi/001/dandi-compute
+34080484_3 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:14:02 after 00:03:51 in /orcd/data/dandi/001/dandi-compute
+34080484_2 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T08:12:21 after 01:02:10 in /orcd/data/dandi/001/dandi-compute
+34080484_1 dc-dispatch-aind-ephys-lupin FAILED exit 1:0 ended 2026-12-22T07:14:15 after 00:04:04 in /orcd/data/dandi/001/dandi-compute
+34038390_2 dc-dispatch-lfp FAILED exit 1:0 ended 2026-12-22T00:24:51 after 00:00:59 in /orcd/data/dandi/001/dandi-compute
