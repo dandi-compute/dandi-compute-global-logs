@@ -1,0 +1,14 @@
+                         JOBID PARTITION       NAME                                     ST       TIME  NODES CP MIN_MEMORY   PRIORITY QOS        NODELIST(REASON)
+                      34928759 mit_normal_gpu  nf-spikesort_dartsort_(spikesort-dartsor  R    4:40:21      1 16        16G     363665 normal     node3509
+                      34961594 mit_preemptable dc-rev                                   PD       0:00      1  1       100M      33474 normal     (BeginTime)
+                   34632132_13 mit_preemptable dc-Backup-Blobs                           R   21:22:36      1  1         1G      44300 normal     node1462
+                    34632132_9 mit_preemptable dc-Backup-Blobs                           R 1-11:47:47      1  1         1G      40120 normal     node1390
+                    34720519_4 mit_preemptable dc-dispatch-aind-ephys                    R    5:16:13      1  1         1G      36335 normal     node1316
+                    34754054_2 mit_preemptable dc-dispatch-aind-ephys-lupin              R 1-05:59:57      1  1         1G      34053 normal     node1381
+                      34764333 mit_preemptable nf-spikesort_lupin_(spikesort-lupin)      R 1-04:47:21      1 16        16G      34003 normal     node2022
+                      34844172 mit_preemptable nf-spikesort_lupin_(spikesort-lupin)      R   17:29:02      1 16        32G      33806 normal     node2008
+                    34754054_1 mit_preemptable dc-dispatch-aind-ephys-lupin              R   17:56:50      1  1         1G      33796 normal     node3403
+                   34632132_14 mit_preemptable dc-Backup-Blobs                           R   18:08:45      1  1         1G      33796 normal     node2418
+                   34632132_15 mit_preemptable dc-Backup-Blobs                           R    7:12:22      1  1         1G      33573 normal     node1364
+                      34927446 mit_preemptable dc-man                                    R    5:23:21      1  1         4G      33536 normal     node2024
+                      34959003 mit_preemptable dc-Update-Backup-Dashboard                R      21:09      1  1         1G      33515 normal     node1380
