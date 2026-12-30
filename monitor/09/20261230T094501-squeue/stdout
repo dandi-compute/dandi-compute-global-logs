@@ -1,0 +1,17 @@
+                         JOBID PARTITION       NAME                                     ST       TIME  NODES CP MIN_MEMORY   PRIORITY QOS        NODELIST(REASON)
+                      35283540 mit_normal,mit_ nf-job_dispatch_(job-dispatch)           PD       0:00      1  4        16G     363125 normal     (Priority)
+                      35282798 mit_normal_gpu  nf-spikesort_kilosort4_(spikesort-kiloso PD       0:00      1 16        16G     363161 normal     (Priority)
+                   34968993_20 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      47864 normal     (JobArrayTaskLimit)
+                   34968993_19 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      47864 normal     (JobArrayTaskLimit)
+                   34968993_18 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      47864 normal     (JobArrayTaskLimit)
+                   34968993_17 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      47864 normal     (JobArrayTaskLimit)
+                    34968993_6 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      44589 normal     (JobArrayTaskLimit)
+                   34968993_12 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      38007 normal     (JobArrayTaskLimit)
+                      35280237 mit_preemptable dc-rev                                   PD       0:00      1  1       100M      33113 normal     (BeginTime)
+                   34968993_16 mit_preemptable dc-dispatch-aind-ephys                    R       7:17      1  1         1G      47814 normal     node1303
+                   34968993_15 mit_preemptable dc-dispatch-aind-ephys                    R      36:29      1  1         1G      47666 normal     node2011
+                    35102848_3 mit_preemptable dc-dispatch-aind-ephys-lupin              R 1-05:13:14      1  1         1G      33731 normal     node1375
+                    35102848_7 mit_preemptable dc-dispatch-aind-ephys-lupin              R 1-05:13:14      1  1         1G      33731 normal     node5204
+                      35113008 mit_preemptable nf-spikesort_lupin_(spikesort-lupin)      R 1-04:34:27      1 16        16G      33310 normal     node1313
+                      35116189 mit_preemptable nf-spikesort_lupin_(spikesort-lupin)      R 1-04:06:01      1 16        32G      33292 normal     node1335
+                      35243160 mit_preemptable dc-man                                    R    8:26:49      1  1         4G      33077 normal     node1300
