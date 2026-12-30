@@ -1,0 +1,13 @@
+                         JOBID PARTITION       NAME                                     ST       TIME  NODES CP MIN_MEMORY   PRIORITY QOS        NODELIST(REASON)
+                      35312894 mit_normal,mit_ nf-nwb_ecephys_(nwb-ecephys)             PD       0:00      1  4        16G      33665 normal     (Priority)
+                      35312896 mit_normal,mit_ nf-preprocessing_(preprocessing)         PD       0:00      1 16        16G      33665 normal     (Priority)
+                   34968993_20 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      50158 normal     (JobArrayTaskLimit)
+                   34968993_19 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      50158 normal     (JobArrayTaskLimit)
+                   34968993_18 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      50158 normal     (JobArrayTaskLimit)
+                    34968993_6 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      46883 normal     (JobArrayTaskLimit)
+                   34968993_12 mit_preemptable dc-dispatch-aind-ephys                   PD       0:00      1  1         1G      40301 normal     (JobArrayTaskLimit)
+                   35285733_15 mit_preemptable dc-Verify-Checksums                      PD       0:00      1  1         1G      35312 normal     (JobArrayTaskLimit)
+                      35310072 mit_preemptable dc-rev                                   PD       0:00      1  1       100M      33541 normal     (Priority)
+                      35317069 mit_preemptable dc-Backup-Priority-Blobs                 PD       0:00      1  1         1G      33328 normal     (Priority)
+                   34968993_17 mit_preemptable dc-dispatch-aind-ephys                    R    2:16:49      1  1         1G      49476 normal     node1389
+                      35243160 mit_preemptable dc-man                                    R   16:21:50      1  1         4G      33077 normal     node1300
