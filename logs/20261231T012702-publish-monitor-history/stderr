@@ -1,0 +1,6 @@
+warning: The last gc run reported the following. Please correct the root cause
+and remove /orcd/data/dandi/001/dandi-compute/dandi-compute-global-logs/.git/worktrees/monitor-history/gc.log
+Automatic cleanup will not be performed until the file is removed.
+
+warning: There are too many unreachable loose objects; run 'git prune' to remove them.
+
