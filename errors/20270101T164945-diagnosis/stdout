@@ -1,0 +1,51 @@
+## Diagnosis
+
+### The blob backup
+- Checkout: HEAD 7dcfdc4681fd98707ce4bbd579ab04cc34b7470e, GitHub main 7dcfdc4681fd98707ce4bbd579ab04cc34b7470e, changed files: 0, untracked files: 0
+- Crontab: installed, matches the runner checkout
+- Locks held: none
+- Mirror writable: 001:yes 002:yes
+- Setup steps that failed when replayed in cron's environment:
+    none
+- Setup steps that failed when replayed again without the script's set -e and set -u:
+    none
+- Reproduction: skipped
+- No known message matched. The end of the reproduced task's log:
+    (none)
+
+### The home directory
+- Quota: space 36.42% used, files 48.29% used
+- dandi-cli log files: 216
+- Directories holding the most files:
+    333292	~/.cache
+    110804	~/.conda
+    37162	~/.local
+    1374	~/.kachery
+    180	~/.nextflow
+
+### Job capsules
+- Inputs: 1886 capsules on the cluster: 1838 with their blob, 48 pointing at the wrong partition, 0 whose blob is not mirrored
+- Nextflow tasks that failed on a missing input: 0
+- SLURM: 265 of 1620 jobs and tasks since 2026-12-25 did not complete
+- Most frequent failures:
+    39  nf-spikesort_lupin_(spikesort-lupin) (OUT_OF_MEMORY, exit 0:125)
+    32  nf-postprocessing_(postprocessing) (OUT_OF_MEMORY, exit 0:125)
+    23  nf-quality_control_(quality-control) (OUT_OF_MEMORY, exit 0:125)
+    23  dc-dispatch-aind-ephys (FAILED, exit 1:0)
+    19  nf-spikesort_dartsort_(spikesort-dartsort) (FAILED, exit 140:0)
+    18  nf-spikesort_dartsort_(spikesort-dartsort) (CANCELLED, exit 0:0)
+    15  nf-preprocessing_(preprocessing) (OUT_OF_MEMORY, exit 0:125)
+    13  dc-dispatch-aind-ephys-lupin (FAILED, exit 1:0)
+    11  nf-nwb_ecephys_(nwb-ecephys) (OUT_OF_MEMORY, exit 0:125)
+    10  nf-spikesort_lupin_(spikesort-lupin) (PREEMPTED, exit 0:0)
+- Most frequent errors of failed jobs:
+         17 ValueError: No threading layer could be loaded.
+         12 .<path>: line <n>: <n> Killed python -u run_capsule.py "$@"
+          7 Exception: Spike sorting error trace:
+          6 ZeroDivisionError: division by zero
+          3 ValueError: Parameters file ..<path> not found
+          3 ValueError: Parameters file not found: ..<path>
+          3 ValueError: Contact positions must be unique within a probe. Found <n> duplicate(s): Position (<n>.<n>, <n>.<n>) appears at indices [<n>, <n>]; Position (-<n>.<n>, <n>.<n>) appears at indices [<n>, <n>]
+          3 + python -u run_capsule.py
+          3 <path>: <path>: No such file or directory
+          3 Command error:
