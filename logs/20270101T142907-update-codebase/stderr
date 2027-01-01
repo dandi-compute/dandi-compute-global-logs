@@ -1,0 +1,13 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   2602188..55df35b  main                  -> origin/main
+   32dbac6..8d58f7d  claude/aind-coverage  -> origin/claude/aind-coverage
+   b723f21..564e773  claude/clever-archimedes-g9itmo -> origin/claude/clever-archimedes-g9itmo
+   6937e8f..d091105  claude/delete-through-archive-client -> origin/claude/delete-through-archive-client
+   363997c..a2bd905  claude/partial-success-status -> origin/claude/partial-success-status
+   0188627..b08d31b  claude/remove-submit-command -> origin/claude/remove-submit-command
+ * [new branch]      claude/retryable-jobs -> origin/claude/retryable-jobs
+ * [new branch]      dependabot/github_actions/dawidd6/action-send-mail-25 -> origin/dependabot/github_actions/dawidd6/action-send-mail-25
+From https://github.com/dandi-compute/dandi-compute-runner
+   3d84158..36e2f79  main       -> origin/main
+ * [new branch]      dependabot/github_actions/actions/setup-python-7.1.0 -> origin/dependabot/github_actions/actions/setup-python-7.1.0
+ * [new branch]      dependabot/github_actions/dawidd6/action-send-mail-25 -> origin/dependabot/github_actions/dawidd6/action-send-mail-25

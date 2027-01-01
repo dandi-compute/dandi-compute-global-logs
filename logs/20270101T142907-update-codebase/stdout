@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 55df35b Added the dandi-compute assessment of 2026-12-21 to 2026-12-27 (#456)
+Pulling ./dandi-compute-runner/
+HEAD is now at 36e2f79 Recorded the size of each work directory folder once a day (#155)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
