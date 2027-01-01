@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 7dcfdc4 Recorded failed runs that kept a postprocessed Zarr or an NWB file as partial_success (#449)
+Pulling ./dandi-compute-runner/
+HEAD is now at 36e2f79 Recorded the size of each work directory folder once a day (#155)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.

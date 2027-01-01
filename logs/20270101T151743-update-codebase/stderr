@@ -1,0 +1,7 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   55df35b..7dcfdc4  main                  -> origin/main
+ * [new branch]      aind-starting-memory  -> origin/aind-starting-memory
+   8d58f7d..8c88750  claude/aind-coverage  -> origin/claude/aind-coverage
+   d091105..8cb1b28  claude/delete-through-archive-client -> origin/claude/delete-through-archive-client
+   b08d31b..af509f7  claude/remove-submit-command -> origin/claude/remove-submit-command
+   34653ad..45650bf  claude/retryable-jobs -> origin/claude/retryable-jobs
