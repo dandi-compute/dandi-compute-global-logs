@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-02T05:34:12.511996+00:00",
+  "generated_at": "2027-01-02T09:34:12.008771+00:00",
   "pipeline": "lfp",
   "params": [
     "default"
   ],
   "total": {
     "qualifying": 4333,
-    "successful": 30,
+    "successful": 31,
     "successful_by_params": {
-      "default": 30
+      "default": 31
     }
   },
   "dandisets": [
@@ -399,9 +399,9 @@
     {
       "dandiset_id": "001363",
       "qualifying": 50,
-      "successful": 0,
+      "successful": 1,
       "successful_by_params": {
-        "default": 0
+        "default": 1
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:33:31.882773+00:00",
+  "generated_at": "2027-01-02T09:33:33.707052+00:00",
   "pipeline": "aind+ephys",
   "params": [
     "default",
@@ -8,9 +8,9 @@
   ],
   "total": {
     "qualifying": 1607,
-    "successful": 159,
+    "successful": 160,
     "successful_by_params": {
-      "default": 23,
+      "default": 24,
       "dartsort": 0,
       "lupin": 29
     }
@@ -49,9 +49,9 @@
     {
       "dandiset_id": "000552",
       "qualifying": 56,
-      "successful": 2,
+      "successful": 3,
       "successful_by_params": {
-        "default": 2,
+        "default": 3,
         "dartsort": 0,
         "lupin": 1
       }
