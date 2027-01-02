@@ -1,0 +1,6 @@
+From https://github.com/dandi-compute/dandi-compute-core
+   7dcfdc4..4174896  main                  -> origin/main
+   af509f7..4df441b  claude/remove-submit-command -> origin/claude/remove-submit-command
+   45650bf..c1c3fe5  claude/retryable-jobs -> origin/claude/retryable-jobs
+From https://github.com/dandi-compute/dandi-compute-runner
+   36e2f79..5a56e38  main       -> origin/main

@@ -1,0 +1,6 @@
+Pulling ./dandi-compute-core/
+HEAD is now at 4174896 Made jobs coverage stop when a job capsule's files cannot be read (#462)
+Pulling ./dandi-compute-runner/
+HEAD is now at 5a56e38 Published how many qualifying assets each pipeline has processed (#156)
+Pulling ./aind-ephys-pipeline/
+./aind-ephys-pipeline/ is on a detached HEAD; fetched new tags without resetting.
