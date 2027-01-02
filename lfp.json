@@ -1,0 +1,704 @@
+{
+  "generated_at": "2027-01-02T05:34:12.511996+00:00",
+  "pipeline": "lfp",
+  "params": [
+    "default"
+  ],
+  "total": {
+    "qualifying": 4333,
+    "successful": 30,
+    "successful_by_params": {
+      "default": 30
+    }
+  },
+  "dandisets": [
+    {
+      "dandiset_id": "000003",
+      "qualifying": 19,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000022",
+      "qualifying": 1,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000059",
+      "qualifying": 57,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000067",
+      "qualifying": 6,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000114",
+      "qualifying": 26,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000213",
+      "qualifying": 11,
+      "successful": 2,
+      "successful_by_params": {
+        "default": 2
+      }
+    },
+    {
+      "dandiset_id": "000218",
+      "qualifying": 3,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000231",
+      "qualifying": 40,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "000233",
+      "qualifying": 175,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "000363",
+      "qualifying": 662,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000397",
+      "qualifying": 3,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000409",
+      "qualifying": 454,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000411",
+      "qualifying": 1,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000463",
+      "qualifying": 25,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "000473",
+      "qualifying": 25,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "000546",
+      "qualifying": 1,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000552",
+      "qualifying": 56,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000568",
+      "qualifying": 50,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000574",
+      "qualifying": 28,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000578",
+      "qualifying": 31,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000620",
+      "qualifying": 89,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000687",
+      "qualifying": 7,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "000689",
+      "qualifying": 31,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "000696",
+      "qualifying": 7,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "000710",
+      "qualifying": 6,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "000717",
+      "qualifying": 1,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000732",
+      "qualifying": 22,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000876",
+      "qualifying": 1,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000892",
+      "qualifying": 7,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000932",
+      "qualifying": 17,
+      "successful": 2,
+      "successful_by_params": {
+        "default": 2
+      }
+    },
+    {
+      "dandiset_id": "000939",
+      "qualifying": 62,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000947",
+      "qualifying": 709,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "000953",
+      "qualifying": 19,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "000957",
+      "qualifying": 9,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001070",
+      "qualifying": 1,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001071",
+      "qualifying": 1,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001072",
+      "qualifying": 1,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001073",
+      "qualifying": 3,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001132",
+      "qualifying": 61,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001177",
+      "qualifying": 49,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001180",
+      "qualifying": 14,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001203",
+      "qualifying": 37,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001250",
+      "qualifying": 24,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001259",
+      "qualifying": 34,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001260",
+      "qualifying": 60,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001280",
+      "qualifying": 1,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001282",
+      "qualifying": 2,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001336",
+      "qualifying": 49,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001363",
+      "qualifying": 50,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001371",
+      "qualifying": 54,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001374",
+      "qualifying": 186,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001428",
+      "qualifying": 6,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001435",
+      "qualifying": 78,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001469",
+      "qualifying": 57,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001475",
+      "qualifying": 1,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001603",
+      "qualifying": 44,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001607",
+      "qualifying": 9,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001634",
+      "qualifying": 9,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001640",
+      "qualifying": 139,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001678",
+      "qualifying": 20,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001687",
+      "qualifying": 67,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001688",
+      "qualifying": 3,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001699",
+      "qualifying": 35,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001747",
+      "qualifying": 145,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001765",
+      "qualifying": 7,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001788",
+      "qualifying": 31,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001827",
+      "qualifying": 55,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001836",
+      "qualifying": 39,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001850",
+      "qualifying": 1,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001885",
+      "qualifying": 2,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001889",
+      "qualifying": 30,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001939",
+      "qualifying": 2,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "001940",
+      "qualifying": 7,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001942",
+      "qualifying": 36,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001951",
+      "qualifying": 1,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001955",
+      "qualifying": 29,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001958",
+      "qualifying": 4,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "001961",
+      "qualifying": 10,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "002013",
+      "qualifying": 4,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "002014",
+      "qualifying": 2,
+      "successful": 2,
+      "successful_by_params": {
+        "default": 2
+      }
+    },
+    {
+      "dandiset_id": "002044",
+      "qualifying": 2,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "002052",
+      "qualifying": 9,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "002056",
+      "qualifying": 66,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "002092",
+      "qualifying": 16,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    },
+    {
+      "dandiset_id": "002095",
+      "qualifying": 12,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 1
+      }
+    },
+    {
+      "dandiset_id": "002178",
+      "qualifying": 67,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0
+      }
+    }
+  ]
+}

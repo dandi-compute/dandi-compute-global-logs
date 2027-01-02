@@ -1,0 +1,290 @@
+{
+  "generated_at": "2027-01-02T05:33:31.882773+00:00",
+  "pipeline": "aind+ephys",
+  "params": [
+    "default",
+    "dartsort",
+    "lupin"
+  ],
+  "total": {
+    "qualifying": 1607,
+    "successful": 159,
+    "successful_by_params": {
+      "default": 23,
+      "dartsort": 0,
+      "lupin": 29
+    }
+  },
+  "dandisets": [
+    {
+      "dandiset_id": "000397",
+      "qualifying": 3,
+      "successful": 3,
+      "successful_by_params": {
+        "default": 1,
+        "dartsort": 0,
+        "lupin": 1
+      }
+    },
+    {
+      "dandiset_id": "000409",
+      "qualifying": 454,
+      "successful": 8,
+      "successful_by_params": {
+        "default": 3,
+        "dartsort": 0,
+        "lupin": 1
+      }
+    },
+    {
+      "dandiset_id": "000473",
+      "qualifying": 25,
+      "successful": 4,
+      "successful_by_params": {
+        "default": 3,
+        "dartsort": 0,
+        "lupin": 2
+      }
+    },
+    {
+      "dandiset_id": "000552",
+      "qualifying": 56,
+      "successful": 2,
+      "successful_by_params": {
+        "default": 2,
+        "dartsort": 0,
+        "lupin": 1
+      }
+    },
+    {
+      "dandiset_id": "000568",
+      "qualifying": 47,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 0
+      }
+    },
+    {
+      "dandiset_id": "000620",
+      "qualifying": 11,
+      "successful": 4,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 0
+      }
+    },
+    {
+      "dandiset_id": "000732",
+      "qualifying": 22,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 0
+      }
+    },
+    {
+      "dandiset_id": "000892",
+      "qualifying": 7,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 0
+      }
+    },
+    {
+      "dandiset_id": "000939",
+      "qualifying": 62,
+      "successful": 9,
+      "successful_by_params": {
+        "default": 2,
+        "dartsort": 0,
+        "lupin": 4
+      }
+    },
+    {
+      "dandiset_id": "000957",
+      "qualifying": 9,
+      "successful": 2,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 2
+      }
+    },
+    {
+      "dandiset_id": "001132",
+      "qualifying": 50,
+      "successful": 14,
+      "successful_by_params": {
+        "default": 2,
+        "dartsort": 0,
+        "lupin": 1
+      }
+    },
+    {
+      "dandiset_id": "001177",
+      "qualifying": 47,
+      "successful": 9,
+      "successful_by_params": {
+        "default": 2,
+        "dartsort": 0,
+        "lupin": 2
+      }
+    },
+    {
+      "dandiset_id": "001203",
+      "qualifying": 12,
+      "successful": 2,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 1
+      }
+    },
+    {
+      "dandiset_id": "001250",
+      "qualifying": 21,
+      "successful": 6,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 1
+      }
+    },
+    {
+      "dandiset_id": "001259",
+      "qualifying": 34,
+      "successful": 3,
+      "successful_by_params": {
+        "default": 1,
+        "dartsort": 0,
+        "lupin": 3
+      }
+    },
+    {
+      "dandiset_id": "001260",
+      "qualifying": 55,
+      "successful": 1,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 1
+      }
+    },
+    {
+      "dandiset_id": "001282",
+      "qualifying": 2,
+      "successful": 2,
+      "successful_by_params": {
+        "default": 1,
+        "dartsort": 0,
+        "lupin": 0
+      }
+    },
+    {
+      "dandiset_id": "001374",
+      "qualifying": 186,
+      "successful": 21,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 1
+      }
+    },
+    {
+      "dandiset_id": "001428",
+      "qualifying": 6,
+      "successful": 6,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 1
+      }
+    },
+    {
+      "dandiset_id": "001435",
+      "qualifying": 78,
+      "successful": 12,
+      "successful_by_params": {
+        "default": 1,
+        "dartsort": 0,
+        "lupin": 2
+      }
+    },
+    {
+      "dandiset_id": "001469",
+      "qualifying": 55,
+      "successful": 16,
+      "successful_by_params": {
+        "default": 1,
+        "dartsort": 0,
+        "lupin": 1
+      }
+    },
+    {
+      "dandiset_id": "001603",
+      "qualifying": 44,
+      "successful": 6,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 0
+      }
+    },
+    {
+      "dandiset_id": "001687",
+      "qualifying": 67,
+      "successful": 2,
+      "successful_by_params": {
+        "default": 1,
+        "dartsort": 0,
+        "lupin": 2
+      }
+    },
+    {
+      "dandiset_id": "001699",
+      "qualifying": 35,
+      "successful": 3,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 0
+      }
+    },
+    {
+      "dandiset_id": "001747",
+      "qualifying": 145,
+      "successful": 20,
+      "successful_by_params": {
+        "default": 1,
+        "dartsort": 0,
+        "lupin": 0
+      }
+    },
+    {
+      "dandiset_id": "001765",
+      "qualifying": 7,
+      "successful": 4,
+      "successful_by_params": {
+        "default": 2,
+        "dartsort": 0,
+        "lupin": 2
+      }
+    },
+    {
+      "dandiset_id": "002178",
+      "qualifying": 67,
+      "successful": 0,
+      "successful_by_params": {
+        "default": 0,
+        "dartsort": 0,
+        "lupin": 0
+      }
+    }
+  ]
+}
